@@ -1,0 +1,668 @@
+{
+ "updated": "2026-12-24",
+ "about": "Halal Mal asset research. Written with AI from the linked sources. Information only, not advice.",
+ "assets": [
+  {
+   "symbol": "AAPL",
+   "about": "Makes the iPhone, Mac, iPad and Apple Watch, and sells services such as the App Store, iCloud and Apple Music.",
+   "category": "growth-us",
+   "researched": "2026-12-24",
+   "report": "2026-09-26",
+   "bull": [
+    {
+     "text": "iPhone sales grew 21% in fiscal 2026, which helped lift total sales by 15%.",
+     "source": "Yearly report",
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+     "text": "Services such as the App Store and cloud storage grew 13%. They keep 76.2% of sales as gross profit, against 39.3% for products.",
+     "source": "Yearly report",
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+     "text": "Sales in Greater China rose 28%, after falling 4% the year before.",
+     "source": "Yearly report",
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+     "text": "Returned $28 billion to shareholders in the last quarter alone.",
+     "source": "Earnings release",
+     "date": "2026-11-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Memory and storage parts are scarce and cost more. Apple expects this to get worse, and says raising prices may reduce demand.",
+     "source": "Yearly report",
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+     "text": "It depends on one product: the iPhone brought in $254 billion of the $479 billion in yearly sales.",
+     "source": "Earnings release",
+     "date": "2026-11-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm"
+    },
+    {
+     "text": "Research spending jumped 32%, partly for artificial intelligence, about twice as fast as sales grew.",
+     "source": "Yearly report",
+     "date": "2026-11-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm"
+    },
+    {
+     "text": "U.S. spending in the App Store fell 6% in the June quarter, as courts and regulators push Apple to loosen its payment rules.",
+     "source": "24/7 Wall St.",
+     "date": "2026-08-31",
+     "url": "https://247wallst.com/investing/2026/08/31/apple-is-facing-one-of-its-most-challenging-times-in-a-decade-time-to-sell/"
+    }
+   ]
+  },
+  {
+   "symbol": "ATR",
+   "about": "Makes the pumps, sprays, valves and caps used on medicines, beauty products, food and drinks.",
+   "category": "income-growth",
+   "researched": "2026-12-24",
+   "report": "2026-09-30",
+   "bull": [
+    {
+     "text": "Sales grew 6% last quarter to $1.02 billion, with growth in all three of its businesses.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000187/atr-20260930x8kexx991.htm"
+    },
+    {
+     "text": "Its medicine business is the most profitable, with an adjusted margin of 36.4%, against 11.4% in beauty and 15.5% in closures.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000187/atr-20260930x8kexx991.htm"
+    },
+    {
+     "text": "Not tied to a few buyers: it has about 5,000 customers, and none is more than 4% of sales.",
+     "source": "Yearly report",
+     "date": "2026-02-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000007/atr-20251231.htm"
+    },
+    {
+     "text": "Raised its quarterly dividend from $0.48 to $0.50 a share.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000187/atr-20260930x8kexx991.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Adjusted profit per share fell to $1.52 last quarter, from $1.62 a year earlier.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000187/atr-20260930x8kexx991.htm"
+    },
+    {
+     "text": "Its adjusted profit margin shrank to 21.3%, from 23.2% a year earlier.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000187/atr-20260930x8kexx991.htm"
+    },
+    {
+     "text": "Without currency changes and acquisitions, sales grew only 2% in the first nine months of 2026, and the medicine business did not grow.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000187/atr-20260930x8kexx991.htm"
+    },
+    {
+     "text": "Lost control of its business in Russia after a government decree, and recorded a $58.0 million loss.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662226000187/atr-20260930x8kexx991.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "GILD",
+   "about": "Makes medicines, mainly for HIV, and also for liver disease and cancer.",
+   "category": "income-defensive",
+   "researched": "2026-12-24",
+   "report": "2026-09-30",
+   "bull": [
+    {
+     "text": "HIV medicine sales, its main business, grew 18% last quarter to $6.2 billion.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm"
+    },
+    {
+     "text": "Yeztugo, its new HIV prevention medicine, sold $305 million last quarter, up from $39 million a year earlier.",
+     "source": "Quarterly report",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm"
+    },
+    {
+     "text": "Sales of its cancer medicine Trodelvy grew 42% last quarter to $506 million.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm"
+    },
+    {
+     "text": "The FDA gave accelerated approval to Zenddmya, its new one-time treatment for a blood cancer, in December 2026.",
+     "source": "RTTNews",
+     "date": "2026-12-22",
+     "url": "https://www.rttnews.com/3724967/fda-grants-accelerated-approval-to-gilead-s-gild-zenddmya-for-multiple-myeloma.aspx"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Lost $6.0 billion in the first nine months of 2026, mostly because of the cost of buying companies and a $1.75 billion write-down.",
+     "source": "Quarterly report",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm"
+    },
+    {
+     "text": "One medicine, Biktarvy, brings in about half of product sales: $4.1 billion of $8.3 billion last quarter.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm"
+    },
+    {
+     "text": "Medicare will pay a government-set price for Biktarvy starting January 1, 2028.",
+     "source": "Quarterly report",
+     "date": "2026-10-30",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm"
+    },
+    {
+     "text": "Sales of its cell therapies for cancer fell 18% last quarter because of competition.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm"
+    },
+    {
+     "text": "Cash and similar holdings fell to $6.4 billion from $10.6 billion in nine months, after $11.3 billion went to acquisitions.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/exhibit991earningspressrel.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "MCK",
+   "about": "Delivers medicines and medical supplies to pharmacies, hospitals and doctors in the U.S. and Canada.",
+   "category": "growth-us",
+   "researched": "2026-12-24",
+   "report": "2026-09-30",
+   "bull": [
+    {
+     "text": "Sales grew 8% last quarter to $111.0 billion, and profit per share rose to $10.44 from $8.92.",
+     "source": "Earnings release",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000279/mck_exhibit991x9302026.htm"
+    },
+    {
+     "text": "Its cancer and specialty care business is growing much faster: up 24% last quarter to $15.0 billion.",
+     "source": "Earnings release",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000279/mck_exhibit991x9302026.htm"
+    },
+    {
+     "text": "Extended its medicine supply contract with CVS Health through June 2032.",
+     "source": "Earnings release",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000279/mck_exhibit991x9302026.htm"
+    },
+    {
+     "text": "Bought back $3.4 billion of its own shares in six months, so each remaining share owns more of the company.",
+     "source": "Earnings release",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000279/mck_exhibit991x9302026.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Keeps very little of each sale: $1.2 billion of profit on $111.0 billion of sales last quarter.",
+     "source": "Earnings release",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000279/mck_exhibit991x9302026.htm"
+    },
+    {
+     "text": "Faces costly legal cases and government actions over its part in distributing opioids.",
+     "source": "Yearly report",
+     "date": "2026-05-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000069/mck-20260331.htm"
+    },
+    {
+     "text": "Adjusted profit in its medical supplies business fell 10% last quarter.",
+     "source": "Earnings release",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000279/mck_exhibit991x9302026.htm"
+    },
+    {
+     "text": "Is spending heavily on deals, such as $2.25 billion for Precision Medicine and $1.4 billion for 49% of Option Care Health.",
+     "source": "Quarterly report",
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000281/mck-20260930.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "LLY",
+   "about": "Makes medicines, best known for Mounjaro for diabetes and Zepbound for weight loss.",
+   "category": "growth-us",
+   "researched": "2026-12-24",
+   "report": "2026-09-30",
+   "bull": [
+    {
+     "text": "Sales grew 39% last quarter to $24.4 billion, driven mainly by Mounjaro and Zepbound.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+     "text": "Sales of its key cancer, immune system and brain medicines grew 100% from a year earlier.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+     "text": "More weight-loss medicines are coming: Foundayo was approved for obesity, and retatrutide met its main goals in late-stage trials.",
+     "source": "Quarterly report",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"
+    },
+    {
+     "text": "Raised its 2026 sales forecast to between $91.0 billion and $92.0 billion.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Its medicines sell for less: average prices fell 15% last quarter, and 29% outside the U.S.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+     "text": "It relies on a few products: eight key medicines brought in $17.1 billion of $24.4 billion last quarter.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    },
+    {
+     "text": "The government will set Medicare prices for Trulicity and Verzenio from 2028, and Lilly expects more of its medicines to be chosen.",
+     "source": "Quarterly report",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm"
+    },
+    {
+     "text": "The cost of buying other companies took $4.57 off profit per share last quarter.",
+     "source": "Earnings release",
+     "date": "2026-10-29",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "ADBE",
+   "about": "Makes software for creating and marketing, such as Photoshop, Illustrator and Acrobat, sold mostly by subscription.",
+   "category": "growth-us",
+   "researched": "2026-12-24",
+   "report": "2026-08-28",
+   "bull": [
+    {
+     "text": "Sales grew 12% in fiscal 2026 to a record $26.64 billion.",
+     "source": "Earnings release",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    },
+    {
+     "text": "Sales from its new AI products more than tripled in a year, to over $450 million.",
+     "source": "Earnings release",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    },
+    {
+     "text": "Its tools for managing customer marketing grew 18% in fiscal 2026, faster than the rest of the company.",
+     "source": "Earnings release",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    },
+    {
+     "text": "Its business brought in $10.45 billion in cash in fiscal 2026, and it bought back about 34.2 million of its shares.",
+     "source": "Earnings release",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Expects recurring sales to grow only about 3% in fiscal 2027, down from 9.5% in fiscal 2026.",
+     "source": "Earnings release",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    },
+    {
+     "text": "Expects no real growth in its creative tools in fiscal 2027, after 9% growth in fiscal 2026.",
+     "source": "Earnings release",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    },
+    {
+     "text": "Says its markets change fast and are intensely competitive, and that falling behind on new technology such as AI would hurt it.",
+     "source": "Yearly report",
+     "date": "2026-01-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm"
+    },
+    {
+     "text": "AI products are still small: over $450 million of $26.64 billion in yearly sales.",
+     "source": "Earnings release",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "HD",
+   "about": "The largest home improvement store chain in the world, with stores in the U.S., Canada and Mexico.",
+   "category": "income-growth",
+   "researched": "2026-12-24",
+   "report": "2026-11-01",
+   "bull": [
+    {
+     "text": "Sales grew 4.9% last quarter to $43.4 billion, and sales at existing stores grew 2.2%.",
+     "source": "Earnings release",
+     "date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm"
+    },
+    {
+     "text": "Large network: 2,372 stores, and over 1,320 SRS locations that supply roofers, builders and other professionals.",
+     "source": "Earnings release",
+     "date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm"
+    },
+    {
+     "text": "Its business brought in $15.5 billion in cash in nine months, and it paid back $4.9 billion of long-term debt.",
+     "source": "Quarterly report",
+     "date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+    },
+    {
+     "text": "Raised its quarterly dividend by 1.3% in 2026, to $2.33 a share.",
+     "source": "Quarterly report",
+     "date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Customers made 0.5% fewer purchases at existing stores last quarter. Sales grew because each purchase was 3.0% larger.",
+     "source": "Quarterly report",
+     "date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+    },
+    {
+     "text": "The housing market is weak: pending home sales in November 2026 were 18.8% lower than a year earlier, a record low.",
+     "source": "TIKR",
+     "date": "2026-12-19",
+     "url": "https://www.tikr.com/blog/mortgages-are-never-going-back-to-three-percent-says-bofas-savita-subramanian-that-could-unlock-home-depot"
+    },
+    {
+     "text": "Expects profit per share to grow only about 1.5% this fiscal year.",
+     "source": "Earnings release",
+     "date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm"
+    },
+    {
+     "text": "Gross profit slipped to 32.8% of sales last quarter, from 33.4% a year earlier.",
+     "source": "Quarterly report",
+     "date": "2026-11-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "GNTX",
+   "about": "Makes car mirrors that dim by themselves, and also car electronics, audio equipment, smoke alarms and airplane windows.",
+   "category": "income-growth",
+   "researched": "2026-12-24",
+   "report": "2026-09-30",
+   "bull": [
+    {
+     "text": "Sales outside the car industry grew about 17% last quarter and are now 15% of the total.",
+     "source": "Earnings release",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000060/exhibit99109302026.htm"
+    },
+    {
+     "text": "Car product sales in North America grew about 3%, even though 5% fewer vehicles were built there.",
+     "source": "Earnings release",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000060/exhibit99109302026.htm"
+    },
+    {
+     "text": "Premium audio sales grew 27% last quarter to $54.7 million.",
+     "source": "Earnings release",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000060/exhibit99109302026.htm"
+    },
+    {
+     "text": "Bought back 5.7 million of its own shares last quarter for $132.6 million.",
+     "source": "Earnings release",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000060/exhibit99109302026.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Shipped 15% fewer dimming mirrors last quarter, with a 21% drop outside North America.",
+     "source": "Quarterly report",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000065/gntx-20260930.htm"
+    },
+    {
+     "text": "About 89% of sales come from the car industry, which rises and falls with the economy.",
+     "source": "Yearly report",
+     "date": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000010/gntx-20251231.htm"
+    },
+    {
+     "text": "Lost a Volkswagen program in Europe, which cut sales by about $16.6 million last quarter.",
+     "source": "Quarterly report",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000065/gntx-20260930.htm"
+    },
+    {
+     "text": "Profit fell 10% last quarter to $90.6 million, partly because precious metals cost more.",
+     "source": "Quarterly report",
+     "date": "2026-11-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/355811/000035581126000065/gntx-20260930.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "AMDWX",
+   "about": "A mutual fund that follows Islamic principles and owns shares of companies that do much of their business in developing countries.",
+   "category": "growth-intl",
+   "researched": "2026-12-24",
+   "report": "2026-08-31",
+   "fund": {
+    "cost": 1.2,
+    "asOf": "2026-08-31",
+    "holdings": [
+     {
+      "name": "Samsung Electronics",
+      "percent": 6.34
+     },
+     {
+      "name": "Delta Electronics",
+      "percent": 5.57
+     },
+     {
+      "name": "Advantech",
+      "percent": 4.61
+     },
+     {
+      "name": "Taiwan Semiconductor",
+      "percent": 4.59
+     },
+     {
+      "name": "Barrick",
+      "percent": 4.52
+     },
+     {
+      "name": "Jabil",
+      "percent": 4.19
+     },
+     {
+      "name": "Sociedad Quimica y Minera",
+      "percent": 4.17
+     },
+     {
+      "name": "ASML",
+      "percent": 3.82
+     },
+     {
+      "name": "Antofagasta",
+      "percent": 3.79
+     },
+     {
+      "name": "Rio Tinto",
+      "percent": 3.69
+     }
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/766285/000119312526430631/0001193125-26-430631-index.htm"
+   },
+   "bull": [
+    {
+     "text": "Returned 8.84% a year over the five years to May 31, 2026, against 6.79% for its comparison index.",
+     "source": "Report to shareholders",
+     "date": "2026-08-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/766285/000076628526000015/0000766285-26-000015-index.htm"
+    },
+    {
+     "text": "Spread over many countries: the largest share, Taiwan, is 16.2% of the fund.",
+     "source": "Holdings report",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/766285/000119312526430631/0001193125-26-430631-index.htm"
+    },
+    {
+     "text": "Holds its investments for years: it replaced only 14.37% of them in its last fiscal year.",
+     "source": "Prospectus",
+     "date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/766285/000121390026103992/0001213900-26-103992-index.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Costs 1.20% a year, or about $122 in the first year on $10,000.",
+     "source": "Prospectus",
+     "date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/766285/000121390026103992/0001213900-26-103992-index.htm"
+    },
+    {
+     "text": "Developing countries bring extra risks: unstable politics, falling currencies and weaker rules for companies.",
+     "source": "Prospectus",
+     "date": "2026-09-28",
+     "url": "https://www.sec.gov/Archives/edgar/data/766285/000121390026103992/0001213900-26-103992-index.htm"
+    },
+    {
+     "text": "Holds only 37 investments, so a few companies matter a lot. The largest, Samsung Electronics, is 6.34%.",
+     "source": "Holdings report",
+     "date": "2026-10-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/766285/000119312526430631/0001193125-26-430631-index.htm"
+    },
+    {
+     "text": "Its strong last year came largely from demand for artificial intelligence, which may not continue.",
+     "source": "Report to shareholders",
+     "date": "2026-08-10",
+     "url": "https://www.sec.gov/Archives/edgar/data/766285/000076628526000015/0000766285-26-000015-index.htm"
+    }
+   ]
+  },
+  {
+   "symbol": "SPTMX",
+   "about": "A halal fund for people who plan to retire around 2030. It holds a mix of other SP Funds: sukuk, stocks and real estate.",
+   "category": null,
+   "researched": "2026-12-24",
+   "report": "2026-10-31",
+   "fund": {
+    "cost": 0.91,
+    "asOf": "2026-10-31",
+    "holdings": [
+     {
+      "name": "SP Funds Dow Jones Global Sukuk ETF (SPSK)",
+      "percent": 51.19
+     },
+     {
+      "name": "SP Funds S&P 500 Sharia ETF (SPUS)",
+      "percent": 21.45
+     },
+     {
+      "name": "SP Funds Global REIT Sharia ETF (SPRE)",
+      "percent": 10.5
+     },
+     {
+      "name": "SP Funds S&P World ex-US ETF (SPWO)",
+      "percent": 7.2
+     },
+     {
+      "name": "SP Funds S&P Global Technology ETF (SPTE)",
+      "percent": 6.93
+     },
+     {
+      "name": "SPDR Gold Shares (GLD)",
+      "percent": 2.44
+     }
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/1989916/000089418926033100/0000894189-26-033100-index.htm"
+   },
+   "bull": [
+    {
+     "text": "One fund holds a full mix: about 51.19% sukuk, 21.45% U.S. stocks, 10.50% real estate, and the rest in other stocks and gold.",
+     "source": "Holdings report",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1989916/000089418926033100/0000894189-26-033100-index.htm"
+    },
+    {
+     "text": "The mix changes for you as 2030 comes closer.",
+     "source": "SP Funds website",
+     "date": "2026-12-24",
+     "url": "https://www.sp-funds.com/sptmx/"
+    },
+    {
+     "text": "After its target date, it aims mainly for income, which suits people who have retired.",
+     "source": "Report to shareholders",
+     "date": "2026-07-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1989916/000199937126014529/0001999371-26-014529-index.htm"
+    }
+   ],
+   "bear": [
+    {
+     "text": "Costs 0.91% a year.",
+     "source": "SP Funds website",
+     "date": "2026-12-24",
+     "url": "https://www.sp-funds.com/sptmx/"
+    },
+    {
+     "text": "Buying the funds inside it directly generally costs less.",
+     "source": "Prospectus",
+     "date": "2026-02-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1989916/000199937126004587/0001999371-26-004587-index.htm"
+    },
+    {
+     "text": "Very small: only $6.2 million in total. A fund that stays small may close.",
+     "source": "Holdings report",
+     "date": "2026-12-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/1989916/000089418926033100/0000894189-26-033100-index.htm"
+    },
+    {
+     "text": "About half is in sukuk, which can lose value when interest rates rise or when an issuer does not pay.",
+     "source": "Prospectus",
+     "date": "2026-02-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1989916/000199937126004587/0001999371-26-004587-index.htm"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-24",
- "revision": 3,
+ "revision": 4,
  "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
  "rules": [
   {
@@ -45,7 +45,7 @@
   "purification.doubtful": "Dollars per share for the fiscal year: all of the doubtful income, sales counted at the profit made on them. Halal Mal gives away 10% of it; you can choose more.",
   "purification.borrowing": "Dollars per share for the fiscal year, optional: half of the profit made with borrowed money (profit x debt / total assets / 2).",
   "funds zakah.rate": "Part of the fund's value that counts for Zakah: 2.5% of value x rate. A company inside the fund without a figure counts at 30% of its value; atProxy is how much of the fund that is.",
-  "funds purification": "The fund company's own published figure, not calculated by Halal Mal: perShare in dollars, or percentOfDividends of the dividends you received. Where it says estimated, the company publishes none: Halal Mal worked it out from the published figures of the funds it holds, weighted by the dividends they paid."
+  "funds purification": "The fund company's own published figure, not calculated by Halal Mal: perShare in dollars, or percentOfDividends of the dividends you received. Where it says estimated, the company publishes none: Halal Mal worked it out: for a fund of funds from the published figures of the funds it holds, weighted by the dividends they paid; for an ETF from the same company's mutual fund with the same strategy, at the same rate per dollar."
  },
  "stocks": [
   {
@@ -17574,7 +17574,11 @@
     "date": "2026-08-31"
    },
    "purification": {
-    "why": "No figure read for this fund yet.",
+    "perShare": 0.002341,
+    "estimated": true,
+    "year": 2026,
+    "period": "same rate per dollar as AMAGX, by share price on 12/24/2026",
+    "read": "2026-12-24",
     "url": "https://www.saturna.com/amana/purification-calculator"
    }
   },
@@ -17590,7 +17594,11 @@
     "date": "2026-08-31"
    },
    "purification": {
-    "why": "No figure read for this fund yet.",
+    "perShare": 0.0047587,
+    "estimated": true,
+    "year": 2026,
+    "period": "same rate per dollar as AMANX, by share price on 12/24/2026",
+    "read": "2026-12-24",
     "url": "https://www.saturna.com/amana/purification-calculator"
    }
   },
@@ -17606,7 +17614,11 @@
     "date": "2026-08-31"
    },
    "purification": {
-    "why": "No figure read for this fund yet.",
+    "perShare": 0.0049525,
+    "estimated": true,
+    "year": 2026,
+    "period": "same rate per dollar as AMDWX, by share price on 12/24/2026",
+    "read": "2026-12-24",
     "url": "https://www.saturna.com/amana/purification-calculator"
    }
   },

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24",
- "revision": 4,
+ "updated": "2026-12-25",
+ "revision": 1,
  "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
  "rules": [
   {
@@ -10041,8 +10041,11 @@
     "report": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm"
    },
    "purification": {
-    "why": "The number of shares isn't clear."
-   }
+ "yearEnd": "2025-12-31",
+ "haram": 0.1145,
+ "borrowing": 4.167,
+ "doubtful": 12.0156
+}
   },
   {
    "symbol": "MCHP",

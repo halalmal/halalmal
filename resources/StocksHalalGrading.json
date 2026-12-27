@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "revision": 1,
  "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
  "rules": [
@@ -14,6 +14,10 @@
   {
    "rule": "Haram income: up to 5% of total income.",
    "from": "AAOIFI"
+  },
+  {
+   "rule": "A newly listed company with no yearly report yet: income comes from its latest quarterly report, the year so far (incomeMonths).",
+   "from": "Halal Mal"
   },
   {
    "rule": "Haram income plus 10% of doubtful income over 5%: Doubtful.",
@@ -4678,18 +4682,22 @@
   {
    "symbol": "DPC",
    "name": "DPC Holdings PLC",
-   "verdict": "Unknown",
-   "reason": "Missing: total income.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
    "debtPercent": 1.4,
    "cashPercent": 4.6,
+   "haramPercent": 0.22,
+   "doubtfulPercent": 0,
    "balanceDate": "2026-09-27",
+   "incomeYearEnd": "2026-09-27",
+   "incomeMonths": 9,
    "zakah": {
     "perShare": 5.4701,
     "date": "2026-09-27",
     "report": "https://www.sec.gov/Archives/edgar/data/2107018/000110465926125870/dpc-20260927x10q.htm"
    },
    "purification": {
-    "why": "The yearly report couldn't be read."
+    "why": "No yearly report yet."
    }
   },
   {
@@ -7682,18 +7690,23 @@
   {
    "symbol": "HONA",
    "name": "Honeywell Aerospace Inc.",
-   "verdict": "Unknown",
-   "reason": "Missing: total income.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
    "debtPercent": 28.4,
    "cashPercent": 2.8,
+   "haramPercent": 0.88,
+   "doubtfulPercent": 39.4,
+   "interestEstimated": true,
    "balanceDate": "2026-09-26",
+   "incomeYearEnd": "2026-09-26",
+   "incomeMonths": 9,
    "zakah": {
     "perShare": 33.1576,
     "date": "2026-09-26",
     "report": "https://www.sec.gov/Archives/edgar/data/2089271/000208927126000032/hona-20260926.htm"
    },
    "purification": {
-    "why": "The yearly report couldn't be read."
+    "why": "No yearly report yet."
    }
   },
   {
@@ -8236,18 +8249,23 @@
   {
    "symbol": "INIO",
    "name": "INNIO N.V.",
-   "verdict": "Unknown",
-   "reason": "Missing: total income.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
    "debtPercent": 15.7,
    "cashPercent": 7.2,
+   "haramPercent": 1.5,
+   "doubtfulPercent": 0.4,
+   "interestEstimated": true,
    "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-09-30",
+   "incomeMonths": 9,
    "zakah": {
     "perShare": 3.8971,
     "date": "2026-09-30",
     "report": "https://www.sec.gov/Archives/edgar/data/2109150/000162828026067448/inio-20260930.htm"
    },
    "purification": {
-    "why": "The yearly report couldn't be read."
+    "why": "No yearly report yet."
    }
   },
   {
@@ -8594,16 +8612,21 @@
   {
    "symbol": "JAN",
    "name": "Janus Living, Inc.",
-   "verdict": "Unknown",
-   "reason": "Missing: total income.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
    "debtPercent": 0,
    "cashPercent": 3.8,
+   "haramPercent": 1.12,
+   "doubtfulPercent": 3.6,
+   "interestEstimated": true,
    "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-09-30",
+   "incomeMonths": 9,
    "zakah": {
     "why": "The company doesn't report current assets."
    },
    "purification": {
-    "why": "The yearly report couldn't be read."
+    "why": "No yearly report yet."
    }
   },
   {
@@ -10041,11 +10064,11 @@
     "report": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm"
    },
    "purification": {
- "yearEnd": "2025-12-31",
- "haram": 0.1145,
- "borrowing": 4.167,
- "doubtful": 12.0156
-}
+    "yearEnd": "2025-12-31",
+    "haram": 0.1145,
+    "borrowing": 4.167,
+    "doubtful": 12.0156
+   }
   },
   {
    "symbol": "MCHP",
@@ -10304,18 +10327,23 @@
   {
    "symbol": "MFP",
    "name": "Midera Food Processing, Inc.",
-   "verdict": "Unknown",
-   "reason": "Missing: total income.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
    "debtPercent": 12.3,
    "cashPercent": 2.4,
+   "haramPercent": 0.45,
+   "doubtfulPercent": 0,
+   "interestEstimated": true,
    "balanceDate": "2026-10-03",
+   "incomeYearEnd": "2026-10-03",
+   "incomeMonths": 9,
    "zakah": {
     "perShare": 12.8887,
     "date": "2026-10-03",
     "report": "https://www.sec.gov/Archives/edgar/data/2088281/000119312526465503/ck0002088281-20261003.htm"
    },
    "purification": {
-    "why": "The yearly report couldn't be read."
+    "why": "No yearly report yet."
    }
   },
   {
@@ -14411,18 +14439,22 @@
   {
    "symbol": "SPCX",
    "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
-   "verdict": "Unknown",
-   "reason": "Missing: total income.",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 5.78% of total income (limit 5%). Doubtful income is 11%.",
    "debtPercent": 2.2,
    "cashPercent": 5,
+   "haramPercent": 4.68,
+   "doubtfulPercent": 11,
    "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-09-30",
+   "incomeMonths": 9,
    "zakah": {
     "perShare": 8.0942,
     "date": "2026-09-30",
     "report": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
    },
    "purification": {
-    "why": "The yearly report couldn't be read."
+    "why": "No yearly report yet."
    }
   },
   {
@@ -16480,17 +16512,21 @@
    "symbol": "VYLR",
    "name": "Vylor Inc.",
    "verdict": "Unknown",
-   "reason": "Missing: total income.",
+   "reason": "Split from Corteva on 10/01/2026, after its last balance sheet, and borrowed about 3 billion dollars that day. Waiting for the next report.",
    "debtPercent": 8.9,
    "cashPercent": 4.7,
+   "haramPercent": 0.38,
+   "doubtfulPercent": 0.2,
    "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-09-30",
+   "incomeMonths": 9,
    "zakah": {
     "perShare": 12.7678,
     "date": "2026-09-30",
     "report": "https://www.sec.gov/Archives/edgar/data/2128626/000212862626000012/vylr-20260930.htm"
    },
    "purification": {
-    "why": "The yearly report couldn't be read."
+    "why": "No yearly report yet."
    }
   },
   {

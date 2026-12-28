@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26",
- "revision": 3,
+ "updated": "2026-12-28",
+ "revision": 1,
  "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
  "rules": [
   {
@@ -11270,12 +11270,12 @@
   {
    "symbol": "HSY",
    "name": "HERSHEY CO",
-   "verdict": "Doubtful",
-   "reason": "Haram income plus 10% of doubtful income is 8.38% of total income (limit 5%). Doubtful income is 80.8%.",
+   "verdict": "Halal",
+   "reason": "Passes every test. Reviewed by hand: only a small part of the candy sales may contain gelatin, so at most 485 million dollars of sales is counted as doubtful (an estimate, not reported by the company).",
    "debtPercent": 13.5,
    "cashPercent": 1.8,
    "haramPercent": 0.29,
-   "doubtfulPercent": 80.8,
+   "doubtfulPercent": 4.2,
    "balanceDate": "2026-09-27",
    "incomeYearEnd": "2025-12-31",
    "zakah": {
@@ -11289,7 +11289,7 @@
     "yearEnd": "2025-12-31",
     "haram": 0.1707,
     "borrowing": 0.8567,
-    "doubtful": 3.5455,
+    "doubtful": 0.1933,
     "shares": 202690952,
     "revenue": 11692576000,
     "profit": 883259000,
@@ -11297,7 +11297,7 @@
     "assets": 13741297000,
     "inFull": 34600000,
     "haramSales": 0,
-    "doubtfulSalesAmount": 9479709000,
+    "doubtfulSalesAmount": 485000000,
     "doubtfulOther": 2541000
    }
   },

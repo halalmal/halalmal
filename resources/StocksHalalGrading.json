@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-28",
- "revision": 2,
+ "revision": 3,
  "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
  "rules": [
   {
@@ -111,6 +111,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 21000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -167,6 +173,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1065000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "B"
    }
   },
   {
@@ -227,6 +239,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1211000,
     "doubtfulOther": 7602000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -275,6 +293,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 230000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -337,6 +361,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 123301000000,
     "doubtfulOther": 1174000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -393,6 +423,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2627000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -442,6 +478,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -498,6 +540,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 17000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -536,6 +584,12 @@
     "shares": 375900000,
     "revenue": 19929000000,
     "profit": 4399000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -592,6 +646,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 45281000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -648,6 +708,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 26632758000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -704,6 +770,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 540000000,
     "doubtfulOther": 43000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -750,6 +822,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 47420000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -811,6 +889,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 449000000,
     "doubtfulOther": 721000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -858,6 +942,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 8400000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -918,6 +1008,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 430000000,
     "doubtfulOther": 7000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -977,6 +1073,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 113000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -1033,6 +1135,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -1094,6 +1202,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 75000000,
     "doubtfulOther": 149000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -1154,6 +1268,12 @@
     "shares": 534878000,
     "revenue": 17164000000,
     "profit": 3646000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -1210,6 +1330,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 112300000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -1258,6 +1384,12 @@
     "shares": 570349988,
     "revenue": 26775000000,
     "profit": 3096000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -1304,6 +1436,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5456000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -1342,6 +1480,12 @@
     "shares": 51086649,
     "revenue": 12814300000,
     "profit": 872700000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "C",
+    "income": "C"
    }
   },
   {
@@ -1400,6 +1544,12 @@
     "shares": 256100000,
     "revenue": 13942000000,
     "profit": 1494000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -1458,6 +1608,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 70808000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "B"
    }
   },
   {
@@ -1504,6 +1660,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -1562,6 +1724,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 263464000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -1618,6 +1786,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 261535000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -1664,6 +1838,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 23487000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -1702,6 +1882,12 @@
     "shares": 267100000.00000003,
     "revenue": 67685000000,
     "profit": 10282000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -1748,6 +1934,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2300000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -1804,6 +1996,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5204000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -1850,6 +2048,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1403000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -1910,6 +2114,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 12553000000,
     "doubtfulOther": 171000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -1956,6 +2166,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 392000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2014,6 +2230,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2070,6 +2292,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1603000000,
     "doubtfulOther": 2243000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -2116,6 +2344,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2904000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -2172,6 +2406,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1835000000,
     "doubtfulOther": 513000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -2218,6 +2458,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2266,6 +2512,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 124189000000,
     "doubtfulOther": 9701000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -2312,6 +2564,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10200000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -2365,6 +2623,12 @@
     "shares": 217100000,
     "revenue": 17181000000,
     "profit": 3695000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -2423,6 +2687,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 600000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2469,6 +2739,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2517,6 +2793,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 813300000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2565,6 +2847,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2623,6 +2911,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 99500000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -2665,6 +2959,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1202000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -2815,6 +3115,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 66000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2871,6 +3177,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3371000,
     "doubtfulOther": 98484000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -2915,6 +3227,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 81381000,
     "doubtfulOther": 26980000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "A"
    }
   },
   {
@@ -2971,6 +3289,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 858658000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -3023,6 +3347,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 113086000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3069,6 +3399,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 75584000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3115,6 +3451,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 33911000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3163,6 +3505,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 56000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -3221,6 +3569,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 330000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3265,6 +3619,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3311,6 +3671,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2900000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3369,6 +3735,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5200000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3425,6 +3797,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 112300000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3471,6 +3849,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 52000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -3517,6 +3901,12 @@
     "haramSales": 917246880,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 186601000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -3565,6 +3955,12 @@
     "shares": 696000000,
     "revenue": 72229000000,
     "profit": 10833000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -3623,6 +4019,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -3679,6 +4081,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3725,6 +4133,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4939000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3785,6 +4199,12 @@
     "haramSales": 31312050000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 930000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -3841,6 +4261,12 @@
     "shares": 7680900000,
     "revenue": 113097000000,
     "profit": 30509000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -3897,6 +4323,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 27000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3953,6 +4385,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 381000000,
     "doubtfulOther": 23000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -4009,6 +4447,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3092000000,
     "doubtfulOther": 2000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -4065,6 +4509,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 232000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4111,6 +4561,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2151000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4153,6 +4609,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 53300000,
     "doubtfulOther": 932000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "B"
    }
   },
   {
@@ -4195,6 +4657,12 @@
     "shares": 466733000,
     "revenue": 5082000000,
     "profit": 715000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4257,6 +4725,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4313,6 +4787,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 289000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4369,6 +4849,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 732900000,
     "doubtfulOther": 24700000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -4463,6 +4949,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1194000000,
     "doubtfulOther": 46000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "B",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -4521,6 +5013,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4569,6 +5067,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4667,6 +5171,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 992000000,
     "doubtfulOther": 366000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -4715,6 +5225,12 @@
     "shares": 716718000,
     "revenue": 706000000,
     "profit": 5549000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -4763,6 +5279,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2971000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4809,6 +5331,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 245200000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4863,6 +5391,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 68764000000,
     "doubtfulOther": 39963000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "B"
    }
   },
   {
@@ -4919,6 +5453,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -4972,6 +5512,12 @@
     "shares": 313000000,
     "revenue": 5902000000,
     "profit": 1054000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -5078,6 +5624,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 121000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -5134,6 +5686,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 855000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -5190,6 +5748,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 29082000,
     "doubtfulOther": 48590000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -5246,6 +5810,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -5288,6 +5858,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -5356,6 +5932,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 133848064,
     "doubtfulOther": 5481000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -5412,6 +5994,12 @@
     "shares": 1873100000,
     "revenue": 85225000000,
     "profit": 14306000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -5470,6 +6058,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 31000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -5526,6 +6120,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -5584,6 +6184,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 258000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -5756,6 +6362,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1216000000,
     "doubtfulOther": 267000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "B",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -5854,6 +6466,12 @@
     "shares": 401513338,
     "revenue": 59402000000,
     "profit": 10310000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -5965,6 +6583,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 40000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6011,6 +6635,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 18000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6057,6 +6687,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 241000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6103,6 +6739,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3313000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6163,6 +6805,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 475170000,
     "doubtfulOther": 71618000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -6211,6 +6859,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 114800000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6272,6 +6926,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2364000000,
     "doubtfulOther": 1240000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -6318,6 +6978,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11863000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6364,6 +7030,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 545000000,
     "doubtfulOther": 33000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -6387,6 +7059,12 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": null
    }
   },
   {
@@ -6433,6 +7111,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7368000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -6489,6 +7173,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7900000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6535,6 +7225,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10550000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6593,6 +7289,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1408959000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6641,6 +7343,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 29659000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -6687,6 +7395,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6743,6 +7457,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 696000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -6789,6 +7509,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1942000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6837,6 +7563,12 @@
     "shares": 157700000,
     "revenue": 12631000000,
     "profit": 2393000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -6893,6 +7625,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 4613000000,
     "doubtfulOther": 20000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -6939,6 +7677,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1328069000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -6997,6 +7741,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -7059,6 +7809,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7117,6 +7873,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 73312000000,
     "doubtfulOther": 10114000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "Review"
    }
   },
   {
@@ -7164,6 +7926,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 371700000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -7276,6 +8044,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 652000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7331,6 +8105,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 259000000,
     "doubtfulOther": 113000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -7383,6 +8163,12 @@
     "shares": 493116000,
     "revenue": 194777000000,
     "profit": -6674000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -7440,6 +8226,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7505,6 +8297,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 85000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7528,6 +8326,12 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": null
    }
   },
   {
@@ -7586,6 +8390,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 140139000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7691,6 +8501,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4718000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7749,6 +8565,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 18100000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7795,6 +8617,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1719000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7853,6 +8681,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1140611000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -7899,6 +8733,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -7993,6 +8833,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 285123000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -8053,6 +8899,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 8222000000,
     "doubtfulOther": 11000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -8099,6 +8951,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 464000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -8141,6 +8999,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8187,6 +9051,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -8243,6 +9113,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8289,6 +9165,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8335,6 +9217,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1017000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8381,6 +9269,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 63000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8427,6 +9321,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -8473,6 +9373,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -8529,6 +9435,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 15030000000,
     "doubtfulOther": 1245000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -8575,6 +9487,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -8621,6 +9539,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 128100000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8677,6 +9601,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 530000000,
     "doubtfulOther": 14000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8723,6 +9653,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -8769,6 +9705,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 9476000000,
     "doubtfulOther": 13000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -8909,6 +9851,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 141454000000,
     "doubtfulOther": 112000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "C"
    }
   },
   {
@@ -8969,6 +9917,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 85144305,
     "doubtfulOther": 4599000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9040,6 +9994,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1080000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9098,6 +10058,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 10696000000,
     "doubtfulOther": 1212000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -9202,6 +10168,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 200100000,
     "doubtfulOther": 21900000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9248,6 +10220,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -9294,6 +10272,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -9354,6 +10338,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 90120000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -9412,6 +10402,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1028000000,
     "doubtfulOther": 40000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -9458,6 +10454,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2370000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9506,6 +10508,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 277000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9620,6 +10628,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 55000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9664,6 +10678,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 294100000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -9720,6 +10740,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9766,6 +10792,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 746000000,
     "doubtfulOther": 33000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "C",
+    "income": "A"
    }
   },
   {
@@ -9870,6 +10902,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 383400000,
     "doubtfulOther": 68427000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9916,6 +10954,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16719000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -9978,6 +11022,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 161052000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -10066,6 +11116,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 479000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -10112,6 +11168,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -10158,6 +11220,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -10214,6 +11282,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 18226000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -10274,6 +11348,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 17000000,
     "doubtfulOther": 140000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -10319,6 +11399,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -10377,6 +11463,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 559494000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -10479,6 +11571,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6643000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -10546,6 +11644,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 87000000,
     "doubtfulOther": 213000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -10592,6 +11696,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 143000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -10651,6 +11761,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 669000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -10745,6 +11861,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 668883000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -10801,6 +11923,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 24000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -10847,6 +11975,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 82200000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -10916,6 +12050,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1993000000,
     "doubtfulOther": 10000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "B",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -10972,6 +12112,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 26209000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11018,6 +12164,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 15004989000,
     "doubtfulOther": 21843000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "F",
+    "income": "Review"
    }
   },
   {
@@ -11074,6 +12226,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11134,6 +12292,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 807000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11182,6 +12346,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10600000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11234,6 +12404,12 @@
     "shares": 41600000,
     "revenue": 17496000000,
     "profit": 1591000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -11288,6 +12464,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2009000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11346,6 +12528,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 169200000,
     "doubtfulOther": 23100000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11406,6 +12594,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 235000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11462,6 +12656,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 103000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11508,6 +12708,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2785000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11564,6 +12770,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 74164000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11616,6 +12828,12 @@
     "shares": 224600000,
     "revenue": 199125000000,
     "profit": 5662000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -11660,6 +12878,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 256833000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11716,6 +12940,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11762,6 +12992,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "B",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -11818,6 +13054,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 590119000,
     "doubtfulOther": 13792000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -11864,6 +13106,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 900000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11920,6 +13168,12 @@
     "haramSales": 13000000,
     "doubtfulSalesAmount": 72000000,
     "doubtfulOther": 2000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -11966,6 +13220,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1992154000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -12012,6 +13272,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 143000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -12082,6 +13348,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 626505000,
     "doubtfulOther": 189270000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "B",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -12124,6 +13396,12 @@
     "shares": 52305424,
     "revenue": 4067258000,
     "profit": 559335000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -12187,6 +13465,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 114300000,
     "doubtfulOther": 398754000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -12245,6 +13529,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7100000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -12297,6 +13587,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35794000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -12343,6 +13639,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4517000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -12405,6 +13707,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -12464,6 +13772,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -12529,6 +13843,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 41400000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -12575,6 +13895,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 17300000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -12620,6 +13946,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 270000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": null,
+    "income": "A"
    }
   },
   {
@@ -12668,6 +14000,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 42000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -12714,6 +14052,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -12760,6 +14104,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 33916000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -12806,6 +14156,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5802000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -12865,6 +14221,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -12925,6 +14287,12 @@
     "haramSales": 352876000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 252812000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -12985,6 +14353,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3750000000,
     "doubtfulOther": 512000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -13041,6 +14415,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 430000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -13097,6 +14477,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13143,6 +14529,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 529000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13201,6 +14593,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 749000000,
     "doubtfulOther": 224000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13247,6 +14645,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 379000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13293,6 +14697,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -13351,6 +14761,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 408000000,
     "doubtfulOther": 9000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13412,6 +14828,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 156000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -13457,6 +14879,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13503,6 +14931,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11902000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13561,6 +14995,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 57670000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13621,6 +15061,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13678,6 +15124,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 37000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13726,6 +15178,12 @@
     "shares": 672502856,
     "revenue": 704000000,
     "profit": 2522000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -13828,6 +15286,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 480702000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13874,6 +15338,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13930,6 +15400,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 216342000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -13986,6 +15462,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 57026000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14034,6 +15516,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 243468000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14090,6 +15578,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2202000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14238,6 +15732,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14284,6 +15784,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -14330,6 +15836,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -14386,6 +15898,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1920000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14432,6 +15950,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14480,6 +16004,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 10511000,
     "doubtfulOther": 73586000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14536,6 +16066,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 47000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14582,6 +16118,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 65600000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -14630,6 +16172,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1900000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14782,6 +16330,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1356834000,
     "doubtfulOther": 22147000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -14828,6 +16382,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -14870,6 +16430,12 @@
     "shares": 272425000,
     "revenue": 52550000000,
     "profit": 4210000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -14918,6 +16484,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 42300000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -14974,6 +16546,12 @@
     "haramSales": 6419700000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1343000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -15020,6 +16598,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 40000000,
     "doubtfulOther": 146000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15066,6 +16650,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 4982000000,
     "doubtfulOther": 5000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -15112,6 +16702,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 329000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -15174,6 +16770,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 17452000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -15220,6 +16822,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -15276,6 +16884,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 451000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15336,6 +16950,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 352300000,
     "doubtfulOther": 11500000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15384,6 +17004,12 @@
     "shares": 82524992,
     "revenue": 5994318000,
     "profit": 1161238000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -15448,6 +17074,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15504,6 +17136,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -15564,6 +17202,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 22783000000,
     "doubtfulOther": 274000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "B"
    }
   },
   {
@@ -15610,6 +17254,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3413000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15670,6 +17320,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 484850000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15718,6 +17374,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15876,6 +17538,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -15922,6 +17590,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1403257000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "B"
    }
   },
   {
@@ -15968,6 +17642,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1738000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -16016,6 +17696,12 @@
     "shares": 317600000,
     "revenue": 58283000000,
     "profit": 17176000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -16122,6 +17808,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 800000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -16168,6 +17860,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -16216,6 +17914,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -16274,6 +17978,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2341000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -16330,6 +18040,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -16388,6 +18104,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 21472000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -16490,6 +18212,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1669000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -16523,6 +18251,12 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": null
    }
   },
   {
@@ -16571,6 +18305,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2458000000,
     "doubtfulOther": 78000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -16631,6 +18371,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 12717000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -16689,6 +18435,12 @@
     "haramSales": 1790908000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5163000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -16727,6 +18479,12 @@
     "shares": 286500000,
     "revenue": 28368000000,
     "profit": 3836000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -16770,6 +18528,12 @@
     "shares": 39300000,
     "revenue": 12484000000,
     "profit": 605000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -16818,6 +18582,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 39118000,
     "doubtfulOther": 12455000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -16962,6 +18732,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -17009,6 +18785,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 302000000,
     "doubtfulOther": 14000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -17067,6 +18849,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2505000000,
     "doubtfulOther": 486000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -17115,6 +18903,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 107000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -17163,6 +18957,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 209105776,
     "doubtfulOther": 26813000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -17215,6 +19015,12 @@
     "shares": 550963000,
     "revenue": 12063194000,
     "profit": 505699000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -17261,6 +19067,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -17317,6 +19129,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2407000000,
     "doubtfulOther": 166000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -17377,6 +19195,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 485000000,
     "doubtfulOther": 2541000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -17435,6 +19259,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -17481,6 +19311,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -17533,6 +19369,12 @@
     "shares": 120826000,
     "revenue": 129664000000,
     "profit": 1188000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -17593,6 +19435,12 @@
     "haramSales": 1402840000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -17635,6 +19483,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 44000000,
     "doubtfulOther": 206000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -17681,6 +19535,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 221000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -17798,6 +19658,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 17481000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -17846,6 +19712,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 112267000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -17894,6 +19766,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -17950,6 +19828,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2481000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -17996,6 +19880,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 634000000,
     "doubtfulOther": 340000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -18047,6 +19937,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 160000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18093,6 +19989,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 48819000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -18145,6 +20047,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 642718000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -18181,6 +20089,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18264,6 +20178,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2669774853,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -18355,6 +20275,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18415,6 +20341,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10220000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -18471,6 +20403,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18517,6 +20455,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2135000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "C",
+    "income": "B"
    }
   },
   {
@@ -18563,6 +20507,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 121000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18621,6 +20571,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 33300000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18667,6 +20623,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18713,6 +20675,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -18759,6 +20727,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -18815,6 +20789,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18867,6 +20847,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 202200000,
     "doubtfulOther": 344900000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -18913,6 +20899,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18945,6 +20937,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -18991,6 +20989,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19049,6 +21053,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19111,6 +21121,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19169,6 +21185,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19215,6 +21237,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 295076000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -19285,6 +21313,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11700000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19341,6 +21375,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 900000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19393,6 +21433,12 @@
     "shares": 2781500000,
     "revenue": 182447000000,
     "profit": 57048000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -19451,6 +21497,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 578000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19499,6 +21551,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3402000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19547,6 +21605,12 @@
     "shares": 1107994000,
     "revenue": 43000000,
     "profit": 1829000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -19603,6 +21667,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1429000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -19659,6 +21729,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19711,6 +21787,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 102271000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19763,6 +21845,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 11628799000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -19809,6 +21897,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 153122000,
     "doubtfulOther": 36282000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -19927,6 +22021,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 129000000,
     "doubtfulOther": 1050000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -19987,6 +22087,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30145000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -20049,6 +22155,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3104000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -20105,6 +22217,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 115887000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -20163,6 +22281,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -20211,6 +22335,12 @@
     "shares": 209100000,
     "revenue": 18454000000,
     "profit": 1667000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -20269,6 +22399,12 @@
     "haramSales": 2179000000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -20327,6 +22463,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 142000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -20373,6 +22515,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11345000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -20427,6 +22575,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1959457000,
     "doubtfulOther": 208391000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -20481,6 +22635,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1959457000,
     "doubtfulOther": 208391000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -20539,6 +22699,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16994000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -20585,6 +22751,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -20636,6 +22808,12 @@
     "shares": 188400000,
     "revenue": 21865000000,
     "profit": 1606000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": null
    }
   },
   {
@@ -20696,6 +22874,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -20756,6 +22940,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3891000000,
     "doubtfulOther": 249000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -20812,6 +23002,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -20870,6 +23066,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -20928,6 +23130,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21085,6 +23293,12 @@
     "shares": 233500000,
     "revenue": 75048000000,
     "profit": 5017000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -21150,6 +23364,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 53000000,
     "doubtfulOther": 60000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21198,6 +23418,12 @@
     "haramSales": 55970000,
     "doubtfulSalesAmount": 12783000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -21244,6 +23470,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21300,6 +23532,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1833000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21346,6 +23584,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 187000000,
     "doubtfulOther": 1000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21402,6 +23646,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 73776000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21448,6 +23698,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21504,6 +23760,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 58645000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21552,6 +23814,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28352000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21608,6 +23876,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2357000000,
     "doubtfulOther": 43000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -21660,6 +23934,12 @@
     "shares": 693000000,
     "revenue": 13017000000,
     "profit": 1627000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -21720,6 +24000,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2482000000,
     "doubtfulOther": 113000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "A"
    }
   },
   {
@@ -21768,6 +24054,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 155882000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "B"
    }
   },
   {
@@ -21858,6 +24150,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 857000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "A"
    }
   },
   {
@@ -21905,6 +24203,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 166000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -21959,6 +24263,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2075000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22005,6 +24315,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1705000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22119,6 +24435,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22155,6 +24477,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22249,6 +24577,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22305,6 +24639,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1043000000,
     "doubtfulOther": 57000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22361,6 +24701,12 @@
     "haramSales": 4090540000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 31000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -22407,6 +24753,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -22453,6 +24805,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -22499,6 +24857,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22561,6 +24925,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 4060000000,
     "doubtfulOther": 551000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22617,6 +24987,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22663,6 +25039,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 744957000,
     "doubtfulOther": 2393000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -22719,6 +25101,12 @@
     "shares": 673300000,
     "revenue": 77084000000,
     "profit": 3379000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -22811,6 +25199,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -22854,6 +25248,12 @@
     "shares": 277275000,
     "revenue": 17537683000,
     "profit": 205862000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -22912,6 +25312,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1078200000,
     "doubtfulOther": 9400000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -22970,6 +25376,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23030,6 +25442,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 72200000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23076,6 +25494,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30624000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -23134,6 +25558,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23190,6 +25620,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 402000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23236,6 +25672,12 @@
     "haramSales": 134720000,
     "doubtfulSalesAmount": 25036000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -23288,6 +25730,12 @@
     "shares": 1683000000,
     "revenue": 23279000000,
     "profit": 6947000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -23348,6 +25796,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23408,6 +25862,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 255900000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23464,6 +25924,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2450000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -23510,6 +25976,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10620000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23556,6 +26028,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 515000000,
     "doubtfulOther": 571000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23612,6 +26090,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 126000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -23665,6 +26149,12 @@
     "shares": 494000000,
     "revenue": 26981000000,
     "profit": 4160000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -23711,6 +26201,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2094300000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -23749,6 +26245,12 @@
     "shares": 1592000000,
     "revenue": 70645000000,
     "profit": 16861000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -23805,6 +26307,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1587000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23851,6 +26359,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -23899,6 +26413,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 56892000000,
     "doubtfulOther": 9107000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -23945,6 +26465,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 19000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -24001,6 +26527,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24107,6 +26639,12 @@
     "shares": 158791000,
     "revenue": 550000000,
     "profit": 2851000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -24165,6 +26703,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2694000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24231,6 +26775,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16011000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24325,6 +26875,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35740000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24381,6 +26937,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 24000000,
     "doubtfulOther": 59000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -24452,6 +27014,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 45600000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -24500,6 +27068,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 9827592000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -24603,6 +27177,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24668,6 +27248,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 179000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24714,6 +27300,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1075000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24760,6 +27352,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -24808,6 +27406,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3501000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -24910,6 +27514,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 117900000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -24966,6 +27576,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 143000000,
     "doubtfulOther": 53000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -25009,6 +27625,12 @@
     "shares": 143800000,
     "revenue": 41954000000,
     "profit": 4182000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -25065,6 +27687,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -25121,6 +27749,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -25168,6 +27802,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 294000000,
     "doubtfulOther": 17000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -25226,6 +27866,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 40000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -25282,6 +27928,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -25340,6 +27992,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 53138000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -25386,6 +28044,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -25438,6 +28102,12 @@
     "shares": 192246525,
     "revenue": 5017800000,
     "profit": 1736900000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -25498,6 +28168,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -25544,6 +28220,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 619000000,
     "doubtfulOther": 9022000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -25586,6 +28268,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -25634,6 +28322,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "B"
    }
   },
   {
@@ -25682,6 +28376,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -25850,6 +28550,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 134000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -25898,6 +28604,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 19183000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -25960,6 +28672,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 247213000,
     "doubtfulOther": 354792000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -26006,6 +28724,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -26066,6 +28790,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 144000000,
     "doubtfulOther": 499000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -26112,6 +28842,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -26214,6 +28950,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 11395800000,
     "doubtfulOther": 7700000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "Review"
    }
   },
   {
@@ -26260,6 +29002,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12600000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -26306,6 +29054,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 60972000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -26352,6 +29106,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "B",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -26454,6 +29214,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7300000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -26512,6 +29278,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -26560,6 +29332,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 41000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -26618,6 +29396,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 295000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -26664,6 +29448,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30435000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -26710,6 +29500,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 64000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -26756,6 +29552,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "C",
+    "income": "B"
    }
   },
   {
@@ -26805,6 +29607,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 55600000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -26904,6 +29712,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 782232000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -26963,6 +29777,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 38000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -27009,6 +29829,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2309000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27068,6 +29894,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 302000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27114,6 +29946,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 507368000,
     "doubtfulOther": 20284000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -27160,6 +29998,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 455747000,
     "doubtfulOther": 893000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -27218,6 +30062,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27274,6 +30124,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 538000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -27322,6 +30178,12 @@
     "shares": 225700000,
     "revenue": 15625500000,
     "profit": 1185100000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -27378,6 +30240,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 321000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27416,6 +30284,12 @@
     "shares": 588100000,
     "revenue": 87671000000,
     "profit": 11308000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -27472,6 +30346,12 @@
     "haramSales": 2149900000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 241000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -27524,6 +30404,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4147000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -27616,6 +30502,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27660,6 +30552,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 402531000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27706,6 +30604,12 @@
     "haramSales": 2416740840,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 14172000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -27762,6 +30666,12 @@
     "shares": 1558000000,
     "revenue": 40648000000,
     "profit": 11348000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -27800,6 +30710,12 @@
     "shares": 396000000,
     "revenue": 23099000000,
     "profit": 6576000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -27848,6 +30764,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27908,6 +30830,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 31369000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -27954,6 +30882,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 14300000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28012,6 +30946,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 102000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28058,6 +30998,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 52386000,
     "doubtfulOther": 1499000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -28114,6 +31060,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 50000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28177,6 +31129,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 449000000,
     "doubtfulOther": 81000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28223,6 +31181,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 126391000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "B"
    }
   },
   {
@@ -28271,6 +31235,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1300000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28309,6 +31279,12 @@
     "shares": 353700000,
     "revenue": 60774000000,
     "profit": 3576000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -28361,6 +31337,12 @@
     "haramSales": 250853876,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 9604000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -28429,6 +31411,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1068000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28487,6 +31475,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 471186000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -28543,6 +31537,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 44700000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -28599,6 +31599,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 79374000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28656,6 +31662,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 162000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -28704,6 +31716,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2053808000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -28760,6 +31778,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 55000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28816,6 +31840,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1021000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -28864,6 +31894,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 9431000000,
     "doubtfulOther": 11000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -28910,6 +31946,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5500000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -28958,6 +32000,12 @@
     "haramSales": 355400000,
     "doubtfulSalesAmount": 178600000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -29018,6 +32066,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29110,6 +32164,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -29242,6 +32302,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -29294,6 +32360,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 133499000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29388,6 +32460,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000035
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29425,6 +32503,12 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": null
    }
   },
   {
@@ -29471,6 +32555,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16422000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -29517,6 +32607,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29563,6 +32659,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -29623,6 +32725,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 563000000,
     "doubtfulOther": 175000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -29669,6 +32777,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29729,6 +32843,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 80498000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -29785,6 +32905,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6955000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29831,6 +32957,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 9000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29889,6 +33021,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 25497000,
     "doubtfulOther": 3416000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -29947,6 +33085,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 25700000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30002,6 +33146,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12748000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30058,6 +33208,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 26965000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30114,6 +33270,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4716000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -30162,6 +33324,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12200000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30218,6 +33386,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 21000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30275,6 +33449,12 @@
     "shares": 1356400000,
     "revenue": 88603000000,
     "profit": 6732000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -30321,6 +33501,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30367,6 +33553,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "C",
+    "income": "C"
    }
   },
   {
@@ -30413,6 +33605,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1482000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30513,6 +33711,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 5272994000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -30569,6 +33773,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 366209000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -30661,6 +33871,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 34000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30717,6 +33933,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -30775,6 +33997,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7591000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30833,6 +34061,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 19600000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30939,6 +34173,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 40500000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -30987,6 +34227,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 18500000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31049,6 +34295,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2920800000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -31105,6 +34357,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1987000000,
     "doubtfulOther": 345000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31161,6 +34419,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 420300000,
     "doubtfulOther": 26432000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -31233,6 +34497,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 636000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31291,6 +34561,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28597000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31347,6 +34623,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 600000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -31393,6 +34675,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 808000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31449,6 +34737,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 215900000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31505,6 +34799,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -31551,6 +34851,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 66478000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31605,6 +34911,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31652,6 +34964,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 123000000,
     "doubtfulOther": 612000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31718,6 +35036,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 940412000,
     "doubtfulOther": 59000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -31766,6 +35090,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 302000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -31855,6 +35185,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 885007000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -31913,6 +35249,12 @@
     "haramSales": 2055024000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 42000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -31973,6 +35315,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 8500000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32032,6 +35380,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1923000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -32088,6 +35442,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32144,6 +35504,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32200,6 +35566,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 50228000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32256,6 +35628,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32304,6 +35682,12 @@
     "shares": 289019000,
     "revenue": 13944000000,
     "profit": 2945000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -32350,6 +35734,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1000000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32406,6 +35796,12 @@
     "shares": 175568000,
     "revenue": 9755500000,
     "profit": 1686700000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -32458,6 +35854,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 173300000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -32516,6 +35918,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32572,6 +35980,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32618,6 +36032,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32708,6 +36128,12 @@
     "shares": 373900000,
     "revenue": 1067000000,
     "profit": 3552000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -32764,6 +36190,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 109000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -32832,6 +36264,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7213000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -32884,6 +36322,12 @@
     "shares": 199100000,
     "revenue": 13040300000,
     "profit": -2139600000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -32932,6 +36376,12 @@
     "haramSales": 4491000000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -32990,6 +36440,12 @@
     "haramSales": 428078000,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -33036,6 +36492,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 310114000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33104,6 +36566,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33160,6 +36628,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 31447000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33206,6 +36680,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33256,6 +36736,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 423000000,
     "doubtfulOther": 15000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33289,6 +36775,12 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": null
    }
   },
   {
@@ -33404,6 +36896,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 976976000,
     "doubtfulOther": 78482000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33492,6 +36990,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33596,6 +37100,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33642,6 +37152,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -33700,6 +37216,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3908000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -33756,6 +37278,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 402130000,
     "doubtfulOther": 100574000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -33848,6 +37376,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 15000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -33896,6 +37430,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 688900000,
     "doubtfulOther": 1400000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -33944,6 +37484,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34002,6 +37548,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11800000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34060,6 +37612,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34102,6 +37660,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34144,6 +37708,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -34182,6 +37752,12 @@
     "shares": 227600000,
     "revenue": 48828000000,
     "profit": 6288000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -34230,6 +37806,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34286,6 +37868,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 12530000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -34342,6 +37930,12 @@
     "haramSales": 4922000000,
     "doubtfulSalesAmount": 10495000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -34398,6 +37992,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34456,6 +38056,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28600000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34548,6 +38154,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 26782000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34640,6 +38252,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 8538000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -34688,6 +38306,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 979000000,
     "doubtfulOther": 258000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -34744,6 +38368,12 @@
     "haramSales": 2618000000,
     "doubtfulSalesAmount": 1247000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -34792,6 +38422,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 37637000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -34848,6 +38484,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 25000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "A"
    }
   },
   {
@@ -34936,6 +38578,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28388000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34994,6 +38642,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 134165000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35040,6 +38694,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35086,6 +38746,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35134,6 +38800,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35186,6 +38858,12 @@
     "shares": 911000000,
     "revenue": 447567000000,
     "profit": 12056000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "C",
+    "income": "A"
    }
   },
   {
@@ -35242,6 +38920,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 97000000,
     "doubtfulOther": 558000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35298,6 +38982,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35356,6 +39046,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 369000000,
     "doubtfulOther": 81000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35404,6 +39100,12 @@
     "shares": 1558000000,
     "revenue": 1735000000,
     "profit": 7570000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -35450,6 +39152,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 24000000,
     "doubtfulOther": 48900000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -35497,6 +39205,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 5321557128,
     "doubtfulOther": 148000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -35543,6 +39257,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 934000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -35599,6 +39319,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3100000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35641,6 +39367,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 80137000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -35689,6 +39421,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12922000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -35747,6 +39485,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 296000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -35805,6 +39549,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -35851,6 +39601,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -35907,6 +39663,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3587000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36009,6 +39771,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36067,6 +39835,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36123,6 +39897,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -36169,6 +39949,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 118000000,
     "doubtfulOther": 381000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -36211,6 +39997,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4468000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36269,6 +40061,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36370,6 +40168,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 112721000000,
     "doubtfulOther": 605000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -36416,6 +40220,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36472,6 +40282,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36528,6 +40344,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2666000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36576,6 +40398,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 558408000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -36644,6 +40472,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30154000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36690,6 +40524,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 84000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -36736,6 +40576,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6606000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "A",
+    "income": "C"
    }
   },
   {
@@ -36796,6 +40642,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 325500000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -36852,6 +40704,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 170898000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -36900,6 +40758,12 @@
     "shares": 3242300000,
     "revenue": 83699000000,
     "profit": 21338000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -36958,6 +40822,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 332000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -37052,6 +40922,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 52000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
    }
   },
   {
@@ -37110,6 +40986,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30000000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37165,6 +41047,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 836000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37211,6 +41099,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 8569000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37319,6 +41213,12 @@
     "shares": 399861000,
     "revenue": 14707856000,
     "profit": 1779403000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -37365,6 +41265,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 447624000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37411,6 +41317,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 27765000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37457,6 +41369,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 14400000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37503,6 +41421,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37556,6 +41480,12 @@
     "shares": 99000000,
     "revenue": 9708000000,
     "profit": 1605000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -37602,6 +41532,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37644,6 +41580,12 @@
     "shares": 104243000,
     "revenue": 7137924000,
     "profit": 327334000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "Review"
    }
   },
   {
@@ -37706,6 +41648,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1052000000,
     "doubtfulOther": 174000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37764,6 +41712,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3269000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37822,6 +41776,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37868,6 +41828,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2000000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -37971,6 +41937,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 34133000,
     "doubtfulOther": 7167000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -38125,6 +42097,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -38173,6 +42151,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -38219,6 +42203,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 969822000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "C",
+    "income": "F"
    }
   },
   {
@@ -38265,6 +42255,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "A",
+    "cash": "B",
+    "income": "C"
    }
   },
   {
@@ -38311,6 +42307,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 88000000,
     "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
    }
   }
  ],
@@ -38867,5 +42869,12 @@
     "read": "2026-12-24"
    }
   }
- ]
+ ],
+ "grades": {
+  "A, B, C": "A stock that passes: under a third of the limit is A, under two thirds B, up to the limit C. Limits: debt 30% and cash 30% of market value; income 5% of total income (haramPercent plus 10% of doubtfulPercent).",
+  "F": "Not Compliant. A test over its limit is F. A company whose main business isn't allowed is F overall even when its three numbers are within the limits.",
+  "Review": "Income of a Not Compliant stock that is over 5% only when 10% of doubtful income (or estimated interest) is added: it needs a manual review.",
+  "overall": "The lowest of debt, cash and income; F for every Not Compliant stock.",
+  "none": "Doubtful and Unknown stocks have no grades: company data alone can't decide, and they need a manual review. Funds are not graded."
+ }
 }

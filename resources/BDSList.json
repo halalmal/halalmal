@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-30",
   "source": "https://bdsmovement.net/Guide-to-BDS-Boycott",
   "about": "Companies named on the BDS movement's boycott guide, plus a few added by the list owner (their notes say so). The stock symbols are the list maker's matching and may contain mistakes. Not connected to the BDS movement. BDS also asks people to avoid Israeli companies in general; those are not listed one by one here.",
   "companies": [
@@ -37,6 +37,7 @@
     {"symbol":"LMT","name":"Lockheed Martin","note":"Added by the list owner; not named on the BDS boycott guide. A UN Special Rapporteur report (A/HRC/59/23) cites its F-35 aircraft programme with Israel."},
     {"symbol":"ESLT","name":"Elbit Systems","note":"Added by the list owner; not named on the BDS boycott guide. Israeli company. A UN Special Rapporteur report (A/HRC/59/23) cites drones supplied to the Israeli military."},
     {"symbol":"BA","name":"Boeing","note":"Added by the list owner; not named on the BDS boycott guide. Human Rights Watch cites its GBU-39 bombs in Israeli strikes on schools in Gaza."},
-    {"symbol":"CAT","name":"Caterpillar","note":"Added by the list owner; not named on the BDS boycott guide. A UN Special Rapporteur report (A/HRC/59/23) cites equipment used for demolitions in Gaza."}
+    {"symbol":"CAT","name":"Caterpillar","note":"Added by the list owner; not named on the BDS boycott guide. A UN Special Rapporteur report (A/HRC/59/23) cites equipment used for demolitions in Gaza."},
+    {"symbol":"COKE","name":"Coca-Cola Consolidated","note":"Added by the list owner; not named on the BDS boycott guide. A separate company that makes and sells Coca-Cola's drinks in the US. Coca-Cola itself is a boycott target."}
   ]
 }

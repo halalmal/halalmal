@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-30",
- "revision": 1,
+ "revision": 5,
  "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure. This list doesn't cover every US company or fund: one that isn't here hasn't been checked.",
  "rules": [
   {
@@ -1361,6 +1361,68 @@
    }
   },
   {
+   "symbol": "AFRM",
+   "name": "Affirm Holdings, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Lends to shoppers (rule 4).",
+   "debtPercent": 44.4,
+   "cashPercent": 8.8,
+   "haramPercent": 25.44,
+   "doubtfulPercent": 5.8,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-06-30",
+   "amounts": {
+    "price": 66.79,
+    "shares": 351783888,
+    "debt": 10421127000,
+    "cash": 2072399000,
+    "debtParts": [
+     [
+      "Payable to third-party loan owners",
+      164847000
+     ],
+     [
+      "Convertible senior notes, net",
+      1130556000
+     ],
+     [
+      "Funding debt",
+      2904541000
+     ],
+     [
+      "Consolidated Variable Interest Entities: Notes issued by securitization trusts",
+      6221183000
+     ]
+    ],
+    "total": 7063003000,
+    "sales": 4261082000,
+    "haramSales": 0,
+    "haramOther": 1796789000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 408579000,
+    "business": "Lends to shoppers (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2026-06-30",
+    "haram": 5.5319,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 348846647,
+    "revenue": 4261082000,
+    "profit": 1929793000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "AGCO",
    "name": "AGCO CORP /DE",
    "verdict": "Not Compliant",
@@ -1421,6 +1483,93 @@
    "grades": {
     "overall": "F",
     "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
+   "symbol": "AGNC",
+   "name": "AGNC Investment Corp.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Invests in home loans and lives from their interest (rule 4).",
+   "debtPercent": 0,
+   "cashPercent": 104.4,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 10.15,
+    "shares": 1273805642,
+    "debt": 0,
+    "cash": 13496000000,
+    "business": "Invests in home loans and lives from their interest (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "F",
+    "income": null
+   }
+  },
+  {
+   "symbol": "AHR",
+   "name": "American Healthcare REIT, Inc.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 11.2,
+   "cashPercent": 1.8,
+   "haramPercent": 0.42,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 52.7,
+    "shares": 232068432,
+    "debt": 1364884000,
+    "cash": 222767000,
+    "debtParts": [
+     [
+      "Mortgage loans payable, net",
+      814957000
+     ],
+     [
+      "Lines of credit and term loan, net",
+      549927000
+     ]
+    ],
+    "total": 2103311000,
+    "sales": 2094506000,
+    "haramSales": 0,
+    "haramOther": 8805000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0528,
+    "borrowing": 0.038,
+    "doubtful": 0,
+    "shares": 166849603,
+    "revenue": 2094506000,
+    "profit": 69806000,
+    "debt": 985565000,
+    "assets": 5426226000,
+    "inFull": 8805000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
     "cash": "A",
     "income": "A"
    }
@@ -2051,6 +2200,60 @@
    }
   },
   {
+   "symbol": "ALLY",
+   "name": "Ally Financial Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 201.8,
+   "cashPercent": 213,
+   "haramPercent": 57.98,
+   "doubtfulPercent": 13.8,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 41.35,
+    "shares": 300017687,
+    "debt": 25030000000,
+    "cash": 26428000000,
+    "debtParts": [
+     [
+      "Short-term borrowings",
+      6252000000
+     ],
+     [
+      "Long-term debt",
+      18778000000
+     ]
+    ],
+    "total": 20770000000,
+    "sales": 7914000000,
+    "haramSales": 0,
+    "haramOther": 12042000000,
+    "doubtfulSales": 2057000000,
+    "doubtfulOther": 814000000,
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 2.7217,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 313043000,
+    "revenue": 7914000000,
+    "profit": 852000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "ALNY",
    "name": "ALNYLAM PHARMACEUTICALS, INC.",
    "verdict": "Halal",
@@ -2114,6 +2317,70 @@
     "debt": "A",
     "cash": "A",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "ALSN",
+   "name": "Allison Transmission Holdings Inc",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 41.2% of market value (limit 30%).",
+   "debtPercent": 41.2,
+   "cashPercent": 5.1,
+   "haramPercent": 11.01,
+   "doubtfulPercent": 21.2,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 118.58,
+    "shares": 82133940,
+    "debt": 4012000000,
+    "cash": 497000000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      20000000
+     ],
+     [
+      "Long-term debt",
+      3992000000
+     ]
+    ],
+    "total": 3099330000,
+    "sales": 3010000000,
+    "haramSales": 267000000,
+    "haramOther": 74330000,
+    "doubtfulSales": 643000000,
+    "doubtfulOther": 15000000
+   },
+   "zakah": {
+    "perShare": 30.365,
+    "date": "2026-09-30",
+    "currentAssets": 2494000000,
+    "shares": 82133940,
+    "report": "https://www.sec.gov/Archives/edgar/data/1411207/000119312526446328/alsn-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 1.5246,
+    "estimated": true,
+    "borrowing": 1.7528,
+    "doubtful": 1.7422,
+    "shares": 85000000,
+    "revenue": 3010000000,
+    "profit": 623000000,
+    "debt": 2909000000,
+    "assets": 6082000000,
+    "inFull": 74330000,
+    "haramSales": 267000000,
+    "doubtfulSalesAmount": 643000000,
+    "doubtfulOther": 15000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -2427,6 +2694,56 @@
     "debt": "C",
     "cash": "A",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "AMH",
+   "name": "American Homes 4 Rent",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 45.6% of market value (limit 30%).",
+   "debtPercent": 45.6,
+   "cashPercent": 0.6,
+   "haramPercent": 0.44,
+   "doubtfulPercent": 0.7,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 31.81,
+    "shares": 359852304,
+    "debt": 5220000000,
+    "cash": 70994000,
+    "total": 2106591870,
+    "sales": 1850234000,
+    "haramSales": 0,
+    "haramOther": 9237870,
+    "doubtfulSales": 0,
+    "doubtfulOther": 15660000
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0249,
+    "estimated": true,
+    "borrowing": 0.2306,
+    "doubtful": 0.0422,
+    "shares": 370906582,
+    "revenue": 1850234000,
+    "profit": 439030000,
+    "debt": 5160000000,
+    "assets": 13242120000,
+    "inFull": 9237870,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 15660000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -3463,6 +3780,58 @@
    }
   },
   {
+   "symbol": "ARMK",
+   "name": "Aramark",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 39.1% of market value (limit 30%).",
+   "debtPercent": 39.1,
+   "cashPercent": 5.1,
+   "haramPercent": 0.09,
+   "doubtfulPercent": 99.9,
+   "balanceDate": "2026-10-02",
+   "incomeYearEnd": "2026-10-02",
+   "amounts": {
+    "price": 50.71,
+    "shares": 263425977,
+    "debt": 5230179000,
+    "cash": 687845000,
+    "total": 20108760000,
+    "sales": 20090009000,
+    "haramSales": 0,
+    "haramOther": 18751000,
+    "doubtfulSales": 20090000000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 14.5561,
+    "date": "2026-10-02",
+    "currentAssets": 3834448000,
+    "shares": 263425977,
+    "report": "https://www.sec.gov/Archives/edgar/data/1584509/000158450926000160/cik0-20261002.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-10-02",
+    "haram": 0.07,
+    "borrowing": 0.3034,
+    "doubtful": 1.6181,
+    "shares": 268029000,
+    "revenue": 20090009000,
+    "profit": 433707000,
+    "debt": 5230179000,
+    "assets": 13945302000,
+    "inFull": 18751000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 20090000000,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
+   }
+  },
+  {
    "symbol": "ARW",
    "name": "ARROW ELECTRONICS, INC.",
    "verdict": "Halal",
@@ -3521,6 +3890,130 @@
     "debt": "C",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "ASTS",
+   "name": "AST SpaceMobile, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 40.98% of total income (limit 5%).",
+   "debtPercent": 19.4,
+   "cashPercent": 25.1,
+   "haramPercent": 40.98,
+   "doubtfulPercent": 22.1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 70.24,
+    "shares": 300131014,
+    "debt": 4092497000,
+    "cash": 5298911000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      8788000
+     ],
+     [
+      "Long-term debt, net",
+      4083709000
+     ]
+    ],
+    "total": 120151000,
+    "sales": 70918000,
+    "haramSales": 0,
+    "haramOther": 49233000,
+    "doubtfulSales": 26529000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 10.2512,
+    "date": "2026-09-30",
+    "currentAssets": 3076707000,
+    "shares": 300131014,
+    "report": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1923,
+    "borrowing": 0,
+    "doubtful": 0,
+    "shares": 255982592,
+    "revenue": 70918000,
+    "profit": -341940000,
+    "debt": 2219582000,
+    "assets": 5014387000,
+    "inFull": 49233000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 26529000,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "C",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "ATI",
+   "name": "ATI INC",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 12.38% of total income (limit 5%): Weapons and war: metals sold for defense.",
+   "debtPercent": 7.9,
+   "cashPercent": 1.9,
+   "haramPercent": 12.38,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-27",
+   "incomeYearEnd": "2025-12-28",
+   "amounts": {
+    "price": 174.21,
+    "shares": 135822697,
+    "debt": 1857500000,
+    "cash": 442300000,
+    "debtParts": [
+     [
+      "Short-term debt and current portion of long-term debt",
+      49700000
+     ],
+     [
+      "Long-term debt",
+      1807800000
+     ]
+    ],
+    "total": 4617000000,
+    "sales": 4587400000,
+    "haramSales": 559662800,
+    "haramOther": 12100000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 22.4351,
+    "date": "2026-09-27",
+    "currentAssets": 3047200000,
+    "shares": 135822697,
+    "report": "https://www.sec.gov/Archives/edgar/data/1018963/000162828026068145/ati-20260927.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-28",
+    "haram": 0.4332,
+    "borrowing": 0.489,
+    "doubtful": 0,
+    "shares": 141800000,
+    "revenue": 4587400000,
+    "profit": 404300000,
+    "debt": 1749400000,
+    "assets": 5099600000,
+    "inFull": 12100000,
+    "haramSales": 559662800,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -4613,6 +5106,58 @@
    }
   },
   {
+   "symbol": "BBIO",
+   "name": "BridgeBio Pharma, Inc.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 18.1,
+   "cashPercent": 10.6,
+   "haramPercent": 2.88,
+   "doubtfulPercent": 6.2,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 74.76,
+    "shares": 194800782,
+    "debt": 2630054000,
+    "cash": 1538855000,
+    "total": 690126000,
+    "sales": 502076000,
+    "haramSales": 0,
+    "haramOther": 19854000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 43058000
+   },
+   "zakah": {
+    "perShare": 10.4959,
+    "date": "2026-09-30",
+    "currentAssets": 2044606000,
+    "shares": 194800782,
+    "report": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000034/bbio-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1037,
+    "borrowing": 0,
+    "doubtful": 0.2248,
+    "shares": 191527482,
+    "revenue": 502076000,
+    "profit": -724931000,
+    "debt": 2007337000,
+    "assets": 936025000,
+    "inFull": 19854000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 43058000
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "B",
+    "cash": "B",
+    "income": "C"
+   }
+  },
+  {
    "symbol": "BBY",
    "name": "BEST BUY CO INC",
    "verdict": "Halal",
@@ -5149,6 +5694,54 @@
    ]
   },
   {
+   "symbol": "BJ",
+   "name": "BJ's Wholesale Club Holdings, Inc.",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 9.81% of total income (limit 5%). Doubtful income is 98%: store sales that include alcohol; the report doesn't give the size.",
+   "debtPercent": 3.9,
+   "cashPercent": 0.2,
+   "haramPercent": 0.01,
+   "doubtfulPercent": 98,
+   "interestEstimated": true,
+   "balanceDate": "2026-10-31",
+   "incomeYearEnd": "2026-01-31",
+   "amounts": {
+    "price": 95.75,
+    "shares": 126287049,
+    "debt": 470000000,
+    "cash": 29124000,
+    "total": 21459509510,
+    "sales": 21457274000,
+    "haramSales": 0,
+    "haramOther": 2235510,
+    "doubtfulSales": 21028128520,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 18.2905,
+    "date": "2026-10-31",
+    "currentAssets": 2309853000,
+    "shares": 126287049,
+    "report": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000086/bj-20261031.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-01-31",
+    "haram": 0.0169,
+    "estimated": true,
+    "borrowing": 0.1516,
+    "doubtful": 4.2919,
+    "shares": 132066000,
+    "revenue": 21457274000,
+    "profit": 578377000,
+    "debt": 520000000,
+    "assets": 7510475000,
+    "inFull": 2235510,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 21028128520,
+    "doubtfulOther": 0
+   }
+  },
+  {
    "symbol": "BKNG",
    "name": "Booking Holdings Inc.",
    "verdict": "Sharia Compliant Only",
@@ -5375,6 +5968,110 @@
    }
   },
   {
+   "symbol": "BMNR",
+   "name": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 9.1% of total income (limit 5%).",
+   "debtPercent": 0,
+   "cashPercent": 4.3,
+   "haramPercent": 9.1,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-08-31",
+   "incomeYearEnd": "2026-08-31",
+   "amounts": {
+    "price": 20.36,
+    "shares": 626451021,
+    "debt": 0,
+    "cash": 545105000,
+    "total": 137308000,
+    "sales": 124812000,
+    "haramSales": 0,
+    "haramOther": 12496000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 0.8751,
+    "date": "2026-08-31",
+    "currentAssets": 548225000,
+    "shares": 626451021,
+    "report": "https://www.sec.gov/Archives/edgar/data/1829311/000162828026072846/bmnr-20260831.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-08-31",
+    "haram": 0.0259,
+    "borrowing": 0,
+    "doubtful": 0,
+    "shares": 482292553,
+    "revenue": 124812000,
+    "profit": -6321235000,
+    "debt": 0,
+    "assets": 15428541000,
+    "inFull": 12496000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "BMRN",
+   "name": "BIOMARIN PHARMACEUTICAL INC",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 37% of market value (limit 30%).",
+   "debtPercent": 37,
+   "cashPercent": 6.4,
+   "haramPercent": 2.27,
+   "doubtfulPercent": 0.3,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 59.14,
+    "shares": 193694734,
+    "debt": 4235000000,
+    "cash": 736007000,
+    "total": 3305154000,
+    "sales": 3221253000,
+    "haramSales": 0,
+    "haramOther": 74904000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 8997000
+   },
+   "zakah": {
+    "perShare": 20.2413,
+    "date": "2026-09-30",
+    "currentAssets": 3920636000,
+    "shares": 193694734,
+    "report": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000023/bmrn-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.3795,
+    "borrowing": 0.0698,
+    "doubtful": 0.0456,
+    "shares": 197394000,
+    "revenue": 3221253000,
+    "profit": 348901000,
+    "debt": 600000000,
+    "assets": 7594022000,
+    "inFull": 74904000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 8997000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
+   }
+  },
+  {
    "symbol": "BMY",
    "name": "BRISTOL MYERS SQUIBB CO",
    "verdict": "Not Compliant",
@@ -5546,6 +6243,45 @@
     "debt": "A",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "BPOP",
+   "name": "POPULAR, INC.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 12.5,
+   "cashPercent": 365.8,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 150.82,
+    "shares": 62399243,
+    "debt": 1172925000,
+    "cash": 34427903000,
+    "debtParts": [
+     [
+      "Other short-term borrowings",
+      486697000
+     ],
+     [
+      "Notes payable",
+      686228000
+     ]
+    ],
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": null
    }
   },
   {
@@ -5971,6 +6707,60 @@
    }
   },
   {
+   "symbol": "BTSG",
+   "name": "BrightSpring Health Services, Inc.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 20,
+   "cashPercent": 6.4,
+   "haramPercent": 0.03,
+   "doubtfulPercent": 0,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 56.11,
+    "shares": 198984612,
+    "debt": 2237644000,
+    "cash": 717840000,
+    "total": 12915043720,
+    "sales": 12910564000,
+    "haramSales": 0,
+    "haramOther": 4479720,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 13.8994,
+    "date": "2026-09-30",
+    "currentAssets": 2765757000,
+    "shares": 198984612,
+    "report": "https://www.sec.gov/Archives/edgar/data/1865782/000186578226000012/btsg-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0204,
+    "estimated": true,
+    "borrowing": 0.1738,
+    "doubtful": 0,
+    "shares": 219774000,
+    "revenue": 12910564000,
+    "profit": 190666000,
+    "debt": 2569744000,
+    "assets": 6413311000,
+    "inFull": 4479720,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "BURL",
    "name": "Burlington Stores, Inc.",
    "verdict": "Halal",
@@ -6099,6 +6889,58 @@
     "debt": "C",
     "cash": "B",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "BWXT",
+   "name": "BWX Technologies, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 71.58% of total income (limit 5%): Weapons and war: its government segment, mostly reactors for navy submarines and aircraft carriers.",
+   "debtPercent": 12.5,
+   "cashPercent": 3.6,
+   "haramPercent": 71.58,
+   "doubtfulPercent": 2.7,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 175.89,
+    "shares": 91625197,
+    "debt": 2021883000,
+    "cash": 577318000,
+    "total": 3316176000,
+    "sales": 3198425000,
+    "haramSales": 2350842375,
+    "haramOther": 23028000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 89751000
+   },
+   "zakah": {
+    "perShare": 19.6655,
+    "date": "2026-09-30",
+    "currentAssets": 1801858000,
+    "shares": 91625197,
+    "report": "https://www.sec.gov/Archives/edgar/data/1486957/000148695726000051/bwxt-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 2.8828,
+    "borrowing": 0.8451,
+    "doubtful": 0.9771,
+    "shares": 91856013,
+    "revenue": 3198425000,
+    "profit": 328945000,
+    "debt": 2015983000,
+    "assets": 4271495000,
+    "inFull": 23028000,
+    "haramSales": 2350842375,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 89751000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -6283,6 +7125,60 @@
     "debt": "F",
     "cash": "F",
     "income": "F"
+   }
+  },
+  {
+   "symbol": "CACI",
+   "name": "CACI INTERNATIONAL INC /DE/",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 37.4% of market value (limit 30%).",
+   "debtPercent": 37.4,
+   "cashPercent": 2.2,
+   "haramPercent": 0.09,
+   "doubtfulPercent": 4.4,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-06-30",
+   "amounts": {
+    "price": 584.83,
+    "shares": 22211835,
+    "debt": 4864438000,
+    "cash": 279389000,
+    "total": 9576717110,
+    "sales": 9567779000,
+    "haramSales": 0,
+    "haramOther": 8938110,
+    "doubtfulSales": 421285000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 109.4554,
+    "date": "2026-09-30",
+    "currentAssets": 2431205000,
+    "shares": 22211835,
+    "report": "https://www.sec.gov/Archives/edgar/data/16058/000162828026066827/caci-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-06-30",
+    "haram": 0.4031,
+    "estimated": true,
+    "borrowing": 5.0401,
+    "doubtful": 1.0639,
+    "shares": 22176000,
+    "revenue": 9567779000,
+    "profit": 535808000,
+    "debt": 4931125000,
+    "assets": 11819644000,
+    "inFull": 8938110,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 421285000,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -6950,6 +7846,58 @@
    }
   },
   {
+   "symbol": "CCK",
+   "name": "CROWN HOLDINGS, INC.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 49.3% of market value (limit 30%).",
+   "debtPercent": 49.3,
+   "cashPercent": 5.3,
+   "haramPercent": 0.44,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 110.33,
+    "shares": 108051473,
+    "debt": 5878000000,
+    "cash": 629000000,
+    "total": 12424000000,
+    "sales": 12365000000,
+    "haramSales": 0,
+    "haramOther": 55000000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 4000000
+   },
+   "zakah": {
+    "perShare": 45.4876,
+    "date": "2026-09-30",
+    "currentAssets": 4915000000,
+    "shares": 108051473,
+    "report": "https://www.sec.gov/Archives/edgar/data/1219601/000162828026067841/cck-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.4752,
+    "borrowing": 1.3323,
+    "doubtful": 0.0346,
+    "shares": 115740000,
+    "revenue": 12365000000,
+    "profit": 738000000,
+    "debt": 5964000000,
+    "assets": 14272000000,
+    "inFull": 55000000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 4000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "CCL",
    "name": "Carnival Corp Ltd.",
    "verdict": "Not Compliant",
@@ -7397,6 +8345,64 @@
     "debt": "F",
     "cash": "F",
     "income": null
+   }
+  },
+  {
+   "symbol": "CG",
+   "name": "Carlyle Group Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 89.4% of market value (limit 30%).",
+   "debtPercent": 89.4,
+   "cashPercent": 15.8,
+   "haramPercent": 30.1,
+   "doubtfulPercent": 2.5,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 46.59,
+    "shares": 353914742,
+    "debt": 14732700000,
+    "cash": 2605000000,
+    "debtParts": [
+     [
+      "Debt obligations",
+      3016700000
+     ],
+     [
+      "Loans payable of Consolidated Funds",
+      11716000000
+     ]
+    ],
+    "total": 7090600000,
+    "sales": 4779800000,
+    "haramSales": 0,
+    "haramOther": 2134600000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 176200000
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 5.755,
+    "borrowing": 0.1133,
+    "doubtful": 0.475,
+    "shares": 370914035,
+    "revenue": 4779800000,
+    "profit": 808700000,
+    "debt": 3025100000,
+    "assets": 29116000000,
+    "inFull": 2134600000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 176200000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -8555,6 +9561,54 @@
    }
   },
   {
+   "symbol": "CNH",
+   "name": "CNH Industrial N.V.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 181.9% of market value (limit 30%).",
+   "debtPercent": 181.9,
+   "cashPercent": 11.4,
+   "haramPercent": 10.3,
+   "doubtfulPercent": 16.3,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 11.34,
+    "shares": 1235413682,
+    "debt": 25478000000,
+    "cash": 1590000000,
+    "total": 20938000000,
+    "sales": 18095000000,
+    "haramSales": 0,
+    "haramOther": 2157000000,
+    "doubtfulSales": 2720000000,
+    "doubtfulOther": 686000000
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 1.7242,
+    "borrowing": 0.1215,
+    "doubtful": 0.6096,
+    "shares": 1251000000,
+    "revenue": 18095000000,
+    "profit": 510000000,
+    "debt": 25478000000,
+    "assets": 42747000000,
+    "inFull": 2157000000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 2720000000,
+    "doubtfulOther": 686000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "CNM",
    "name": "Core & Main, Inc.",
    "verdict": "Halal",
@@ -8848,6 +9902,72 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 297887000,
     "doubtfulOther": 700894000
+   }
+  },
+  {
+   "symbol": "COKE",
+   "name": "Coca-Cola Consolidated, Inc.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Passes every test, but it is on the BDS boycott list.",
+   "debtPercent": 19.9,
+   "cashPercent": 2.5,
+   "haramPercent": 0.71,
+   "doubtfulPercent": 0,
+   "interestEstimated": true,
+   "balanceDate": "2026-10-02",
+   "incomeYearEnd": "2025-12-31",
+   "onBDSList": true,
+   "bdsNote": "Added by the list owner; not named on the BDS boycott guide. A separate company that makes and sells Coca-Cola's drinks in the US. Coca-Cola itself is a boycott target.",
+   "amounts": {
+    "price": 189.7,
+    "shares": 66564294,
+    "debt": 2513934000,
+    "cash": 311914000,
+    "debtParts": [
+     [
+      "Current portion of debt",
+      100000000
+     ],
+     [
+      "Long-term debt",
+      2413934000
+     ]
+    ],
+    "total": 7279623560,
+    "sales": 7228055000,
+    "haramSales": 0,
+    "haramOther": 51568560,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 25.2104,
+    "date": "2026-10-02",
+    "currentAssets": 1678115000,
+    "shares": 66564294,
+    "report": "https://www.sec.gov/Archives/edgar/data/317540/000162828026070175/coke-20261002.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.6153,
+    "estimated": true,
+    "borrowing": 2.2151,
+    "doubtful": 0,
+    "shares": 83807000,
+    "revenue": 7228055000,
+    "profit": 570582000,
+    "debt": 2800000000,
+    "assets": 4302998000,
+    "inFull": 51568560,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -9431,6 +10551,102 @@
    }
   },
   {
+   "symbol": "CR",
+   "name": "Crane Co",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 17.84% of total income (limit 5%): Weapons and war: military aircraft parts and service.",
+   "debtPercent": 8,
+   "cashPercent": 2.7,
+   "haramPercent": 17.84,
+   "doubtfulPercent": 0.4,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 200.84,
+    "shares": 57833158,
+    "debt": 928500000,
+    "cash": 315700000,
+    "total": 2324900000,
+    "sales": 2305000000,
+    "haramSales": 403375000,
+    "haramOther": 11500000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 8400000
+   },
+   "zakah": {
+    "perShare": 25.6894,
+    "date": "2026-09-30",
+    "currentAssets": 1485700000,
+    "shares": 57833158,
+    "report": "https://www.sec.gov/Archives/edgar/data/1944013/000162828026068180/cr-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 1.291,
+    "borrowing": 0.932,
+    "doubtful": 0.1433,
+    "shares": 58600000,
+    "revenue": 2305000000,
+    "profit": 366600000,
+    "debt": 1148200000,
+    "assets": 3853400000,
+    "inFull": 11500000,
+    "haramSales": 403375000,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 8400000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Issues a dollar coin and lives from the interest on the money behind it (rule 4).",
+   "debtPercent": 0,
+   "cashPercent": 354,
+   "haramPercent": 49.19,
+   "doubtfulPercent": 0.5,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 80.61,
+    "shares": 267776000,
+    "debt": 0,
+    "cash": 76415625000,
+    "total": 5457576000,
+    "sales": 2746642000,
+    "haramSales": 0,
+    "haramOther": 2684494000,
+    "doubtfulSales": 702000,
+    "doubtfulOther": 26440000,
+    "business": "Issues a dollar coin and lives from the interest on the money behind it (rule 4)."
+   },
+   "zakah": {
+    "why": "The number of shares isn't clear."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 158699000,
+    "revenue": 2746642000,
+    "profit": -69508000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "CRDO",
    "name": "Credo Technology Group Holding Ltd",
    "verdict": "Halal",
@@ -9727,6 +10943,52 @@
    }
   },
   {
+   "symbol": "CRS",
+   "name": "CARPENTER TECHNOLOGY CORP",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 6.77% of total income (limit 5%). Doubtful income is 64.9%: metals for aerospace and defense; the report doesn't give the defense part.",
+   "debtPercent": 3.4,
+   "cashPercent": 0.8,
+   "haramPercent": 0.28,
+   "doubtfulPercent": 64.9,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-06-30",
+   "amounts": {
+    "price": 414.99,
+    "shares": 49540733,
+    "debt": 691000000,
+    "cash": 159500000,
+    "total": 3139500000,
+    "sales": 3124200000,
+    "haramSales": 0,
+    "haramOther": 8800000,
+    "doubtfulSales": 2030730000,
+    "doubtfulOther": 6500000
+   },
+   "zakah": {
+    "perShare": 37.1835,
+    "date": "2026-09-30",
+    "currentAssets": 1842100000,
+    "shares": 49540733,
+    "report": "https://www.sec.gov/Archives/edgar/data/17843/000001784326000045/crs-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-06-30",
+    "haram": 0.1746,
+    "borrowing": 0.9458,
+    "doubtful": 6.9617,
+    "shares": 50400000,
+    "revenue": 3124200000,
+    "profit": 529800000,
+    "debt": 690700000,
+    "assets": 3838300000,
+    "inFull": 8800000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 2030730000,
+    "doubtfulOther": 6500000
+   }
+  },
+  {
    "symbol": "CRUS",
    "name": "CIRRUS LOGIC, INC.",
    "verdict": "Halal",
@@ -9835,6 +11097,56 @@
    "grades": {
     "overall": "C",
     "debt": "A",
+    "cash": "A",
+    "income": "C"
+   }
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 101% of market value (limit 30%).",
+   "debtPercent": 101,
+   "cashPercent": 8.9,
+   "haramPercent": 2.97,
+   "doubtfulPercent": 3.9,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 84.13,
+    "shares": 559000000,
+    "debt": 47505000000,
+    "cash": 4184000000,
+    "total": 5509530000,
+    "sales": 5131000000,
+    "haramSales": 0,
+    "haramOther": 163530000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 215000000
+   },
+   "zakah": {
+    "why": "The number of shares isn't clear."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.3751,
+    "estimated": true,
+    "borrowing": 0,
+    "doubtful": 0.4931,
+    "shares": 436000000,
+    "revenue": 5131000000,
+    "profit": -1167000000,
+    "debt": 21615000000,
+    "assets": 49302000000,
+    "inFull": 163530000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 215000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
     "cash": "A",
     "income": "C"
    }
@@ -10429,6 +11741,60 @@
    }
   },
   {
+   "symbol": "CW",
+   "name": "CURTISS WRIGHT CORP",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 37.98% of total income (limit 5%).",
+   "debtPercent": 4.2,
+   "cashPercent": 1.2,
+   "haramPercent": 38.62,
+   "doubtfulPercent": 19.8,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 634.64,
+    "shares": 36272260,
+    "debt": 957500000,
+    "cash": 281113000,
+    "total": 3550700610,
+    "sales": 3498372000,
+    "haramSales": 1348457000,
+    "haramOther": 22691610,
+    "doubtfulSales": 672526000,
+    "doubtfulOther": 29637000
+   },
+   "zakah": {
+    "perShare": 59.7095,
+    "date": "2026-09-30",
+    "currentAssets": 2165798000,
+    "shares": 36272260,
+    "report": "https://www.sec.gov/Archives/edgar/data/26324/000162828026070951/cw-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 5.5629,
+    "estimated": true,
+    "borrowing": 1.1803,
+    "doubtful": 3.2613,
+    "shares": 37631000,
+    "revenue": 3498372000,
+    "profit": 484228000,
+    "debt": 957884000,
+    "assets": 5221292000,
+    "inFull": 22691610,
+    "haramSales": 1348457000,
+    "doubtfulSalesAmount": 672526000,
+    "doubtfulOther": 29637000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "D",
    "name": "DOMINION ENERGY, INC",
    "verdict": "Not Compliant",
@@ -10571,6 +11937,70 @@
     "debt": "C",
     "cash": "A",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "DAR",
+   "name": "DARLING INGREDIENTS INC.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 40% of market value (limit 30%).",
+   "debtPercent": 40,
+   "cashPercent": 1.4,
+   "haramPercent": 0.08,
+   "doubtfulPercent": 52,
+   "interestEstimated": true,
+   "balanceDate": "2026-10-03",
+   "incomeYearEnd": "2026-01-03",
+   "amounts": {
+    "price": 56.24,
+    "shares": 154935065,
+    "debt": 3488442000,
+    "cash": 121716000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      74009000
+     ],
+     [
+      "Long-term debt, net of current portion",
+      3414433000
+     ]
+    ],
+    "total": 6154383320,
+    "sales": 6135877000,
+    "haramSales": 0,
+    "haramOther": 4939320,
+    "doubtfulSales": 3188990000,
+    "doubtfulOther": 13227000
+   },
+   "zakah": {
+    "perShare": 10.3539,
+    "date": "2026-10-03",
+    "currentAssets": 1604179000,
+    "shares": 154935065,
+    "report": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000029/dar-20261003.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-01-03",
+    "haram": 0.0308,
+    "estimated": true,
+    "borrowing": 0.0735,
+    "doubtful": 0.2864,
+    "shares": 160157000,
+    "revenue": 6135877000,
+    "profit": 62804000,
+    "debt": 3862243000,
+    "assets": 10298782000,
+    "inFull": 4939320,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 3188990000,
+    "doubtfulOther": 13227000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -13294,6 +14724,58 @@
    }
   },
   {
+   "symbol": "ELAN",
+   "name": "Elanco Animal Health Inc",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 28.5,
+   "cashPercent": 3.8,
+   "haramPercent": 0.9,
+   "doubtfulPercent": 1.5,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 24.22,
+    "shares": 499827067,
+    "debt": 3449000000,
+    "cash": 465000000,
+    "total": 4758000000,
+    "sales": 4715000000,
+    "haramSales": 0,
+    "haramOther": 43000000,
+    "doubtfulSales": 72000000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 7.4546,
+    "date": "2026-09-30",
+    "currentAssets": 3726000000,
+    "shares": 499827067,
+    "report": "https://www.sec.gov/Archives/edgar/data/1739104/000173910426000057/elan-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0866,
+    "borrowing": 0,
+    "doubtful": 0,
+    "shares": 496400000,
+    "revenue": 4715000000,
+    "profit": -232000000,
+    "debt": 3943000000,
+    "assets": 13358000000,
+    "inFull": 43000000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 72000000,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "ELF",
    "name": "e.l.f. Beauty, Inc.",
    "verdict": "Halal",
@@ -13893,6 +15375,60 @@
    }
   },
   {
+   "symbol": "EQH",
+   "name": "Equitable Holdings, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Insurance and retirement products (rule 4).",
+   "debtPercent": 58.5,
+   "cashPercent": 144.5,
+   "haramPercent": 29.69,
+   "doubtfulPercent": 7.1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 46.97,
+    "shares": 266677313,
+    "debt": 7326000000,
+    "cash": 18106000000,
+    "debtParts": [
+     [
+      "Long-term debt",
+      3841000000
+     ],
+     [
+      "Notes issued by consolidated variable interest entities, at fair value using the fair value option",
+      3485000000
+     ]
+    ],
+    "total": 18468000000,
+    "sales": 11665000000,
+    "haramSales": 0,
+    "haramOther": 5484000000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 1319000000,
+    "business": "Insurance and retirement products (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 298100000,
+    "revenue": 11665000000,
+    "profit": -1380000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "EQIX",
    "name": "EQUINIX INC",
    "verdict": "Halal",
@@ -14455,6 +15991,54 @@
    }
   },
   {
+   "symbol": "EVR",
+   "name": "Evercore Inc.",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 12.67% of total income (limit 5%). Doubtful income is 87.7%: advice and underwriting fees that can include debt deals.",
+   "debtPercent": 4.2,
+   "cashPercent": 22.3,
+   "haramPercent": 3.9,
+   "doubtfulPercent": 87.7,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 313.38,
+    "shares": 40922000,
+    "debt": 540127000,
+    "cash": 2865540000,
+    "total": 4149237520,
+    "sales": 3880084000,
+    "haramSales": 0,
+    "haramOther": 161972520,
+    "doubtfulSales": 3530876440,
+    "doubtfulOther": 107181000
+   },
+   "zakah": {
+    "perShare": 89.3277,
+    "date": "2026-09-30",
+    "currentAssets": 3655468000,
+    "shares": 40922000,
+    "report": "https://www.sec.gov/Archives/edgar/data/1360901/000162828026070100/evr-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 3.8445,
+    "estimated": true,
+    "borrowing": 0.7712,
+    "doubtful": 15.3291,
+    "shares": 42131000,
+    "revenue": 3880084000,
+    "profit": 591922000,
+    "debt": 588224000,
+    "assets": 5358097000,
+    "inFull": 161972520,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 3530876440,
+    "doubtfulOther": 107181000
+   }
+  },
+  {
    "symbol": "EVRG",
    "name": "Evergy, Inc.",
    "verdict": "Not Compliant",
@@ -14581,6 +16165,35 @@
     "debt": "A",
     "cash": "A",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "EWBC",
+   "name": "EAST WEST BANCORP INC",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 0.2,
+   "cashPercent": 27.6,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 122.52,
+    "shares": 137037321,
+    "debt": 35380000,
+    "cash": 4635318000,
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "C",
+    "income": null
    }
   },
   {
@@ -15249,6 +16862,60 @@
    }
   },
   {
+   "symbol": "FCNCA",
+   "name": "FIRST CITIZENS BANCSHARES INC /DE/",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 104.7,
+   "cashPercent": 4.2,
+   "haramPercent": 71.42,
+   "doubtfulPercent": 1.6,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 2077.43,
+    "shares": 11250519,
+    "debt": 24470000000,
+    "cash": 981000000,
+    "debtParts": [
+     [
+      "Short-term borrowings",
+      116000000
+     ],
+     [
+      "Long-term borrowings",
+      24354000000
+     ]
+    ],
+    "total": 4024000000,
+    "sales": 1096000000,
+    "haramSales": 0,
+    "haramOther": 2874000000,
+    "doubtfulSales": 40763509,
+    "doubtfulOther": 24000000,
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 169.6603,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 13002455,
+    "revenue": 1096000000,
+    "profit": 2206000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "FCX",
    "name": "FREEPORT-MCMORAN INC",
    "verdict": "Halal",
@@ -15674,6 +17341,45 @@
     "debt": "A",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "FHN",
+   "name": "FIRST HORIZON CORP",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 36.6,
+   "cashPercent": 18.1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 23.9,
+    "shares": 470863790,
+    "debt": 4123000000,
+    "cash": 2037000000,
+    "debtParts": [
+     [
+      "Short-term borrowings",
+      2804000000
+     ],
+     [
+      "Term borrowings",
+      1319000000
+     ]
+    ],
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": null
    }
   },
   {
@@ -16166,6 +17872,54 @@
     "debt": "C",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "FLUT",
+   "name": "Flutter Entertainment plc",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Gambling (rule 4).",
+   "debtPercent": 67.2,
+   "cashPercent": 9.9,
+   "haramPercent": 2.28,
+   "doubtfulPercent": 46,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 106.11,
+    "shares": 173871245,
+    "debt": 12390000000,
+    "cash": 1818000000,
+    "total": 16855000000,
+    "sales": 16383000000,
+    "haramSales": 0,
+    "haramOther": 384000000,
+    "doubtfulSales": 7751000000,
+    "doubtfulOther": 0,
+    "business": "Gambling (rule 4)."
+   },
+   "zakah": {
+    "perShare": 28.4578,
+    "date": "2026-09-30",
+    "currentAssets": 4948000000,
+    "shares": 173871245,
+    "report": "https://www.sec.gov/Archives/edgar/data/1635327/000163532726000059/flut-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 177000000,
+    "revenue": 16383000000,
+    "profit": -310000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "Review"
    }
   },
   {
@@ -17852,6 +19606,54 @@
    }
   },
   {
+   "symbol": "GLPI",
+   "name": "Gaming & Leisure Properties, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 63.8% of market value (limit 30%).",
+   "debtPercent": 63.8,
+   "cashPercent": 1.3,
+   "haramPercent": 4.2,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 43.51,
+    "shares": 290923261,
+    "debt": 8080546000,
+    "cash": 165752000,
+    "total": 1428024000,
+    "sales": 1367943000,
+    "haramSales": 0,
+    "haramOther": 59956000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.2141,
+    "borrowing": 0.8221,
+    "doubtful": 0,
+    "shares": 280043000,
+    "revenue": 1367943000,
+    "profit": 825111000,
+    "debt": 7203731000,
+    "assets": 12909609000,
+    "inFull": 59956000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "C"
+   }
+  },
+  {
    "symbol": "GLW",
    "name": "CORNING INC /NY",
    "verdict": "Halal",
@@ -18056,6 +19858,58 @@
     "debt": "F",
     "cash": "F",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "GME",
+   "name": "GameStop Corp.",
+   "verdict": "Not Compliant",
+   "reason": "Cash and interest-paying investments are 45% of market value (limit 30%).",
+   "debtPercent": 24.1,
+   "cashPercent": 45,
+   "haramPercent": 6.94,
+   "doubtfulPercent": 0.3,
+   "balanceDate": "2026-10-31",
+   "incomeYearEnd": "2026-01-31",
+   "amounts": {
+    "price": 22.86,
+    "shares": 504885143,
+    "debt": 2779500000,
+    "cash": 5191800000,
+    "total": 3913400000,
+    "sales": 3629900000,
+    "haramSales": 0,
+    "haramOther": 271500000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 12000000
+   },
+   "zakah": {
+    "perShare": 11.671,
+    "date": "2026-10-31",
+    "currentAssets": 5892500000,
+    "shares": 504885143,
+    "report": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/gme-20261031.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-01-31",
+    "haram": 0.4944,
+    "borrowing": 0.1527,
+    "doubtful": 0.0219,
+    "shares": 549100000,
+    "revenue": 3629900000,
+    "profit": 418400000,
+    "debt": 4164300000,
+    "assets": 10388400000,
+    "inFull": 271500000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 12000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "F",
+    "income": "F"
    }
   },
   {
@@ -18758,6 +20612,52 @@
     "debt": "A",
     "cash": "B",
     "income": "C"
+   }
+  },
+  {
+   "symbol": "GWRE",
+   "name": "Guidewire Software, Inc.",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 12.87% of total income (limit 5%). Doubtful income is 96.8%: software for insurance companies.",
+   "debtPercent": 5.5,
+   "cashPercent": 9.1,
+   "haramPercent": 3.19,
+   "doubtfulPercent": 96.8,
+   "balanceDate": "2026-10-31",
+   "incomeYearEnd": "2026-07-31",
+   "amounts": {
+    "price": 149.96,
+    "shares": 82631323,
+    "debt": 678985000,
+    "cash": 1128656000,
+    "total": 1523927000,
+    "sales": 1475363000,
+    "haramSales": 0,
+    "haramOther": 48564000,
+    "doubtfulSales": 1475363000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 18.3876,
+    "date": "2026-10-31",
+    "currentAssets": 1519391000,
+    "shares": 82631323,
+    "report": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000081/gwre-20261031.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-07-31",
+    "haram": 0.5686,
+    "borrowing": 0.2279,
+    "doubtful": 1.6308,
+    "shares": 85405177,
+    "revenue": 1475363000,
+    "profit": 139283000,
+    "debt": 720188000,
+    "assets": 2576946000,
+    "inFull": 48564000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 1475363000,
+    "doubtfulOther": 0
    }
   },
   {
@@ -20331,6 +22231,60 @@
    }
   },
   {
+   "symbol": "HUT",
+   "name": "Hut 8 Corp.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 83.3% of market value (limit 30%).",
+   "debtPercent": 83.3,
+   "cashPercent": 2,
+   "haramPercent": 21.26,
+   "doubtfulPercent": 2.8,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 77.26,
+    "shares": 120037556,
+    "debt": 7726410000,
+    "cash": 186929000,
+    "total": 309677740,
+    "sales": 235118000,
+    "haramSales": 0,
+    "haramOther": 65832740,
+    "doubtfulSales": 0,
+    "doubtfulOther": 8727000
+   },
+   "zakah": {
+    "perShare": 62.4424,
+    "date": "2026-09-30",
+    "currentAssets": 7495429000,
+    "shares": 120037556,
+    "report": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/hut-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.625,
+    "estimated": true,
+    "borrowing": 0,
+    "doubtful": 0.0829,
+    "shares": 105328890,
+    "revenue": 235118000,
+    "profit": -226149000,
+    "debt": 408874000,
+    "assets": 2753720000,
+    "inFull": 65832740,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 8727000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "HWM",
    "name": "Howmet Aerospace Inc.",
    "verdict": "Not Compliant",
@@ -21289,6 +23243,68 @@
    }
   },
   {
+   "symbol": "IONQ",
+   "name": "IonQ, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 22.15% of total income (limit 5%).",
+   "debtPercent": 0.4,
+   "cashPercent": 9.5,
+   "haramPercent": 22.15,
+   "doubtfulPercent": 26.4,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 40.32,
+    "shares": 432462651,
+    "debt": 65610000,
+    "cash": 1662394000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      8849000
+     ],
+     [
+      "Long-term debt, net of current portion",
+      56761000
+     ]
+    ],
+    "total": 252752000,
+    "sales": 130016000,
+    "haramSales": 0,
+    "haramOther": 55997000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 66739000
+   },
+   "zakah": {
+    "perShare": 3.5567,
+    "date": "2026-09-30",
+    "currentAssets": 1538137000,
+    "shares": 432462651,
+    "report": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1295,
+    "borrowing": 0,
+    "doubtful": 0.1543,
+    "shares": 432462651,
+    "revenue": 130016000,
+    "profit": -510378000,
+    "debt": 0,
+    "assets": 6570358000,
+    "inFull": 55997000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 66739000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "IONS",
    "name": "IONIS PHARMACEUTICALS INC",
    "verdict": "Not Compliant",
@@ -21355,6 +23371,58 @@
     "debt": "B",
     "cash": "C",
     "income": "F"
+   }
+  },
+  {
+   "symbol": "IOT",
+   "name": "Samsara Inc.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 0,
+   "cashPercent": 6.4,
+   "haramPercent": 3.2,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-10-31",
+   "incomeYearEnd": "2026-01-31",
+   "amounts": {
+    "price": 35.4,
+    "shares": 595693193,
+    "debt": 0,
+    "cash": 1338993000,
+    "total": 1672117000,
+    "sales": 1618635000,
+    "haramSales": 0,
+    "haramOther": 53482000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 2.6664,
+    "date": "2026-10-31",
+    "currentAssets": 1588334000,
+    "shares": 595693193,
+    "report": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026077929/iot-20261031.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-01-31",
+    "haram": 0.0933,
+    "borrowing": 0,
+    "doubtful": 0,
+    "shares": 573483155,
+    "revenue": 1618635000,
+    "profit": -9117000,
+    "debt": 0,
+    "assets": 2540674000,
+    "inFull": 53482000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -21768,6 +23836,62 @@
    }
   },
   {
+   "symbol": "ITT",
+   "name": "ITT INC.",
+   "verdict": "Doubtful",
+   "reason": "Aerospace and defense parts are 18% of sales. The report doesn't give the defense part.",
+   "debtPercent": 19.6,
+   "cashPercent": 3.1,
+   "haramPercent": 0.37,
+   "doubtfulPercent": 18,
+   "balanceDate": "2026-10-03",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 201.38,
+    "shares": 89200000,
+    "debt": 3513400000,
+    "cash": 558100000,
+    "debtParts": [
+     [
+      "Short-term borrowings",
+      707300000
+     ],
+     [
+      "Non-current portion of long-term debt",
+      2806100000
+     ]
+    ],
+    "total": 3953600000,
+    "sales": 3938500000,
+    "haramSales": 0,
+    "haramOther": 14600000,
+    "doubtfulSales": 712000000,
+    "doubtfulOther": 500000
+   },
+   "zakah": {
+    "perShare": 31.2422,
+    "date": "2026-10-03",
+    "currentAssets": 2786800000,
+    "shares": 89200000,
+    "report": "https://www.sec.gov/Archives/edgar/data/216228/000021622826000076/itt-20261003.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1827,
+    "borrowing": 0.3788,
+    "doubtful": 1.1104,
+    "shares": 79900000,
+    "revenue": 3938500000,
+    "profit": 488000000,
+    "debt": 782800000,
+    "assets": 6310400000,
+    "inFull": 14600000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 712000000,
+    "doubtfulOther": 500000
+   }
+  },
+  {
    "symbol": "ITW",
    "name": "ILLINOIS TOOL WORKS INC",
    "verdict": "Halal",
@@ -21988,6 +24112,58 @@
     "debt": "A",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "JAZZ",
+   "name": "Jazz Pharmaceuticals plc",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 40.2% of market value (limit 30%).",
+   "debtPercent": 40.2,
+   "cashPercent": 20.4,
+   "haramPercent": 1.97,
+   "doubtfulPercent": 0.3,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 218.49,
+    "shares": 64189052,
+    "debt": 5637300000,
+    "cash": 2856400000,
+    "total": 4353386000,
+    "sales": 4267586000,
+    "haramSales": 0,
+    "haramOther": 85800000,
+    "doubtfulSales": 14172000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 71.8721,
+    "date": "2026-09-30",
+    "currentAssets": 4613400000,
+    "shares": 64189052,
+    "report": "https://www.sec.gov/Archives/edgar/data/1232524/000123252426000057/jazz-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 1.407,
+    "borrowing": 0,
+    "doubtful": 0,
+    "shares": 60981000,
+    "revenue": 4267586000,
+    "profit": -356148000,
+    "debt": 5410500000,
+    "assets": 11659300000,
+    "inFull": 85800000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 14172000,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "C",
+    "income": "B"
    }
   },
   {
@@ -23463,6 +25639,61 @@
    }
   },
   {
+   "symbol": "LAMR",
+   "name": "LAMAR ADVERTISING CO/NEW",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 10.1% of total income (limit 5%). Doubtful income is 99.9%: advertising.",
+   "debtPercent": 23.6,
+   "cashPercent": 0.4,
+   "haramPercent": 0.11,
+   "doubtfulPercent": 99.9,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 145.75,
+    "shares": 101592453,
+    "debt": 3501139000,
+    "cash": 54111000,
+    "debtParts": [
+     [
+      "Current maturities of long-term debt, net of deferred financing costs of $234 and $396 in 2026 and 2025, respectively",
+      250225000
+     ],
+     [
+      "Long-term debt, net of deferred financing costs of $24,337 and $29,517 in 2026 and 2025, respectively",
+      3250914000
+     ]
+    ],
+    "total": 2344945000,
+    "sales": 2266214000,
+    "haramSales": 0,
+    "haramOther": 2584000,
+    "doubtfulSales": 2266214000,
+    "doubtfulOther": 76147000
+   },
+   "zakah": {
+    "perShare": 4.8597,
+    "date": "2026-06-30",
+    "currentAssets": 493709000,
+    "shares": 101592453
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0254,
+    "borrowing": 1.4371,
+    "doubtful": 6.5263,
+    "shares": 101634142,
+    "revenue": 2266214000,
+    "profit": 587152000,
+    "debt": 3448820000,
+    "assets": 6931954000,
+    "inFull": 2584000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 2266214000,
+    "doubtfulOther": 76147000
+   }
+  },
+  {
    "symbol": "LDOS",
    "name": "Leidos Holdings, Inc.",
    "verdict": "Not Compliant",
@@ -23654,30 +25885,20 @@
   {
    "symbol": "LEN",
    "name": "LENNAR CORP /NEW/",
-   "verdict": "Not Compliant",
-   "reason": "Debt with interest is 39.9% of market value (limit 30%).",
-   "debtPercent": 39.9,
-   "cashPercent": 13.2,
+   "verdict": "Doubtful",
+   "reason": "Debt with interest is close to the limit: 27.5% of market value on the 12-month average price (limit 30%), and 39.1% at the latest price.",
+   "debtPercent": 27.5,
+   "cashPercent": 13.3,
    "haramPercent": 0.65,
    "doubtfulPercent": 6.3,
    "interestEstimated": true,
    "balanceDate": "2026-08-31",
    "incomeYearEnd": "2025-11-30",
    "amounts": {
-    "price": 90.57,
+    "price": 90.07,
     "shares": 237756000,
-    "debt": 8594502000,
+    "debt": 5881699000,
     "cash": 2852902000,
-    "debtParts": [
-     [
-      "Homebuilding: Senior notes and other debts payable, net",
-      4297251000
-     ],
-     [
-      "Operating Segments | Homebuilding: Senior notes and other debts payable, net",
-      4297251000
-     ]
-    ],
     "total": 34620703300,
     "sales": 34186934000,
     "haramSales": 0,
@@ -23707,41 +25928,25 @@
    "heldBy": [
     "MNZL",
     "HLAL"
-   ],
-   "grades": {
-    "overall": "F",
-    "debt": "F",
-    "cash": "B",
-    "income": "A"
-   }
+   ]
   },
   {
    "symbol": "LEN-B",
    "name": "LENNAR CORP /NEW/",
-   "verdict": "Not Compliant",
-   "reason": "Debt with interest is 41.4% of market value (limit 30%).",
-   "debtPercent": 41.4,
-   "cashPercent": 13.7,
+   "verdict": "Doubtful",
+   "reason": "Debt with interest is close to the limit: 28.5% of market value on the 12-month average price (limit 30%), and 40.9% at the latest price.",
+   "debtPercent": 28.5,
+   "cashPercent": 13.8,
    "haramPercent": 0.65,
    "doubtfulPercent": 6.3,
    "interestEstimated": true,
    "balanceDate": "2026-08-31",
    "incomeYearEnd": "2025-11-30",
    "amounts": {
-    "price": 87.33,
+    "price": 86.89,
     "shares": 237756000,
-    "debt": 8594502000,
+    "debt": 5881699000,
     "cash": 2852902000,
-    "debtParts": [
-     [
-      "Homebuilding: Senior notes and other debts payable, net",
-      4297251000
-     ],
-     [
-      "Operating Segments | Homebuilding: Senior notes and other debts payable, net",
-      4297251000
-     ]
-    ],
     "total": 34620703300,
     "sales": 34186934000,
     "haramSales": 0,
@@ -23771,13 +25976,7 @@
    "heldBy": [
     "MNZL",
     "HLAL"
-   ],
-   "grades": {
-    "overall": "F",
-    "debt": "F",
-    "cash": "B",
-    "income": "A"
-   }
+   ]
   },
   {
    "symbol": "LFUS",
@@ -24483,6 +26682,58 @@
    }
   },
   {
+   "symbol": "LNG",
+   "name": "Cheniere Energy, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 45.1% of market value (limit 30%).",
+   "debtPercent": 45.1,
+   "cashPercent": 3.1,
+   "haramPercent": 0.52,
+   "doubtfulPercent": 3.3,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 261.89,
+    "shares": 204203914,
+    "debt": 24138000000,
+    "cash": 1663000000,
+    "total": 20351000000,
+    "sales": 19976000000,
+    "haramSales": 0,
+    "haramOther": 106000000,
+    "doubtfulSales": 405000000,
+    "doubtfulOther": 269000000
+   },
+   "zakah": {
+    "perShare": 23.0799,
+    "date": "2026-09-30",
+    "currentAssets": 4713000000,
+    "shares": 204203914,
+    "report": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000038/lng-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.4812,
+    "borrowing": 5.8096,
+    "doubtful": 1.7116,
+    "shares": 220300000,
+    "revenue": 19976000000,
+    "profit": 5330000000,
+    "debt": 22995000000,
+    "assets": 47882000000,
+    "inFull": 106000000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 405000000,
+    "doubtfulOther": 269000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "LNT",
    "name": "ALLIANT ENERGY CORP",
    "verdict": "Not Compliant",
@@ -24730,6 +26981,54 @@
     "overall": "C",
     "debt": "C",
     "cash": "A",
+    "income": "A"
+   }
+  },
+  {
+   "symbol": "LPLA",
+   "name": "LPL Financial Holdings Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 31.7% of market value (limit 30%).",
+   "debtPercent": 31.7,
+   "cashPercent": 11.8,
+   "haramPercent": 1.33,
+   "doubtfulPercent": 1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 316.43,
+    "shares": 77868413,
+    "debt": 7802917000,
+    "cash": 2908394000,
+    "total": 17393507000,
+    "sales": 16989479000,
+    "haramSales": 0,
+    "haramOther": 231616000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 172412000
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 2.9296,
+    "borrowing": 2.1542,
+    "doubtful": 2.1807,
+    "shares": 79061000,
+    "revenue": 16989479000,
+    "profit": 863024000,
+    "debt": 7299000000,
+    "assets": 18492753000,
+    "inFull": 231616000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 172412000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
     "income": "A"
    }
   },
@@ -26744,6 +29043,106 @@
    }
   },
   {
+   "symbol": "MKL",
+   "name": "MARKEL GROUP INC.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Insurance (rule 4).",
+   "debtPercent": 18.7,
+   "cashPercent": 27.3,
+   "haramPercent": 5.99,
+   "doubtfulPercent": 61.1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 1909.46,
+    "shares": 12229365,
+    "debt": 4359807000,
+    "cash": 6370636000,
+    "total": 16502041000,
+    "sales": 15513233000,
+    "haramSales": 0,
+    "haramOther": 988808000,
+    "doubtfulSales": 10089855000,
+    "doubtfulOther": 0,
+    "business": "Insurance (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 166.5884,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 12648000,
+    "revenue": 15513233000,
+    "profit": 2107010000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "C",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "MKSI",
+   "name": "MKS INC",
+   "verdict": "Doubtful",
+   "reason": "Sells some products to defense customers. The report doesn't give the size.",
+   "debtPercent": 21.4,
+   "cashPercent": 3.8,
+   "haramPercent": 0.35,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 261.61,
+    "shares": 67620475,
+    "debt": 3777000000,
+    "cash": 676000000,
+    "debtParts": [
+     [
+      "Short-term debt",
+      1400000000
+     ],
+     [
+      "Long-term debt, net",
+      2377000000
+     ]
+    ],
+    "total": 3945000000,
+    "sales": 3931000000,
+    "haramSales": 0,
+    "haramOther": 14000000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 45.223,
+    "date": "2026-09-30",
+    "currentAssets": 3058000000,
+    "shares": 67620475,
+    "report": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526449631/mksi-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.2068,
+    "borrowing": 1.0279,
+    "doubtful": 0,
+    "shares": 67700000,
+    "revenue": 3931000000,
+    "profit": 295000000,
+    "debt": 4150000000,
+    "assets": 8796000000,
+    "inFull": 14000000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   }
+  },
+  {
    "symbol": "MLI",
    "name": "MUELLER INDUSTRIES INC",
    "verdict": "Halal",
@@ -27112,6 +29511,122 @@
     "overall": "A",
     "debt": "A",
     "cash": "A",
+    "income": "A"
+   }
+  },
+  {
+   "symbol": "MOG-A",
+   "name": "MOOG INC.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 52.35% of total income (limit 5%).",
+   "debtPercent": 7.7,
+   "cashPercent": 0.7,
+   "haramPercent": 52.44,
+   "doubtfulPercent": 0,
+   "interestEstimated": true,
+   "balanceDate": "2026-10-03",
+   "incomeYearEnd": "2026-10-03",
+   "amounts": {
+    "price": 346.65,
+    "shares": 32018880,
+    "debt": 858681000,
+    "cash": 75609000,
+    "debtParts": [
+     [
+      "Short-term borrowings",
+      37399000
+     ],
+     [
+      "Current installments of long-term debt",
+      4688000
+     ],
+     [
+      "Long-term debt, excluding current installments",
+      816594000
+     ]
+    ],
+    "total": 4534763660,
+    "sales": 4522939000,
+    "haramSales": 2373857000,
+    "haramOther": 4128660,
+    "doubtfulSales": 0,
+    "doubtfulOther": 1891000
+   },
+   "zakah": {
+    "perShare": 84.5626,
+    "date": "2026-10-03",
+    "currentAssets": 2707601000,
+    "shares": 32018880,
+    "report": "https://www.sec.gov/Archives/edgar/data/67887/000162828026075202/mog-20261003.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-10-03",
+    "haram": 7.0122,
+    "estimated": true,
+    "borrowing": 1.1418,
+    "doubtful": 0.0591,
+    "shares": 32018880,
+    "revenue": 4522939000,
+    "profit": 419921000,
+    "debt": 858681000,
+    "assets": 4931308000,
+    "inFull": 4128660,
+    "haramSales": 2373857000,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 1891000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "MOH",
+   "name": "MOLINA HEALTHCARE, INC.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Insurance (rule 4).",
+   "debtPercent": 38.2,
+   "cashPercent": 86.9,
+   "haramPercent": 0.91,
+   "doubtfulPercent": 0.4,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 189.15,
+    "shares": 52200000,
+    "debt": 3771000000,
+    "cash": 8579000000,
+    "total": 45937000000,
+    "sales": 45426000000,
+    "haramSales": 0,
+    "haramOther": 420000000,
+    "doubtfulSales": 87000000,
+    "doubtfulOther": 91000000,
+    "business": "Insurance (rule 4)."
+   },
+   "zakah": {
+    "perShare": 239.7318,
+    "date": "2026-09-30",
+    "currentAssets": 12514000000,
+    "shares": 52200000,
+    "report": "https://www.sec.gov/Archives/edgar/data/1179929/000117992926000045/moh-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 8.9225,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 52900000,
+    "revenue": 45426000000,
+    "profit": 472000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
     "income": "A"
    }
   },
@@ -28999,6 +31514,35 @@
    }
   },
   {
+   "symbol": "NLY",
+   "name": "ANNALY CAPITAL MANAGEMENT INC",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Invests in home loans and lives from their interest (rule 4).",
+   "debtPercent": 228.4,
+   "cashPercent": 13,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 21.33,
+    "shares": 787862972,
+    "debt": 38380269000,
+    "cash": 2180894000,
+    "business": "Invests in home loans and lives from their interest (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": null
+   }
+  },
+  {
    "symbol": "NOC",
    "name": "NORTHROP GRUMMAN CORP /DE/",
    "verdict": "Not Compliant",
@@ -30218,6 +32762,121 @@
     "debt": "A",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "OGE",
+   "name": "OGE ENERGY CORP.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 59.6% of market value (limit 30%).",
+   "debtPercent": 59.6,
+   "cashPercent": 0,
+   "haramPercent": 0,
+   "doubtfulPercent": 2.3,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 47.53,
+    "shares": 206374321,
+    "debt": 5850100000,
+    "cash": 200000,
+    "debtParts": [
+     [
+      "Short-term debt",
+      135100000
+     ],
+     [
+      "Long-term debt due within one year",
+      180900000
+     ],
+     [
+      "LONG-TERM DEBT",
+      5534100000
+     ]
+    ],
+    "total": 3299524000,
+    "sales": 3260100000,
+    "haramSales": 0,
+    "haramOther": 24000,
+    "doubtfulSales": 37900000,
+    "doubtfulOther": 39400000
+   },
+   "zakah": {
+    "perShare": 3.9176,
+    "date": "2026-03-31",
+    "currentAssets": 808500000,
+    "shares": 206374321
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0001,
+    "estimated": true,
+    "borrowing": 0.4579,
+    "doubtful": 0.2216,
+    "shares": 202500000,
+    "revenue": 3260100000,
+    "profit": 470700000,
+    "debt": 5661200000,
+    "assets": 14370500000,
+    "inFull": 24000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 37900000,
+    "doubtfulOther": 39400000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
+   "symbol": "OHI",
+   "name": "OMEGA HEALTHCARE INVESTORS INC",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 15.19% of total income (limit 5%).",
+   "debtPercent": 28.3,
+   "cashPercent": 1.4,
+   "haramPercent": 15.19,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 46.7,
+    "shares": 304327000,
+    "debt": 4020927000,
+    "cash": 195897000,
+    "total": 1482572000,
+    "sales": 1190099000,
+    "haramSales": 0,
+    "haramOther": 225170000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.7384,
+    "borrowing": 0.4098,
+    "doubtful": 0,
+    "shares": 304952000,
+    "revenue": 1190099000,
+    "profit": 590185000,
+    "debt": 4256011000,
+    "assets": 10049059000,
+    "inFull": 225170000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -31764,6 +34423,60 @@
    }
   },
   {
+   "symbol": "PFGC",
+   "name": "Performance Food Group Co",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 33.1% of market value (limit 30%).",
+   "debtPercent": 33.1,
+   "cashPercent": 0.2,
+   "haramPercent": 22.1,
+   "doubtfulPercent": 77.9,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-26",
+   "incomeYearEnd": "2026-06-27",
+   "amounts": {
+    "price": 99.07,
+    "shares": 157784532,
+    "debt": 5170000000,
+    "cash": 35900000,
+    "total": 67856627000,
+    "sales": 67839500000,
+    "haramSales": 14993900000,
+    "haramOther": 5127000,
+    "doubtfulSales": 52845600000,
+    "doubtfulOther": 12000000
+   },
+   "zakah": {
+    "perShare": 50.7103,
+    "date": "2026-09-26",
+    "currentAssets": 8001300000,
+    "shares": 157784532,
+    "report": "https://www.sec.gov/Archives/edgar/data/1618673/000119312526447296/pfgc-20260926.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-06-27",
+    "haram": 0.5385,
+    "estimated": true,
+    "borrowing": 0.3054,
+    "doubtful": 1.8592,
+    "shares": 157000000,
+    "revenue": 67839500000,
+    "profit": 359300000,
+    "debt": 5031000000,
+    "assets": 18849100000,
+    "inFull": 5127000,
+    "haramSales": 14993900000,
+    "doubtfulSalesAmount": 52845600000,
+    "doubtfulOther": 12000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "PG",
    "name": "PROCTER & GAMBLE Co",
    "verdict": "Halal",
@@ -32313,6 +35026,35 @@
     "debt": "F",
     "cash": "F",
     "income": "F"
+   }
+  },
+  {
+   "symbol": "PNFP",
+   "name": "Pinnacle Financial Partners, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 68.7,
+   "cashPercent": 49.7,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 96.19,
+    "shares": 151121528,
+    "debt": 9985000000,
+    "cash": 7221000000,
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": null
    }
   },
   {
@@ -33742,6 +36484,70 @@
    }
   },
   {
+   "symbol": "RBC",
+   "name": "RBC Bearings INC",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 16.77% of total income (limit 5%): Weapons and war: the defense part (40%) of its aerospace and defense sales.",
+   "debtPercent": 4.2,
+   "cashPercent": 0.5,
+   "haramPercent": 16.93,
+   "doubtfulPercent": 0,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-26",
+   "incomeYearEnd": "2026-03-28",
+   "amounts": {
+    "price": 540.41,
+    "shares": 31661890,
+    "debt": 710500000,
+    "cash": 89300000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      700000
+     ],
+     [
+      "Long-term debt, less current portion",
+      709800000
+     ]
+    ],
+    "total": 1873723000,
+    "sales": 1870900000,
+    "haramSales": 314311200,
+    "haramOther": 2823000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 39.5997,
+    "date": "2026-09-26",
+    "currentAssets": 1253800000,
+    "shares": 31661890,
+    "report": "https://www.sec.gov/Archives/edgar/data/1324948/000121390026114396/ea0309437-10q_rbcbear.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-03-28",
+    "haram": 1.6166,
+    "estimated": true,
+    "borrowing": 0.7769,
+    "doubtful": 0,
+    "shares": 31634888,
+    "revenue": 1870900000,
+    "profit": 287600000,
+    "debt": 875500000,
+    "assets": 5122700000,
+    "inFull": 2823000,
+    "haramSales": 314311200,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "RBLX",
    "name": "Roblox Corp",
    "verdict": "Doubtful",
@@ -34202,6 +37008,50 @@
    }
   },
   {
+   "symbol": "RGA",
+   "name": "REINSURANCE GROUP OF AMERICA INC",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Insurance (rule 4).",
+   "debtPercent": 35.5,
+   "cashPercent": 33.7,
+   "haramPercent": 19.09,
+   "doubtfulPercent": 9.1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 229.76,
+    "shares": 65049910,
+    "debt": 5310000000,
+    "cash": 5041000000,
+    "total": 30411000000,
+    "sales": 23698000000,
+    "haramSales": 0,
+    "haramOther": 5806000000,
+    "doubtfulSales": 1848425834,
+    "doubtfulOther": 907000000,
+    "business": "Insurance (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 17.6946,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 66800000,
+    "revenue": 23698000000,
+    "profit": 1182000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "RGEN",
    "name": "REPLIGEN CORP",
    "verdict": "Halal",
@@ -34254,6 +37104,58 @@
     "debt": "A",
     "cash": "A",
     "income": "C"
+   }
+  },
+  {
+   "symbol": "RGLD",
+   "name": "ROYAL GOLD INC",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 0.7,
+   "cashPercent": 0.9,
+   "haramPercent": 1.34,
+   "doubtfulPercent": 2.7,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 243.18,
+    "shares": 84544408,
+    "debt": 150000000,
+    "cash": 184538000,
+    "total": 1074231000,
+    "sales": 1030471000,
+    "haramSales": 0,
+    "haramOther": 14411000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 29349000
+   },
+   "zakah": {
+    "perShare": 4.5844,
+    "date": "2026-09-30",
+    "currentAssets": 387587000,
+    "shares": 84544408,
+    "report": "https://www.sec.gov/Archives/edgar/data/85535/000008553526000051/rgld-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.2072,
+    "borrowing": 0.3163,
+    "doubtful": 0.4219,
+    "shares": 69560911,
+    "revenue": 1030471000,
+    "profit": 466281000,
+    "debt": 900000000,
+    "assets": 9537524000,
+    "inFull": 14411000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 29349000
+   },
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
    }
   },
   {
@@ -34429,6 +37331,106 @@
     "overall": "F",
     "debt": "F",
     "cash": "F",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "RKLB",
+   "name": "Rocket Lab Corp",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 8.59% of total income (limit 5%). Doubtful income is 45.5%: work for the US government, including military satellites; the report doesn't give the military part.",
+   "debtPercent": 0,
+   "cashPercent": 9.8,
+   "haramPercent": 4.04,
+   "doubtfulPercent": 45.5,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 76.04,
+    "shares": 632020915,
+    "debt": 3005000,
+    "cash": 4703849000,
+    "debtParts": [
+     [
+      "Convertible senior notes, net",
+      1289000
+     ],
+     [
+      "Long-term borrowings, net",
+      1716000
+     ]
+    ],
+    "total": 631692000,
+    "sales": 601799000,
+    "haramSales": 0,
+    "haramOther": 25512000,
+    "doubtfulSales": 282845530,
+    "doubtfulOther": 4381000
+   },
+   "zakah": {
+    "perShare": 8.3113,
+    "date": "2026-09-30",
+    "currentAssets": 5252925000,
+    "shares": 632020915,
+    "report": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0481,
+    "borrowing": 0,
+    "doubtful": 0.0083,
+    "shares": 530664781,
+    "revenue": 601799000,
+    "profit": -198209000,
+    "debt": 152395000,
+    "assets": 2324478000,
+    "inFull": 25512000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 282845530,
+    "doubtfulOther": 4381000
+   }
+  },
+  {
+   "symbol": "RKT",
+   "name": "Rocket Companies, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Home loans (rule 4).",
+   "debtPercent": 33.3,
+   "cashPercent": 6.3,
+   "haramPercent": 6.51,
+   "doubtfulPercent": 48.1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 14.99,
+    "shares": 2845400003,
+    "debt": 14187000000,
+    "cash": 2699000000,
+    "total": 15385000000,
+    "sales": 6695000000,
+    "haramSales": 0,
+    "haramOther": 1001000000,
+    "doubtfulSales": 92000000,
+    "doubtfulOther": 7313000000,
+    "business": "Home loans (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 1322362708,
+    "revenue": 6695000000,
+    "profit": -68000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
     "income": "F"
    }
   },
@@ -34624,6 +37626,102 @@
     "debt": "A",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "RNR",
+   "name": "RENAISSANCERE HOLDINGS LTD",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Insurance (rule 4).",
+   "debtPercent": 18.4,
+   "cashPercent": 8.7,
+   "haramPercent": 10.93,
+   "doubtfulPercent": 7.9,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 313.09,
+    "shares": 40409229,
+    "debt": 2331768000,
+    "cash": 1098282000,
+    "total": 15835856000,
+    "sales": 12848074000,
+    "haramSales": 0,
+    "haramOther": 1730861000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 1256921000,
+    "business": "Insurance (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 57.7057,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 46483000,
+    "revenue": 12848074000,
+    "profit": 2682334000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "ROIV",
+   "name": "Roivant Sciences Ltd.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 51.91% of total income (limit 5%).",
+   "debtPercent": 0,
+   "cashPercent": 17.7,
+   "haramPercent": 51.91,
+   "doubtfulPercent": 45.7,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-03-31",
+   "amounts": {
+    "price": 32.75,
+    "shares": 724561460,
+    "debt": 0,
+    "cash": 4207586000,
+    "total": 343131000,
+    "sales": 8260000,
+    "haramSales": 0,
+    "haramOther": 178109000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 156762000
+   },
+   "zakah": {
+    "perShare": 6.0113,
+    "date": "2026-09-30",
+    "currentAssets": 4355543000,
+    "shares": 724561460,
+    "report": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/roiv-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-03-31",
+    "haram": 0.2567,
+    "borrowing": 0,
+    "doubtful": 0.2259,
+    "shares": 693864530,
+    "revenue": 8260000,
+    "profit": -299771000,
+    "debt": 0,
+    "assets": 5708687000,
+    "inFull": 178109000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 156762000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "B",
+    "income": "F"
    }
   },
   {
@@ -35025,6 +38123,68 @@
    }
   },
   {
+   "symbol": "RRX",
+   "name": "REGAL REXNORD CORP",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 36.2% of market value (limit 30%).",
+   "debtPercent": 36.2,
+   "cashPercent": 3.7,
+   "haramPercent": 0.4,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 184.69,
+    "shares": 66597222,
+    "debt": 4452200000,
+    "cash": 449600000,
+    "debtParts": [
+     [
+      "Current Maturities of Long-Term Debt",
+      24700000
+     ],
+     [
+      "Long-Term Debt",
+      4427500000
+     ]
+    ],
+    "total": 5958200000,
+    "sales": 5934500000,
+    "haramSales": 0,
+    "haramOther": 23700000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 43.4493,
+    "date": "2026-09-30",
+    "currentAssets": 2893600000,
+    "shares": 66597222,
+    "report": "https://www.sec.gov/Archives/edgar/data/82811/000008281126000238/rbc-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.3559,
+    "borrowing": 0.7264,
+    "doubtful": 0,
+    "shares": 66599999.99999999,
+    "revenue": 5934500000,
+    "profit": 279500000,
+    "debt": 4819100000,
+    "assets": 13921000000,
+    "inFull": 23700000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "RS",
    "name": "RELIANCE, INC.",
    "verdict": "Halal",
@@ -35209,6 +38369,32 @@
     "debt": "B",
     "cash": "A",
     "income": "F"
+   }
+  },
+  {
+   "symbol": "RVMD",
+   "name": "Revolution Medicines, Inc.",
+   "verdict": "Unknown",
+   "reason": "Missing: total income.",
+   "debtPercent": 1.4,
+   "cashPercent": 10.7,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 157.19,
+    "shares": 216292323,
+    "debt": 487880000,
+    "cash": 3651385000
+   },
+   "zakah": {
+    "perShare": 18.3858,
+    "date": "2026-09-30",
+    "currentAssets": 3976698000,
+    "shares": 216292323,
+    "report": "https://www.sec.gov/Archives/edgar/data/1628171/000119312526447253/rvmd-20260930.htm"
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
    }
   },
   {
@@ -35786,6 +38972,104 @@
    }
   },
   {
+   "symbol": "SEIC",
+   "name": "SEI INVESTMENTS CO",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 11.02% of total income (limit 5%). Doubtful income is 94.8%: fees from funds and fund companies, which can include bonds and lending.",
+   "debtPercent": 0.3,
+   "cashPercent": 6.6,
+   "haramPercent": 1.54,
+   "doubtfulPercent": 94.8,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 94.4,
+    "shares": 118587861,
+    "debt": 36705000,
+    "cash": 735661000,
+    "total": 2587012000,
+    "sales": 2297381000,
+    "haramSales": 0,
+    "haramOther": 39921000,
+    "doubtfulSales": 2297381000,
+    "doubtfulOther": 155298000
+   },
+   "zakah": {
+    "perShare": 11.9041,
+    "date": "2026-09-30",
+    "currentAssets": 1411684000,
+    "shares": 118587861,
+    "report": "https://www.sec.gov/Archives/edgar/data/350894/000035089426000058/seic-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.3142,
+    "borrowing": null,
+    "doubtful": 6.851,
+    "shares": 127076000,
+    "revenue": 2297381000,
+    "profit": 715305000,
+    "inFull": 39921000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 2297381000,
+    "doubtfulOther": 155298000
+   }
+  },
+  {
+   "symbol": "SF",
+   "name": "STIFEL FINANCIAL CORP",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Investment bank that also lends (rule 4).",
+   "debtPercent": 5.6,
+   "cashPercent": 81,
+   "haramPercent": 23.39,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 75.29,
+    "shares": 160145000,
+    "debt": 673061000,
+    "cash": 9772516000,
+    "debtParts": [
+     [
+      "Senior notes, net",
+      618061000
+     ],
+     [
+      "Debentures to Stifel Financial Capital Trusts",
+      55000000
+     ]
+    ],
+    "total": 8285025000,
+    "sales": 6347533000,
+    "haramSales": 0,
+    "haramOther": 1937492000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0,
+    "business": "Investment bank that also lends (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 4.2697,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 160145000,
+    "revenue": 6347533000,
+    "profit": 683779000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "SGI",
    "name": "SOMNIGROUP INTERNATIONAL INC.",
    "verdict": "Not Compliant",
@@ -36029,6 +39313,58 @@
     "debt": "A",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "SITM",
+   "name": "SITIME Corp",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 7.06% of total income (limit 5%).",
+   "debtPercent": 8.4,
+   "cashPercent": 2.1,
+   "haramPercent": 7.06,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 173.71,
+    "shares": 90629193,
+    "debt": 1319137000,
+    "cash": 324350000,
+    "total": 351490000,
+    "sales": 326660000,
+    "haramSales": 0,
+    "haramOther": 24830000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 7.2582,
+    "date": "2026-09-30",
+    "currentAssets": 657808000,
+    "shares": 90629193,
+    "report": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.274,
+    "borrowing": 0,
+    "doubtful": 0,
+    "shares": 90629193,
+    "revenue": 326660000,
+    "profit": -42903000,
+    "debt": 0,
+    "assets": 1294699000,
+    "inFull": 24830000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -36818,6 +40154,50 @@
    }
   },
   {
+   "symbol": "SOFI",
+   "name": "SoFi Technologies, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank and lender (rule 4).",
+   "debtPercent": 17,
+   "cashPercent": 34.2,
+   "haramPercent": 25.89,
+   "doubtfulPercent": 29.8,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 17.59,
+    "shares": 1297840447,
+    "debt": 3873784000,
+    "cash": 7802241000,
+    "total": 4875752000,
+    "sales": 3613354000,
+    "haramSales": 0,
+    "haramOther": 1262398000,
+    "doubtfulSales": 1450558288,
+    "doubtfulOther": 0,
+    "business": "Bank and lender (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.3845,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 1251767000,
+    "revenue": 3613354000,
+    "profit": 481320000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "SOLS",
    "name": "Solstice Advanced Materials Inc.",
    "verdict": "Halal",
@@ -37249,6 +40629,45 @@
    }
   },
   {
+   "symbol": "SSB",
+   "name": "SouthState Bank Corp",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 10.4,
+   "cashPercent": 30.9,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 99.54,
+    "shares": 96680744,
+    "debt": 996855000,
+    "cash": 2974618000,
+    "debtParts": [
+     [
+      "Corporate and subordinated debentures",
+      696855000
+     ],
+     [
+      "Other borrowings",
+      300000000
+     ]
+    ],
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "why": "The yearly report couldn't be read."
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "F",
+    "income": null
+   }
+  },
+  {
    "symbol": "SSD",
    "name": "Simpson Manufacturing Co., Inc.",
    "verdict": "Halal",
@@ -37309,6 +40728,68 @@
    "grades": {
     "overall": "A",
     "debt": "A",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
+   "symbol": "SSNC",
+   "name": "SS&C Technologies Holdings Inc",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 42.1% of market value (limit 30%).",
+   "debtPercent": 42.1,
+   "cashPercent": 3,
+   "haramPercent": 0.13,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 75.44,
+    "shares": 234815941,
+    "debt": 7449500000,
+    "cash": 525400000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt (Note 6)",
+      260000000
+     ],
+     [
+      "Long-term debt, net of current portion (Note 6)",
+      7189500000
+     ]
+    ],
+    "total": 6280600000,
+    "sales": 6272200000,
+    "haramSales": 0,
+    "haramOther": 8400000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 24.0567,
+    "date": "2026-09-30",
+    "currentAssets": 5648900000,
+    "shares": 234815941,
+    "report": "https://www.sec.gov/Archives/edgar/data/1402436/000119312526453587/ssnc-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0332,
+    "borrowing": 0.565,
+    "doubtful": 0,
+    "shares": 253100000,
+    "revenue": 6272200000,
+    "profit": 796900000,
+    "debt": 7433400000,
+    "assets": 20711700000,
+    "inFull": 8400000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
     "cash": "A",
     "income": "A"
    }
@@ -38776,6 +42257,70 @@
    ]
   },
   {
+   "symbol": "THC",
+   "name": "TENET HEALTHCARE CORP",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 72.4% of market value (limit 30%).",
+   "debtPercent": 72.4,
+   "cashPercent": 14.6,
+   "haramPercent": 0.81,
+   "doubtfulPercent": 1.7,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 229.74,
+    "shares": 79588000,
+    "debt": 13243000000,
+    "cash": 2674000000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      164000000
+     ],
+     [
+      "Long-term debt, net of current portion",
+      13079000000
+     ]
+    ],
+    "total": 21868060000,
+    "sales": 21310000000,
+    "haramSales": 0,
+    "haramOther": 177060000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 381000000
+   },
+   "zakah": {
+    "perShare": 105.8954,
+    "date": "2026-09-30",
+    "currentAssets": 8428000000,
+    "shares": 79588000,
+    "report": "https://www.sec.gov/Archives/edgar/data/70318/000007031826000050/thc-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 1.9493,
+    "estimated": true,
+    "borrowing": 5.7479,
+    "doubtful": 4.1945,
+    "shares": 90833000,
+    "revenue": 21310000000,
+    "profit": 2367000000,
+    "debt": 13092000000,
+    "assets": 29677000000,
+    "inFull": 177060000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 381000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "B",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "THO",
    "name": "THOR INDUSTRIES INC",
    "verdict": "Halal",
@@ -39057,6 +42602,60 @@
     "debt": "C",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "TLN",
+   "name": "Talen Energy Corp",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 62.8% of market value (limit 30%).",
+   "debtPercent": 62.8,
+   "cashPercent": 2.2,
+   "haramPercent": 1.08,
+   "doubtfulPercent": 6.8,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 354.91,
+    "shares": 43505312,
+    "debt": 9689000000,
+    "cash": 335000000,
+    "total": 2837510000,
+    "sales": 2581000000,
+    "haramSales": 0,
+    "haramOther": 30510000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 192000000
+   },
+   "zakah": {
+    "perShare": 26.4795,
+    "date": "2026-09-30",
+    "currentAssets": 1152000000,
+    "shares": 43505312,
+    "report": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000086/tln-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.6677,
+    "estimated": true,
+    "borrowing": 0,
+    "doubtful": 4.202,
+    "shares": 45692000,
+    "revenue": 2581000000,
+    "profit": -219000000,
+    "debt": 6911000000,
+    "assets": 10905000000,
+    "inFull": 30510000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 192000000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -39700,6 +43299,68 @@
    }
   },
   {
+   "symbol": "TRU",
+   "name": "TransUnion",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 38.2% of market value (limit 30%).",
+   "debtPercent": 38.2,
+   "cashPercent": 6.2,
+   "haramPercent": 0.72,
+   "doubtfulPercent": 36.8,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 74.94,
+    "shares": 190700000,
+    "debt": 5456500000,
+    "cash": 883500000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      108600000
+     ],
+     [
+      "Long-term debt",
+      5347900000
+     ]
+    ],
+    "total": 4629800000,
+    "sales": 4576300000,
+    "haramSales": 0,
+    "haramOther": 33200000,
+    "doubtfulSales": 1684600000,
+    "doubtfulOther": 20300000
+   },
+   "zakah": {
+    "perShare": 11.5144,
+    "date": "2026-09-30",
+    "currentAssets": 2195800000,
+    "shares": 190700000,
+    "report": "https://www.sec.gov/Archives/edgar/data/1552033/000155203326000058/tru-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1689,
+    "borrowing": 0.5319,
+    "doubtful": 0.9559,
+    "shares": 196600000,
+    "revenue": 4576300000,
+    "profit": 455400000,
+    "debt": 5103800000,
+    "assets": 11112900000,
+    "inFull": 33200000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 1684600000,
+    "doubtfulOther": 20300000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "C"
+   }
+  },
+  {
    "symbol": "TRV",
    "name": "TRAVELERS COMPANIES, INC.",
    "verdict": "Not Compliant",
@@ -40177,6 +43838,60 @@
    }
   },
   {
+   "symbol": "TTMI",
+   "name": "TTM TECHNOLOGIES INC",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 44.04% of total income (limit 5%): Weapons and war: its aerospace and defense segment.",
+   "debtPercent": 13.5,
+   "cashPercent": 7.2,
+   "haramPercent": 45.07,
+   "doubtfulPercent": 0,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-28",
+   "incomeYearEnd": "2025-12-29",
+   "amounts": {
+    "price": 116.3,
+    "shares": 105375520,
+    "debt": 1659000000,
+    "cash": 876347000,
+    "total": 2936499980,
+    "sales": 2906345000,
+    "haramSales": 1293323525,
+    "haramOther": 30154980,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 28.1063,
+    "date": "2026-09-28",
+    "currentAssets": 2961717000,
+    "shares": 105375520,
+    "report": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-29",
+    "haram": 1.0348,
+    "estimated": true,
+    "borrowing": 0.2025,
+    "doubtful": 0,
+    "shares": 105453000,
+    "revenue": 2906345000,
+    "profit": 177448000,
+    "debt": 924150000,
+    "assets": 3840331000,
+    "inFull": 30154980,
+    "haramSales": 1293323525,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "B",
+    "cash": "A",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "TTWO",
    "name": "TAKE TWO INTERACTIVE SOFTWARE INC",
    "verdict": "Doubtful",
@@ -40224,6 +43939,48 @@
    "heldBy": [
     "HLAL"
    ]
+  },
+  {
+   "symbol": "TW",
+   "name": "Tradeweb Markets Inc.",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 10.6% of total income (limit 5%). Doubtful income is 77.3%: fees for trading bonds, interest rate swaps and credit derivatives.",
+   "debtPercent": 0,
+   "cashPercent": 8.1,
+   "haramPercent": 2.87,
+   "doubtfulPercent": 77.3,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 111.99,
+    "shares": 232134206,
+    "debt": 0,
+    "cash": 2114895000,
+    "total": 2384220000,
+    "sales": 2052429000,
+    "haramSales": 0,
+    "haramOther": 68407000,
+    "doubtfulSales": 1580370330,
+    "doubtfulOther": 263384000
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.3183,
+    "borrowing": 0,
+    "doubtful": 4.1379,
+    "shares": 214898240,
+    "revenue": 2052429000,
+    "profit": 812792000,
+    "debt": 0,
+    "assets": 8189557000,
+    "inFull": 68407000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 1580370330,
+    "doubtfulOther": 263384000
+   }
   },
   {
    "symbol": "TWLO",
@@ -40281,6 +44038,110 @@
     "debt": "A",
     "cash": "B",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "TWST",
+   "name": "Twist Bioscience Corp",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 0,
+   "cashPercent": 9.4,
+   "haramPercent": 1.88,
+   "doubtfulPercent": 0.2,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-09-30",
+   "amounts": {
+    "price": 91.18,
+    "shares": 68178692,
+    "debt": 0,
+    "cash": 581907000,
+    "total": 469092000,
+    "sales": 459433000,
+    "haramSales": 0,
+    "haramOther": 8803000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 856000
+   },
+   "zakah": {
+    "perShare": 10.8131,
+    "date": "2026-09-30",
+    "currentAssets": 737224000,
+    "shares": 68178692,
+    "report": "https://www.sec.gov/Archives/edgar/data/1581280/000158128026000061/twst-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-09-30",
+    "haram": 0.1406,
+    "borrowing": 0,
+    "doubtful": 0.0137,
+    "shares": 62615000,
+    "revenue": 459433000,
+    "profit": -130202000,
+    "debt": 0,
+    "assets": 1121808000,
+    "inFull": 8803000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 856000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "A",
+    "income": "B"
+   }
+  },
+  {
+   "symbol": "TXG",
+   "name": "10x Genomics, Inc.",
+   "verdict": "Halal",
+   "reason": "Passes every test.",
+   "debtPercent": 0,
+   "cashPercent": 10.5,
+   "haramPercent": 3.02,
+   "doubtfulPercent": 0.2,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 43.06,
+    "shares": 127691329,
+    "debt": 0,
+    "cash": 575680000,
+    "total": 663901000,
+    "sales": 642823000,
+    "haramSales": 0,
+    "haramOther": 20048000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 1030000
+   },
+   "zakah": {
+    "perShare": 5.6279,
+    "date": "2026-09-30",
+    "currentAssets": 718631000,
+    "shares": 127691329,
+    "report": "https://www.sec.gov/Archives/edgar/data/1770787/000162828026071199/txg-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1607,
+    "borrowing": 0,
+    "doubtful": 0.0083,
+    "shares": 124749885,
+    "revenue": 642823000,
+    "profit": -43544000,
+    "debt": 0,
+    "assets": 1041365000,
+    "inFull": 20048000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 1030000
+   },
+   "grades": {
+    "overall": "B",
+    "debt": "A",
+    "cash": "B",
+    "income": "B"
    }
   },
   {
@@ -40344,6 +44205,58 @@
     "debt": "A",
     "cash": "A",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "TXRH",
+   "name": "Texas Roadhouse, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 8.74% of total income (limit 5%): alcohol, 8.8% of restaurant sales.",
+   "debtPercent": 0.4,
+   "cashPercent": 1.2,
+   "haramPercent": 8.74,
+   "doubtfulPercent": 91.3,
+   "balanceDate": "2026-09-29",
+   "incomeYearEnd": "2025-12-30",
+   "amounts": {
+    "price": 179.98,
+    "shares": 65625375,
+    "debt": 50000000,
+    "cash": 141412000,
+    "total": 5884091000,
+    "sales": 5878075000,
+    "haramSales": 511392525,
+    "haramOther": 3137000,
+    "doubtfulSales": 5366682475,
+    "doubtfulOther": 2879000
+   },
+   "zakah": {
+    "perShare": 4.3253,
+    "date": "2026-09-29",
+    "currentAssets": 283849000,
+    "shares": 65625375,
+    "report": "https://www.sec.gov/Archives/edgar/data/1289460/000162828026071362/txrh-20260929.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-30",
+    "haram": 0.5777,
+    "borrowing": 0,
+    "doubtful": 5.611,
+    "shares": 66511000,
+    "revenue": 5878075000,
+    "profit": 405600000,
+    "debt": 0,
+    "assets": 3549472000,
+    "inFull": 3137000,
+    "haramSales": 511392525,
+    "doubtfulSalesAmount": 5366682475,
+    "doubtfulOther": 2879000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -40466,6 +44379,62 @@
     "debt": "B",
     "cash": "A",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "U",
+   "name": "Unity Software Inc.",
+   "verdict": "Doubtful",
+   "reason": "Haram income plus 10% of doubtful income is 9.82% of total income (limit 5%). Doubtful income is 64.1%.",
+   "debtPercent": 14.4,
+   "cashPercent": 17,
+   "haramPercent": 3.4,
+   "doubtfulPercent": 64.1,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 35.13,
+    "shares": 443828709,
+    "debt": 2238445000,
+    "cash": 2646439000,
+    "debtParts": [
+     [
+      "Current portion of convertible notes",
+      557540000
+     ],
+     [
+      "Convertible notes",
+      1680905000
+     ]
+    ],
+    "total": 1914766000,
+    "sales": 1849648000,
+    "haramSales": 0,
+    "haramOther": 65118000,
+    "doubtfulSales": 1228239000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 8.0463,
+    "date": "2026-09-30",
+    "currentAssets": 3571161000,
+    "shares": 443828709,
+    "report": "https://www.sec.gov/Archives/edgar/data/1810806/000181080626000055/unity-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1547,
+    "borrowing": 0,
+    "doubtful": 0,
+    "shares": 420914000,
+    "revenue": 1849648000,
+    "profit": -402765000,
+    "debt": 2238445000,
+    "assets": 6837606000,
+    "inFull": 65118000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 1228239000,
+    "doubtfulOther": 0
    }
   },
   {
@@ -40931,6 +44900,50 @@
    }
   },
   {
+   "symbol": "UNM",
+   "name": "Unum Group",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Insurance (rule 4).",
+   "debtPercent": 29.3,
+   "cashPercent": 285.5,
+   "haramPercent": 23.9,
+   "doubtfulPercent": 12.6,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 82.85,
+    "shares": 154982030,
+    "debt": 3765700000,
+    "cash": 36653400000,
+    "total": 17626700000,
+    "sales": 13075500000,
+    "haramSales": 0,
+    "haramOther": 4212600000,
+    "doubtfulSales": 1892000000,
+    "doubtfulOther": 333200000,
+    "business": "Insurance (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 4.2707,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 172921600,
+    "revenue": 13075500000,
+    "profit": 738500000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "C",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
    "symbol": "UNP",
    "name": "UNION PACIFIC CORP",
    "verdict": "Halal",
@@ -41187,6 +45200,64 @@
     "debt": "F",
     "cash": "F",
     "income": "F"
+   }
+  },
+  {
+   "symbol": "USFD",
+   "name": "US Foods Holding Corp.",
+   "verdict": "Doubtful",
+   "reason": "Sells food to restaurants and also to the military, and may sell pork and alcohol. The report doesn't give the size.",
+   "debtPercent": 24.7,
+   "cashPercent": 0.3,
+   "haramPercent": 0.01,
+   "doubtfulPercent": 35.4,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-26",
+   "incomeYearEnd": "2025-12-27",
+   "amounts": {
+    "price": 96.19,
+    "shares": 214691759,
+    "debt": 5104000000,
+    "cash": 54000000,
+    "debtParts": [
+     [
+      "Current portion of long-term debt",
+      152000000
+     ],
+     [
+      "Long-term debt",
+      4952000000
+     ]
+    ],
+    "total": 39431000000,
+    "sales": 39424000000,
+    "haramSales": 0,
+    "haramOther": 3000000,
+    "doubtfulSales": 13974000000,
+    "doubtfulOther": 4000000
+   },
+   "zakah": {
+    "perShare": 20.8718,
+    "date": "2026-09-26",
+    "currentAssets": 4481000000,
+    "shares": 214691759,
+    "report": "https://www.sec.gov/Archives/edgar/data/1665918/000166591826000056/usfd-20260926.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-27",
+    "haram": 0.013,
+    "estimated": true,
+    "borrowing": 0.5505,
+    "doubtful": 1.0592,
+    "shares": 230000000,
+    "revenue": 39424000000,
+    "profit": 676000000,
+    "debt": 5223000000,
+    "assets": 13943000000,
+    "inFull": 3000000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 13974000000,
+    "doubtfulOther": 4000000
    }
   },
   {
@@ -41780,6 +45851,68 @@
     "debt": "A",
     "cash": "A",
     "income": "A"
+   }
+  },
+  {
+   "symbol": "VMRK",
+   "name": "VIVMARK RESIDENTIAL",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 70.7% of market value (limit 30%).",
+   "debtPercent": 70.7,
+   "cashPercent": 0.5,
+   "haramPercent": 1.67,
+   "doubtfulPercent": 0,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 64.11,
+    "shares": 374944409,
+    "debt": 17002008000,
+    "cash": 111876000,
+    "debtParts": [
+     [
+      "Unsecured debt, net",
+      13941316000
+     ],
+     [
+      "Line of credit and commercial paper, net",
+      1021255000
+     ],
+     [
+      "Mortgage notes payable, net",
+      2039437000
+     ]
+    ],
+    "total": 3146399000,
+    "sales": 3093959000,
+    "haramSales": 0,
+    "haramOther": 52440000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.1343,
+    "borrowing": 0.5698,
+    "doubtful": 0,
+    "shares": 390411000,
+    "revenue": 3093959000,
+    "profit": 1120089000,
+    "debt": 8241242000,
+    "assets": 20746023000,
+    "inFull": 52440000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "B"
    }
   },
   {
@@ -42575,6 +46708,60 @@
    }
   },
   {
+   "symbol": "WCC",
+   "name": "WESCO INTERNATIONAL INC",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 38.3% of market value (limit 30%).",
+   "debtPercent": 38.3,
+   "cashPercent": 5.4,
+   "haramPercent": 0.17,
+   "doubtfulPercent": 0,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 322.59,
+    "shares": 48669827,
+    "debt": 6007600000,
+    "cash": 842500000,
+    "total": 23559722000,
+    "sales": 23510900000,
+    "haramSales": 0,
+    "haramOther": 39722000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 9100000
+   },
+   "zakah": {
+    "perShare": 237.075,
+    "date": "2026-09-30",
+    "currentAssets": 11538400000,
+    "shares": 48669827,
+    "report": "https://www.sec.gov/Archives/edgar/data/929008/000092900826000032/wcc-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.8025,
+    "estimated": true,
+    "borrowing": 2.2854,
+    "doubtful": 0.1838,
+    "shares": 49500000,
+    "revenue": 23510900000,
+    "profit": 640200000,
+    "debt": 5829400000,
+    "assets": 16494900000,
+    "inFull": 39722000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 9100000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "WCN",
    "name": "Waste Connections, Inc.",
    "verdict": "Halal",
@@ -43363,6 +47550,74 @@
    }
   },
   {
+   "symbol": "WPC",
+   "name": "W. P. Carey Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 54.7% of market value (limit 30%).",
+   "debtPercent": 54.7,
+   "cashPercent": 0.9,
+   "haramPercent": 1.21,
+   "doubtfulPercent": 1.8,
+   "interestEstimated": true,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 69.78,
+    "shares": 230118492,
+    "debt": 8783517000,
+    "cash": 143390000,
+    "debtParts": [
+     [
+      "Senior unsecured notes, net",
+      7357845000
+     ],
+     [
+      "Unsecured term loans, net",
+      1165910000
+     ],
+     [
+      "Unsecured revolving credit facility",
+      67388000
+     ],
+     [
+      "Non-recourse mortgages, net",
+      192374000
+     ]
+    ],
+    "total": 1969109060,
+    "sales": 1716485000,
+    "haramSales": 0,
+    "haramOther": 23871060,
+    "doubtfulSales": 0,
+    "doubtfulOther": 34960000
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.108,
+    "estimated": true,
+    "borrowing": 0.5113,
+    "doubtful": 0.1581,
+    "shares": 221112343,
+    "revenue": 1716485000,
+    "profit": 466359000,
+    "debt": 8722690000,
+    "assets": 17990232000,
+    "inFull": 23871060,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 34960000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "WRB",
    "name": "BERKLEY W R CORP",
    "verdict": "Not Compliant",
@@ -43587,6 +47842,120 @@
    }
   },
   {
+   "symbol": "WTFC",
+   "name": "WINTRUST FINANCIAL CORP",
+   "verdict": "Not Compliant",
+   "reason": "Main business: Bank (rule 4).",
+   "debtPercent": 43.4,
+   "cashPercent": 112.7,
+   "haramPercent": 98.18,
+   "doubtfulPercent": 0.2,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 148.89,
+    "shares": 67484328,
+    "debt": 4358703000,
+    "cash": 11325593000,
+    "debtParts": [
+     [
+      "Federal Home Loan Bank advances",
+      3450680000
+     ],
+     [
+      "Other borrowings",
+      355554000
+     ],
+     [
+      "Subordinated notes",
+      298903000
+     ],
+     [
+      "Junior subordinated debentures",
+      253566000
+     ]
+    ],
+    "total": 3872526000,
+    "sales": 62284000,
+    "haramSales": 0,
+    "haramOther": 3801919000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 8323000,
+    "business": "Bank (rule 4)."
+   },
+   "zakah": {
+    "why": "The company doesn't report current assets."
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 12.1343,
+    "borrowing": 0,
+    "doubtful": 0,
+    "wholeBusiness": true,
+    "shares": 67894000,
+    "revenue": 62284000,
+    "profit": 823844000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "F",
+    "income": "F"
+   }
+  },
+  {
+   "symbol": "WTRG",
+   "name": "Essential Utilities, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Debt with interest is 74.4% of market value (limit 30%).",
+   "debtPercent": 74.4,
+   "cashPercent": 0.1,
+   "haramPercent": 0.12,
+   "doubtfulPercent": 0.4,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2025-12-31",
+   "amounts": {
+    "price": 40.43,
+    "shares": 286376038,
+    "debt": 8612430000,
+    "cash": 9320000,
+    "total": 2479002000,
+    "sales": 2474615000,
+    "haramSales": 0,
+    "haramOther": 3062000,
+    "doubtfulSales": 10937000,
+    "doubtfulOther": 0
+   },
+   "zakah": {
+    "perShare": 1.6965,
+    "date": "2026-09-30",
+    "currentAssets": 485837000,
+    "shares": 286376038,
+    "report": "https://www.sec.gov/Archives/edgar/data/78128/000007812826000080/wtrg-20260930x10q.htm"
+   },
+   "purification": {
+    "yearEnd": "2025-12-31",
+    "haram": 0.0109,
+    "borrowing": 0.5484,
+    "doubtful": 0.0097,
+    "shares": 280619000,
+    "revenue": 2474615000,
+    "profit": 616369000,
+    "debt": 9719989000,
+    "assets": 19464845000,
+    "inFull": 3062000,
+    "haramSales": 0,
+    "doubtfulSalesAmount": 10937000,
+    "doubtfulOther": 0
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "F",
+    "cash": "A",
+    "income": "A"
+   }
+  },
+  {
    "symbol": "WTS",
    "name": "WATTS WATER TECHNOLOGIES INC",
    "verdict": "Halal",
@@ -43699,6 +48068,72 @@
     "debt": "C",
     "cash": "A",
     "income": "B"
+   }
+  },
+  {
+   "symbol": "WWD",
+   "name": "Woodward, Inc.",
+   "verdict": "Not Compliant",
+   "reason": "Haram income is 19.23% of total income (limit 5%): Weapons and war: defense aerospace sales lines.",
+   "debtPercent": 6.8,
+   "cashPercent": 2.5,
+   "haramPercent": 19.23,
+   "doubtfulPercent": 1.6,
+   "balanceDate": "2026-09-30",
+   "incomeYearEnd": "2026-09-30",
+   "amounts": {
+    "price": 359.84,
+    "shares": 58337934,
+    "debt": 1421806000,
+    "cash": 521610000,
+    "debtParts": [
+     [
+      "Short-term debt",
+      268621000
+     ],
+     [
+      "Current portion of long-term debt",
+      86857000
+     ],
+     [
+      "Long-term debt, less current portion",
+      1066328000
+     ]
+    ],
+    "total": 4448421000,
+    "sales": 4356925000,
+    "haramSales": 849600375,
+    "haramOther": 5776000,
+    "doubtfulSales": 0,
+    "doubtfulOther": 69894000
+   },
+   "zakah": {
+    "perShare": 40.6886,
+    "date": "2026-09-30",
+    "currentAssets": 2373688000,
+    "shares": 58337934,
+    "report": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm"
+   },
+   "purification": {
+    "yearEnd": "2026-09-30",
+    "haram": 1.9456,
+    "borrowing": 1.2636,
+    "doubtful": 1.1439,
+    "shares": 61101000,
+    "revenue": 4356925000,
+    "profit": 579996000,
+    "debt": 1421806000,
+    "assets": 5340654000,
+    "inFull": 5776000,
+    "haramSales": 849600375,
+    "doubtfulSalesAmount": 0,
+    "doubtfulOther": 69894000
+   },
+   "grades": {
+    "overall": "F",
+    "debt": "A",
+    "cash": "A",
+    "income": "F"
    }
   },
   {
@@ -44407,22 +48842,22 @@
    "symbol": "ZM",
    "name": "Zoom Communications, Inc.",
    "verdict": "Not Compliant",
-   "reason": "Haram income is 5.33% of total income (limit 5%).",
+   "reason": "Haram income is 5.15% of total income (limit 5%).",
    "debtPercent": 0,
    "cashPercent": 26.8,
-   "haramPercent": 5.33,
-   "doubtfulPercent": 15.7,
+   "haramPercent": 5.15,
+   "doubtfulPercent": 15.8,
    "balanceDate": "2026-10-31",
    "incomeYearEnd": "2026-01-31",
    "amounts": {
-    "price": 91.47,
+    "price": 91.48,
     "shares": 297687677,
     "debt": 0,
     "cash": 7297099000,
-    "total": 6167421000,
+    "total": 6155837000,
     "sales": 4868769000,
     "haramSales": 0,
-    "haramOther": 328830000,
+    "haramOther": 317246000,
     "doubtfulSales": 0,
     "doubtfulOther": 969822000
    },
@@ -44435,7 +48870,7 @@
    },
    "purification": {
     "yearEnd": "2026-01-31",
-    "haram": 1.0699,
+    "haram": 1.0323,
     "borrowing": 0,
     "doubtful": 3.1556,
     "shares": 307333185,
@@ -44443,7 +48878,7 @@
     "profit": 1900148000,
     "debt": 0,
     "assets": 11960416000,
-    "inFull": 328830000,
+    "inFull": 317246000,
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 969822000
@@ -44961,9 +49396,9 @@
     }
    ],
    "zakah": {
-    "rate": 0.0953,
-    "atProxy": 0.0067,
-    "date": "2026-12-23"
+    "rate": 0.0949,
+    "atProxy": 0.0068,
+    "date": "2026-12-29"
    },
    "purification": {
     "percentOfDividends": 0.87,
@@ -45003,9 +49438,9 @@
    "note": "No company on the BDS boycott list found in the holdings of 12/29/2026.",
    "holdingsDate": "2026-12-29",
    "zakah": {
-    "rate": 0.2569,
-    "atProxy": 0.7596,
-    "date": "2026-12-23"
+    "rate": 0.2539,
+    "atProxy": 0.7611,
+    "date": "2026-12-29"
    },
    "purification": {
     "percentOfDividends": 0.66,
@@ -45034,9 +49469,9 @@
     }
    ],
    "zakah": {
-    "rate": 0.1742,
-    "atProxy": 0.4452,
-    "date": "2026-12-23"
+    "rate": 0.171,
+    "atProxy": 0.4419,
+    "date": "2026-12-29"
    },
    "purification": {
     "percentOfDividends": 1.3,
@@ -45057,9 +49492,9 @@
    "note": "No company on the BDS boycott list found in the holdings of 12/29/2026.",
    "holdingsDate": "2026-12-29",
    "zakah": {
-    "rate": 0.3052,
-    "atProxy": 0.9816,
-    "date": "2026-12-23"
+    "rate": 0.3041,
+    "atProxy": 0.9832,
+    "date": "2026-12-29"
    },
    "purification": {
     "percentOfDividends": 1.01,
@@ -45098,8 +49533,8 @@
     }
    ],
    "zakah": {
-    "rate": 0.6206,
-    "atProxy": 0.1827,
+    "rate": 0.6199,
+    "atProxy": 0.1828,
     "date": "2026-10-31"
    },
    "purification": {
@@ -45137,8 +49572,8 @@
     }
    ],
    "zakah": {
-    "rate": 0.6206,
-    "atProxy": 0.1827,
+    "rate": 0.6199,
+    "atProxy": 0.1828,
     "date": "2026-10-31"
    },
    "purification": {
@@ -45176,8 +49611,8 @@
     }
    ],
    "zakah": {
-    "rate": 0.2436,
-    "atProxy": 0.3745,
+    "rate": 0.2421,
+    "atProxy": 0.3739,
     "date": "2026-10-31"
    },
    "purification": {
@@ -45215,8 +49650,8 @@
     }
    ],
    "zakah": {
-    "rate": 0.2436,
-    "atProxy": 0.3745,
+    "rate": 0.2421,
+    "atProxy": 0.3739,
     "date": "2026-10-31"
    },
    "purification": {
@@ -45254,8 +49689,8 @@
     }
    ],
    "zakah": {
-    "rate": 0.2404,
-    "atProxy": 0.3761,
+    "rate": 0.2389,
+    "atProxy": 0.3755,
     "date": "2026-10-31"
    },
    "purification": {
@@ -45293,8 +49728,8 @@
     }
    ],
    "zakah": {
-    "rate": 0.2404,
-    "atProxy": 0.3761,
+    "rate": 0.2389,
+    "atProxy": 0.3755,
     "date": "2026-10-31"
    },
    "purification": {
@@ -45348,9 +49783,9 @@
     }
    ],
    "zakah": {
-    "rate": 0.1032,
+    "rate": 0.1035,
     "atProxy": 0.0124,
-    "date": "2026-12-24"
+    "date": "2026-12-29"
    },
    "purification": {
     "percentOfDividends": 5,
@@ -45373,9 +49808,9 @@
     }
    ],
    "zakah": {
-    "rate": 0.308,
-    "atProxy": 0.9886,
-    "date": "2026-12-24"
+    "rate": 0.3081,
+    "atProxy": 0.9884,
+    "date": "2026-12-29"
    },
    "purification": {
     "percentOfDividends": 5,
@@ -45388,8 +49823,8 @@
    "symbol": "VOO",
    "name": "Vanguard S&P 500 ETF",
    "verdict": "Not Compliant",
-   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 20.6% of its value and 216 of its 502 companies (43.0%). The limit is 5% for each.",
-   "note": "Banned main businesses, by value: banks and lenders 4.6%, insurance 2.2%, weapons and war 0.8%, tobacco 0.6%. Companies that fail on debt, cash or haram income: 12.2%. Not rated yet, and not counted as failing: 4 companies. Holdings of 09/30/2026.",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 20.7% of its value and 216 of its 502 companies (43.0%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: banks and lenders 4.6%, insurance 2.2%, weapons and war 0.8%, tobacco 0.6%. Companies that fail on debt, cash or haram income: 12.3%. Not rated yet, and not counted as failing: 3 companies. Holdings of 09/30/2026.",
    "holdingsDate": "2026-09-30",
    "ordinary": true,
    "zakah": {
@@ -45405,13 +49840,13 @@
    "symbol": "VTI",
    "name": "Vanguard Total Stock Market ETF",
    "verdict": "Not Compliant",
-   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 19.0% of its value and 256 of its 3460 companies (7.4%). The limit is 5% for each.",
-   "note": "Banned main businesses, by value: banks and lenders 4.1%, insurance 2.0%, weapons and war 0.8%, tobacco 0.6%. Companies that fail on debt, cash or haram income: 11.4%. Not rated yet, and not counted as failing: 2737 companies. Holdings of 09/30/2026.",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 20.4% of its value and 320 of its 3460 companies (9.2%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: banks and lenders 4.4%, insurance 2.1%, weapons and war 0.8%, tobacco 0.6%. Companies that fail on debt, cash or haram income: 12.4%. Not rated yet, and not counted as failing: 2650 companies. Holdings of 09/30/2026.",
    "holdingsDate": "2026-09-30",
    "ordinary": true,
    "zakah": {
-    "rate": 0.151,
-    "atProxy": 0.1772,
+    "rate": 0.1499,
+    "atProxy": 0.1657,
     "date": "2026-09-30"
    },
    "purification": {
@@ -45422,13 +49857,13 @@
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "verdict": "Not Compliant",
-   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 5.9% of its value and 16 of its 100 companies (16.0%). The limit is 5% for each.",
-   "note": "Companies that fail on debt, cash or haram income: 5.9%. Not rated yet, and not counted as failing: 10 companies. Holdings of 09/30/2026.",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 6.0% of its value and 17 of its 100 companies (17.0%). The limit is 5% for each.",
+   "note": "Companies that fail on debt, cash or haram income: 6.0%. Not rated yet, and not counted as failing: 8 companies. Holdings of 09/30/2026.",
    "holdingsDate": "2026-09-30",
    "ordinary": true,
    "zakah": {
-    "rate": 0.098,
-    "atProxy": 0.0346,
+    "rate": 0.0977,
+    "atProxy": 0.0329,
     "date": "2026-09-30"
    },
    "purification": {
@@ -45439,8 +49874,8 @@
    "symbol": "SCHD",
    "name": "Schwab U.S. Dividend Equity ETF",
    "verdict": "Not Compliant",
-   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 32.7% of its value and 20 of its 99 companies (20.2%). The limit is 5% for each.",
-   "note": "Banned main businesses, by value: insurance 5.1%, tobacco 2.8%, weapons and war 2.8%, banks and lenders 1.8%. Companies that fail on debt, cash or haram income: 20.2%. Not rated yet, and not counted as failing: 48 companies. Holdings of 08/31/2026.",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 33.2% of its value and 21 of its 99 companies (21.2%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: insurance 5.1%, tobacco 2.8%, weapons and war 2.8%, banks and lenders 2.2%. Companies that fail on debt, cash or haram income: 20.2%. Not rated yet, and not counted as failing: 47 companies. Holdings of 08/31/2026.",
    "holdingsDate": "2026-08-31",
    "ordinary": true,
    "zakah": {
@@ -45456,13 +49891,13 @@
    "symbol": "VUG",
    "name": "Vanguard Growth ETF",
    "verdict": "Not Compliant",
-   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 4.7% of its value and 21 of its 133 companies (15.8%). The limit is 5% for each.",
-   "note": "Companies that fail on debt, cash or haram income: 4.7%. Not rated yet, and not counted as failing: 9 companies. Holdings of 09/30/2026.",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 5.0% of its value and 24 of its 133 companies (18.0%). The limit is 5% for each.",
+   "note": "Companies that fail on debt, cash or haram income: 4.9%. Not rated yet, and not counted as failing: 4 companies. Holdings of 09/30/2026.",
    "holdingsDate": "2026-09-30",
    "ordinary": true,
    "zakah": {
-    "rate": 0.0833,
-    "atProxy": 0.0186,
+    "rate": 0.0832,
+    "atProxy": 0.0168,
     "date": "2026-09-30"
    },
    "purification": {
@@ -45490,13 +49925,13 @@
    "symbol": "VGT",
    "name": "Vanguard Information Technology ETF",
    "verdict": "Not Compliant",
-   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 4.3% of its value and 21 of its 317 companies (6.6%). The limit is 5% for each.",
-   "note": "Companies that fail on debt, cash or haram income: 4.3%. Not rated yet, and not counted as failing: 172 companies. Holdings of 08/31/2026.",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 4.3% of its value and 23 of its 317 companies (7.3%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: banks and lenders 0.1%. Companies that fail on debt, cash or haram income: 4.3%. Not rated yet, and not counted as failing: 178 companies. Holdings of 08/31/2026.",
    "holdingsDate": "2026-08-31",
    "ordinary": true,
    "zakah": {
-    "rate": 0.1014,
-    "atProxy": 0.0678,
+    "rate": 0.1011,
+    "atProxy": 0.0616,
     "date": "2026-08-31"
    },
    "purification": {

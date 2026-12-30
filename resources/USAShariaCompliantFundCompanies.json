@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "about": "Fund companies in the USA that offer Sharia-compliant funds, by the companies' own description, with the page where each one publishes its purification figures. Being on this list is not a Sharia check of a fund: check each fund yourself. Not connected to these companies; may be out of date.",
   "companies": [
+    {
+      "name": "Allied Asset Advisors (Iman Fund)",
+      "purificationUrl": "https://investaaa.com/purification/",
+      "funds": [
+        {"symbols":["IMANX"],"name":"Iman Fund","sukuk":false}
+      ]
+    },
     {
       "name": "Amana Funds (Saturna Capital)",
       "purificationUrl": "https://www.saturna.com/amana/purification-calculator",

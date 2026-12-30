@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28",
- "revision": 3,
- "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
+ "updated": "2026-12-30",
+ "revision": 1,
+ "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure. This list doesn't cover every US company or fund: one that isn't here hasn't been checked.",
  "rules": [
   {
    "rule": "Debt with interest: up to 30% of market value (12-month average).",
@@ -36,13 +36,21 @@
    "from": "Halal Mal"
   },
   {
-   "rule": "Funds that screen for Sharia compliance themselves, from a list chosen by Halal Mal: Halal.",
+   "rule": "Islamic funds from a list chosen by Halal Mal: the fund's own Sharia screening decides. Halal with no company on the BDS boycott list inside, Sharia Compliant Only with any, however small.",
+   "from": "Halal Mal"
+  },
+  {
+   "rule": "Ordinary stock funds: Not Compliant when Not Compliant companies are more than 5% of the fund's value or more than 5% of the companies it holds, else Doubtful. Never Halal.",
+   "from": "Halal Mal"
+  },
+  {
+   "rule": "A company that Islamic funds hold keeps its own result (heldBy names the funds).",
    "from": "Halal Mal"
   }
  ],
  "verdicts": {
-  "Halal": "Passes every test and isn't on the BDS boycott list.",
-  "Sharia Compliant Only": "Passes every test, but is on the BDS boycott list.",
+  "Halal": "Passes every test and isn't on the BDS boycott list. A fund: Sharia-screened, with no company on that list inside.",
+  "Sharia Compliant Only": "Passes every test, but is on the BDS boycott list. A fund: Sharia-screened, but holds companies on that list.",
   "Doubtful": "Breaks no limit, but too much of its income may be haram and the company doesn't say how much.",
   "Not Compliant": "Breaks at least one rule.",
   "Unknown": "Something needed for the tests is missing. Not a pass."
@@ -112,6 +120,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 21000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -174,6 +187,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1065000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -240,6 +256,9 @@
     "doubtfulSalesAmount": 1211000,
     "doubtfulOther": 7602000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -294,6 +313,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 230000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -362,6 +384,15 @@
     "doubtfulSalesAmount": 123301000000,
     "doubtfulOther": 1174000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -424,6 +455,14 @@
     "doubtfulSalesAmount": 2627000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "AMAGX",
+    "AMANX",
+    "AMGR",
+    "AMEI",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -479,6 +518,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -541,6 +583,13 @@
     "doubtfulSalesAmount": 17000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -647,6 +696,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 45281000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -709,6 +761,10 @@
     "doubtfulSalesAmount": 26632758000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -771,6 +827,12 @@
     "doubtfulSalesAmount": 540000000,
     "doubtfulOther": 43000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -823,6 +885,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 47420000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -890,6 +959,11 @@
     "doubtfulSalesAmount": 449000000,
     "doubtfulOther": 721000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -1009,6 +1083,13 @@
     "doubtfulSalesAmount": 430000000,
     "doubtfulOther": 7000000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -1136,6 +1217,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -1331,6 +1415,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 112300000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -1437,6 +1524,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5456000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -1661,6 +1751,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -1725,6 +1818,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 263464000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -1787,6 +1884,9 @@
     "doubtfulSalesAmount": 261535000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -1839,6 +1939,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 23487000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -1935,6 +2039,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2300000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -1997,6 +2105,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5204000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -2049,6 +2161,14 @@
     "doubtfulSalesAmount": 1403000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -2167,6 +2287,15 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 392000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -2345,6 +2474,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2904000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -2565,6 +2697,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10200000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -2688,6 +2825,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 600000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -2740,6 +2881,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -2794,6 +2938,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 813300000
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -2848,6 +2998,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -3013,7 +3166,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 5480717000,
     "doubtfulOther": 8012000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "APPF",
@@ -3059,7 +3215,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 722624720,
     "doubtfulOther": 38000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "APTV",
@@ -3116,6 +3275,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 66000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -3178,6 +3340,9 @@
     "doubtfulSalesAmount": 3371000,
     "doubtfulOther": 98484000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -3348,6 +3513,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 113086000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -3400,6 +3568,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 75584000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -3452,6 +3624,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 33911000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -3506,6 +3681,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 56000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -3570,6 +3748,17 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 330000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMANX",
+    "AMGR",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -3620,6 +3809,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -3672,6 +3864,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2900000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -3736,6 +3931,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5200000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -3798,6 +3997,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 112300000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -3902,6 +4104,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 186601000
    },
+   "heldBy": [
+    "ADJEX",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -4020,6 +4226,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -4082,6 +4291,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -4134,6 +4346,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4939000
    },
+   "heldBy": [
+    "AMAGX",
+    "AMGR",
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -4448,6 +4667,9 @@
     "doubtfulSalesAmount": 3092000000,
     "doubtfulOther": 2000000
    },
+   "heldBy": [
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -4510,6 +4732,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 232000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -4562,6 +4789,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2151000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -4726,6 +4957,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -4788,6 +5022,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 289000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -4850,6 +5087,11 @@
     "doubtfulSalesAmount": 732900000,
     "doubtfulOther": 24700000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -4901,7 +5143,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 902600000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "BKNG",
@@ -4950,6 +5195,10 @@
     "doubtfulSalesAmount": 1194000000,
     "doubtfulOther": 46000000
    },
+   "heldBy": [
+    "IMANX",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "B",
@@ -5014,6 +5263,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -5068,6 +5322,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -5280,6 +5537,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2971000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -5454,6 +5715,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -5566,7 +5830,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1638159000,
     "doubtfulOther": 2748000
-   }
+   },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ]
   },
   {
    "symbol": "BSX",
@@ -5625,6 +5893,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 121000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -5687,6 +5960,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 855000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -5749,6 +6025,10 @@
     "doubtfulSalesAmount": 29082000,
     "doubtfulOther": 48590000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -5811,6 +6091,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -6059,6 +6342,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 31000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -6121,6 +6409,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -6185,6 +6476,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 258000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -6236,7 +6532,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3742000000,
     "doubtfulOther": 1000000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "CASY",
@@ -6414,7 +6713,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1179664000,
     "doubtfulOther": 469000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "CB",
@@ -6584,6 +6886,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 40000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -6740,6 +7046,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3313000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -6806,6 +7116,14 @@
     "doubtfulSalesAmount": 475170000,
     "doubtfulOther": 71618000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -6860,6 +7178,9 @@
     "doubtfulSalesAmount": 114800000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -6927,6 +7248,10 @@
     "doubtfulSalesAmount": 2364000000,
     "doubtfulOther": 1240000000
    },
+   "heldBy": [
+    "ADJEX",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -6979,6 +7304,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11863000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -7031,6 +7359,10 @@
     "doubtfulSalesAmount": 545000000,
     "doubtfulOther": 33000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -7112,6 +7444,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7368000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -7174,6 +7509,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7900000
    },
+   "heldBy": [
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -7226,6 +7568,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10550000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -7290,6 +7635,10 @@
     "doubtfulSalesAmount": 1408959000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -7396,6 +7745,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -7510,6 +7862,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1942000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -7626,6 +7984,12 @@
     "doubtfulSalesAmount": 4613000000,
     "doubtfulOther": 20000000
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -7678,6 +8042,9 @@
     "doubtfulSalesAmount": 1328069000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -7742,6 +8109,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPTE",
+    "SPWO"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -7810,6 +8181,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -7978,7 +8352,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 11925601000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ]
   },
   {
    "symbol": "CMI",
@@ -8045,6 +8423,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 652000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -8227,6 +8610,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -8391,6 +8777,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 140139000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -8502,6 +8895,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4718000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -8566,6 +8962,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 18100000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -8618,6 +9018,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1719000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -8682,6 +9087,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1140611000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -8734,6 +9145,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -8900,6 +9314,10 @@
     "doubtfulSalesAmount": 8222000000,
     "doubtfulOther": 11000000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -8952,6 +9370,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 464000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -9052,6 +9475,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -9114,6 +9541,15 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30000000
    },
+   "heldBy": [
+    "AMAGX",
+    "AMANX",
+    "AMGR",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -9166,6 +9602,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -9218,6 +9658,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1017000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -9270,6 +9716,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 63000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -9322,6 +9771,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -9374,6 +9826,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -9436,6 +9894,16 @@
     "doubtfulSalesAmount": 15030000000,
     "doubtfulOther": 1245000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMANX",
+    "AMGR",
+    "AMEI",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -9488,6 +9956,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -9540,6 +10012,9 @@
     "doubtfulSalesAmount": 128100000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -9602,6 +10077,10 @@
     "doubtfulSalesAmount": 530000000,
     "doubtfulOther": 14000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -9654,6 +10133,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -9706,6 +10192,10 @@
     "doubtfulSalesAmount": 9476000000,
     "doubtfulOther": 13000000
    },
+   "heldBy": [
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -9747,7 +10237,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 13000000
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "HLAL"
+   ]
   },
   {
    "symbol": "CVNA",
@@ -9795,7 +10290,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 20322000000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ]
   },
   {
    "symbol": "CVS",
@@ -9918,6 +10417,10 @@
     "doubtfulSalesAmount": 85144305,
     "doubtfulOther": 4599000000
    },
+   "heldBy": [
+    "IMANX",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -10059,6 +10562,10 @@
     "doubtfulSalesAmount": 10696000000,
     "doubtfulOther": 1212000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -10110,7 +10617,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 13717000000,
     "doubtfulOther": 5000000
-   }
+   },
+   "heldBy": [
+    "ADJEX",
+    "SPUS"
+   ]
   },
   {
    "symbol": "DCI",
@@ -10169,6 +10680,9 @@
     "doubtfulSalesAmount": 200100000,
     "doubtfulOther": 21900000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -10221,6 +10735,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28000000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -10273,6 +10793,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -10339,6 +10863,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 90120000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -10455,6 +10982,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2370000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -10509,6 +11041,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 277000000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -10629,6 +11164,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 55000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -10679,6 +11218,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 294100000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -10741,6 +11285,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -10793,6 +11342,9 @@
     "doubtfulSalesAmount": 746000000,
     "doubtfulOther": 33000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -10903,6 +11455,9 @@
     "doubtfulSalesAmount": 383400000,
     "doubtfulOther": 68427000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -10955,6 +11510,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16719000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -11023,6 +11581,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 161052000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -11074,7 +11635,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 18286400000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ]
   },
   {
    "symbol": "DOC",
@@ -11169,6 +11734,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -11221,6 +11789,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -11283,6 +11854,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 18226000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -11349,6 +11925,10 @@
     "doubtfulSalesAmount": 17000000,
     "doubtfulOther": 140000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -11400,6 +11980,9 @@
    "purification": {
     "why": "No yearly report yet."
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -11572,6 +12155,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6643000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -11697,6 +12283,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 143000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -11813,7 +12402,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 164147000,
     "doubtfulOther": 3382000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "DVA",
@@ -11924,6 +12516,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 24000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -11976,6 +12572,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 82200000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -12051,6 +12653,11 @@
     "doubtfulSalesAmount": 1993000000,
     "doubtfulOther": 10000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "B",
@@ -12113,6 +12720,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 26209000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -12227,6 +12838,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -12347,6 +12962,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10600000
    },
+   "heldBy": [
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -12465,6 +13083,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2009000
    },
+   "heldBy": [
+    "SPRE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -12529,6 +13150,9 @@
     "doubtfulSalesAmount": 169200000,
     "doubtfulOther": 23100000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -12657,6 +13281,11 @@
     "doubtfulSalesAmount": 103000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -12709,6 +13338,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2785000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -12771,6 +13403,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 74164000
    },
+   "heldBy": [
+    "SPRE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -12879,6 +13514,11 @@
     "doubtfulSalesAmount": 256833000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -12941,6 +13581,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -12993,6 +13638,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "B",
@@ -13055,6 +13703,10 @@
     "doubtfulSalesAmount": 590119000,
     "doubtfulOther": 13792000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -13107,6 +13759,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 900000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -13169,6 +13824,12 @@
     "doubtfulSalesAmount": 72000000,
     "doubtfulOther": 2000000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -13221,6 +13882,9 @@
     "doubtfulSalesAmount": 1992154000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -13273,6 +13937,10 @@
     "doubtfulSalesAmount": 143000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPUS",
+    "SPRE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -13530,6 +14198,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7100000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -13640,6 +14311,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4517000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -13896,6 +14570,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 17300000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -14001,6 +14681,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 42000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -14053,6 +14737,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -14105,6 +14792,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 33916000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -14157,6 +14847,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5802000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -14222,6 +14917,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3000000
    },
+   "heldBy": [
+    "ADJEX",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -14416,6 +15115,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 430000000
    },
+   "heldBy": [
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -14478,6 +15180,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -14530,6 +15238,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 529000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -14594,6 +15305,9 @@
     "doubtfulSalesAmount": 749000000,
     "doubtfulOther": 224000000
    },
+   "heldBy": [
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -14698,6 +15412,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -14762,6 +15480,10 @@
     "doubtfulSalesAmount": 408000000,
     "doubtfulOther": 9000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -14880,6 +15602,14 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -14932,6 +15662,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11902000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -14996,6 +15733,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 57670000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -15230,7 +15973,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 3291236000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "FIX",
@@ -15287,6 +16033,11 @@
     "doubtfulSalesAmount": 480702000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -15339,6 +16090,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -15401,6 +16158,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 216342000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -15463,6 +16223,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 57026000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -15517,6 +16280,9 @@
     "doubtfulSalesAmount": 243468000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -15579,6 +16345,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2202000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -15733,6 +16503,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -15785,6 +16558,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPWO"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -15837,6 +16613,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -15951,6 +16730,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -16005,6 +16789,9 @@
     "doubtfulSalesAmount": 10511000,
     "doubtfulOther": 73586000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -16067,6 +16854,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 47000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -16119,6 +16909,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 65600000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -16173,6 +16969,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1900000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -16226,7 +17026,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 4482000000,
     "doubtfulOther": 405000000
-   }
+   },
+   "heldBy": [
+    "HLAL"
+   ]
   },
   {
    "symbol": "FWONK",
@@ -16274,7 +17077,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 4482000000,
     "doubtfulOther": 405000000
-   }
+   },
+   "heldBy": [
+    "HLAL"
+   ]
   },
   {
    "symbol": "G",
@@ -16331,6 +17137,9 @@
     "doubtfulSalesAmount": 1356834000,
     "doubtfulOther": 22147000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -16383,6 +17192,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "B",
@@ -16485,6 +17297,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 42300000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -16599,6 +17416,11 @@
     "doubtfulSalesAmount": 40000000,
     "doubtfulOther": 146000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -16703,6 +17525,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 329000000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -16771,6 +17599,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 17452000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -16823,6 +17655,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -16885,6 +17720,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 451000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -17075,6 +17914,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -17137,6 +17982,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -17255,6 +18103,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3413000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -17321,6 +18173,10 @@
     "doubtfulSalesAmount": 484850000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -17375,6 +18231,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -17428,7 +18287,14 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 342721000000,
     "doubtfulOther": 26028000000
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "SPUS",
+    "HLAL"
+   ]
   },
   {
    "symbol": "GOOGL",
@@ -17476,7 +18342,14 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 342721000000,
     "doubtfulOther": 26028000000
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "SPUS",
+    "HLAL"
+   ]
   },
   {
    "symbol": "GPC",
@@ -17539,6 +18412,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -17643,6 +18521,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1738000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -17760,7 +18643,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 257309000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "GTES",
@@ -17809,6 +18695,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 800000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -17861,6 +18750,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -17915,6 +18807,14 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16000000
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -17979,6 +18879,9 @@
     "doubtfulSalesAmount": 2341000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -18041,6 +18944,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -18105,6 +19013,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 21472000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -18213,6 +19124,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1669000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -18372,6 +19286,12 @@
     "doubtfulSalesAmount": 12717000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -18436,6 +19356,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5163000
    },
+   "heldBy": [
+    "ADJEX"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -18583,6 +19506,9 @@
     "doubtfulSalesAmount": 39118000,
     "doubtfulOther": 12455000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -18850,6 +19776,9 @@
     "doubtfulSalesAmount": 2505000000,
     "doubtfulOther": 486000000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -18904,6 +19833,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 107000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -18958,6 +19891,9 @@
     "doubtfulSalesAmount": 209105776,
     "doubtfulOther": 26813000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -19068,6 +20004,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -19196,6 +20135,11 @@
     "doubtfulSalesAmount": 485000000,
     "doubtfulOther": 2541000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -19260,6 +20204,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -19312,6 +20261,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -19436,6 +20389,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1000000
    },
+   "heldBy": [
+    "ADJEX"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -19536,6 +20492,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 221000000
    },
+   "heldBy": [
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -19659,6 +20619,13 @@
     "doubtfulSalesAmount": 17481000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -19713,6 +20680,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 112267000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -19767,6 +20737,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -19829,6 +20804,10 @@
     "doubtfulSalesAmount": 2481000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -19881,6 +20860,11 @@
     "doubtfulSalesAmount": 634000000,
     "doubtfulOther": 340000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -19938,6 +20922,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 160000000
    },
+   "heldBy": [
+    "IMANX",
+    "SPWO"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -19990,6 +20978,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 48819000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -20048,6 +21041,9 @@
     "doubtfulSalesAmount": 642718000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -20090,6 +21086,9 @@
    "purification": {
     "why": "No yearly report yet."
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -20120,7 +21119,10 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "INTC",
@@ -20179,6 +21181,9 @@
     "doubtfulSalesAmount": 2669774853,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -20342,6 +21347,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10220000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "B",
@@ -20404,6 +21412,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -20456,6 +21468,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2135000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -20572,6 +21587,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 33300000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -20676,6 +21697,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -20728,6 +21755,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -20790,6 +21822,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -20900,6 +21938,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -20938,6 +21980,9 @@
    "purification": {
     "why": "No yearly report yet."
    },
+   "heldBy": [
+    "SPRE"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -20990,6 +22035,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -21054,6 +22104,14 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "AMDWX",
+    "AMEM",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -21122,6 +22180,15 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11000000
    },
+   "heldBy": [
+    "AMAGX",
+    "AMANX",
+    "AMGR",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -21186,6 +22253,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -21314,6 +22384,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11700000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -21376,6 +22449,14 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 900000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -21552,6 +22633,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3402000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -21668,6 +22752,10 @@
     "doubtfulSalesAmount": 1429000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -21730,6 +22818,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -21898,6 +22989,13 @@
     "doubtfulSalesAmount": 153122000,
     "doubtfulOther": 36282000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -21959,7 +23057,14 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 124000000,
     "doubtfulOther": 196000000
-   }
+   },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ]
   },
   {
    "symbol": "KMI",
@@ -22088,6 +23193,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30145000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -22156,6 +23264,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3104000000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -22235,7 +23346,12 @@
    },
    "purification": {
     "why": "no US filings under this symbol"
-   }
+   },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL"
+   ]
   },
   {
    "symbol": "KVYO",
@@ -22282,6 +23398,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -22464,6 +23583,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 142000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -22516,6 +23638,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 11345000
    },
+   "heldBy": [
+    "AMAGX",
+    "AMGR",
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -22576,6 +23704,10 @@
     "doubtfulSalesAmount": 1959457000,
     "doubtfulOther": 208391000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -22636,6 +23768,10 @@
     "doubtfulSalesAmount": 1959457000,
     "doubtfulOther": 208391000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -22700,6 +23836,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16994000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -22752,6 +23891,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -22875,6 +24019,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6000000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -22941,6 +24090,14 @@
     "doubtfulSalesAmount": 3891000000,
     "doubtfulOther": 249000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -23003,6 +24160,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -23067,6 +24229,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -23131,6 +24296,16 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMANX",
+    "AMGR",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -23192,7 +24367,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 132689000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "LLYVK",
@@ -23248,7 +24426,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 132689000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "LMT",
@@ -23419,6 +24600,9 @@
     "doubtfulSalesAmount": 12783000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "B",
@@ -23471,6 +24655,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -23533,6 +24720,12 @@
     "doubtfulSalesAmount": 1833000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -23585,6 +24778,9 @@
     "doubtfulSalesAmount": 187000000,
     "doubtfulOther": 1000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -23647,6 +24843,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 73776000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -23699,6 +24902,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -23761,6 +24967,9 @@
     "doubtfulSalesAmount": 58645000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -23815,6 +25024,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28352000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -23877,6 +25091,10 @@
     "doubtfulSalesAmount": 2357000000,
     "doubtfulOther": 43000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -24001,6 +25219,9 @@
     "doubtfulSalesAmount": 2482000000,
     "doubtfulOther": 113000000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -24055,6 +25276,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 155882000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "B",
@@ -24151,6 +25375,9 @@
     "doubtfulSalesAmount": 857000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -24316,6 +25543,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1705000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -24377,7 +25608,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 25662280000,
     "doubtfulOther": 20000000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "MAS",
@@ -24436,6 +25670,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -24478,6 +25716,9 @@
    "purification": {
     "why": "No yearly report yet."
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -24578,6 +25819,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -24640,6 +25886,13 @@
     "doubtfulSalesAmount": 1043000000,
     "doubtfulOther": 57000000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -24754,6 +26007,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -24806,6 +26062,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -24858,6 +26117,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -24926,6 +26189,11 @@
     "doubtfulSalesAmount": 4060000000,
     "doubtfulOther": 551000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -24988,6 +26256,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -25040,6 +26313,9 @@
     "doubtfulSalesAmount": 744957000,
     "doubtfulOther": 2393000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -25153,7 +26429,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 198759000000,
     "doubtfulOther": 1346000000
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "HLAL"
+   ]
   },
   {
    "symbol": "MFP",
@@ -25200,6 +26480,9 @@
    "purification": {
     "why": "No yearly report yet."
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -25313,6 +26596,9 @@
     "doubtfulSalesAmount": 1078200000,
     "doubtfulOther": 9400000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -25377,6 +26663,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -25443,6 +26732,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 72200000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -25495,6 +26788,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30624000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -25559,6 +26855,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -25621,6 +26922,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 402000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -25673,6 +26979,11 @@
     "doubtfulSalesAmount": 25036000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -25863,6 +27174,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 255900000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -25925,6 +27239,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2450000000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -25977,6 +27294,16 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 10620000
    },
+   "heldBy": [
+    "IMANX",
+    "AMDWX",
+    "AMEM",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -26029,6 +27356,12 @@
     "doubtfulSalesAmount": 515000000,
     "doubtfulOther": 571000000
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -26202,6 +27535,13 @@
     "doubtfulSalesAmount": 2094300000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -26308,6 +27648,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1587000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -26360,6 +27703,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -26414,6 +27760,16 @@
     "doubtfulSalesAmount": 56892000000,
     "doubtfulOther": 9107000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMANX",
+    "AMGR",
+    "AMEI",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -26528,6 +27884,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -26591,7 +27950,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "MTB",
@@ -26704,6 +28066,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2694000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -26776,6 +28144,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16011000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -26827,7 +28198,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 536367000,
     "doubtfulOther": 61000000
-   }
+   },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ]
   },
   {
    "symbol": "MTZ",
@@ -26876,6 +28251,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35740000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -26938,6 +28317,13 @@
     "doubtfulSalesAmount": 24000000,
     "doubtfulOther": 59000000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -26968,7 +28354,10 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "NBIX",
@@ -27015,6 +28404,9 @@
     "doubtfulSalesAmount": 45600000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -27178,6 +28570,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -27301,6 +28697,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1075000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -27353,6 +28754,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -27407,6 +28811,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3501000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -27577,6 +28984,13 @@
     "doubtfulSalesAmount": 143000000,
     "doubtfulOther": 53000000
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -27688,6 +29102,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -27750,6 +29167,15 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -27867,6 +29293,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 40000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -27929,6 +29359,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -27993,6 +29429,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 53138000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -28045,6 +29484,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -28169,6 +29611,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 35000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -28221,6 +29668,14 @@
     "doubtfulSalesAmount": 619000000,
     "doubtfulOther": 9022000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -28269,6 +29724,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -28323,6 +29783,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -28377,6 +29840,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -28438,7 +29904,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 5110000000,
     "doubtfulOther": 16000000
-   }
+   },
+   "heldBy": [
+    "HLAL"
+   ]
   },
   {
    "symbol": "NWSA",
@@ -28494,7 +29963,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 5110000000,
     "doubtfulOther": 16000000
-   }
+   },
+   "heldBy": [
+    "HLAL"
+   ]
   },
   {
    "symbol": "NXPI",
@@ -28551,6 +30023,11 @@
     "doubtfulSalesAmount": 134000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -28605,6 +30082,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 19183000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -28725,6 +30206,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -28843,6 +30331,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -28904,7 +30398,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 1393943000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ]
   },
   {
    "symbol": "OMC",
@@ -28951,6 +30449,9 @@
     "doubtfulSalesAmount": 11395800000,
     "doubtfulOther": 7700000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -29003,6 +30504,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12600000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -29055,6 +30562,9 @@
     "doubtfulSalesAmount": 60972000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPWO"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -29107,6 +30617,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "B",
@@ -29168,7 +30681,14 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3120000000
-   }
+   },
+   "heldBy": [
+    "AMAGX",
+    "AMGR",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ]
   },
   {
    "symbol": "ORLY",
@@ -29215,6 +30735,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7300000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -29279,6 +30805,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -29333,6 +30863,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 41000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -29397,6 +30930,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 295000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -29449,6 +30987,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30435000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -29501,6 +31045,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 64000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -29553,6 +31103,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -29608,6 +31161,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 55600000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -29713,6 +31269,10 @@
     "doubtfulSalesAmount": 782232000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "C",
@@ -29830,6 +31390,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2309000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -29947,6 +31510,9 @@
     "doubtfulSalesAmount": 507368000,
     "doubtfulOther": 20284000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -29999,6 +31565,9 @@
     "doubtfulSalesAmount": 455747000,
     "doubtfulOther": 893000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -30063,6 +31632,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -30125,6 +31698,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 538000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -30241,6 +31818,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 321000000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -30405,6 +31988,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4147000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -30456,7 +32044,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 4221767000,
     "doubtfulOther": 15514000
-   }
+   },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ]
   },
   {
    "symbol": "PKG",
@@ -30503,6 +32095,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -30765,6 +32362,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -30883,6 +32484,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 14300000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -30947,6 +32553,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 102000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -30999,6 +32608,10 @@
     "doubtfulSalesAmount": 52386000,
     "doubtfulOther": 1499000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -31061,6 +32674,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 50000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -31182,6 +32800,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 126391000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -31236,6 +32857,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1300000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -31412,6 +33037,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1068000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -31476,6 +33105,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 471186000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -31538,6 +33172,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 44700000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -31600,6 +33237,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 79374000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -31779,6 +33422,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 55000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -31841,6 +33490,15 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1021000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMDWX",
+    "AMEM",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -31947,6 +33605,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 5500000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -32001,6 +33662,9 @@
     "doubtfulSalesAmount": 178600000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "B",
@@ -32067,6 +33731,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -32118,7 +33785,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 4890551000,
     "doubtfulOther": 4164000
-   }
+   },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "HLAL"
+   ]
   },
   {
    "symbol": "RBRK",
@@ -32165,6 +33837,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -32264,7 +33939,12 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2202506000,
     "doubtfulOther": 86706000
-   }
+   },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ]
   },
   {
    "symbol": "REAX",
@@ -32412,7 +34092,14 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 702600000,
     "doubtfulOther": 979800000
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ]
   },
   {
    "symbol": "REYN",
@@ -32461,6 +34148,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000035
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -32556,6 +34246,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 16422000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -32608,6 +34301,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -32660,6 +34356,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "C",
@@ -32778,6 +34477,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -32844,6 +34547,9 @@
     "doubtfulSalesAmount": 80498000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -32906,6 +34612,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6955000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -32958,6 +34671,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 9000000
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -33022,6 +34742,13 @@
     "doubtfulSalesAmount": 25497000,
     "doubtfulOther": 3416000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -33086,6 +34813,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 25700000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -33147,6 +34881,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12748000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -33209,6 +34949,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 26965000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -33271,6 +35014,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 4716000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -33325,6 +35071,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12200000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -33387,6 +35136,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 21000000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -33502,6 +35256,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -33554,6 +35312,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -33606,6 +35367,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1482000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -33655,7 +35419,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 257170000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "SANM",
@@ -33712,6 +35479,9 @@
     "doubtfulSalesAmount": 5272994000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -33872,6 +35642,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 34000000
    },
+   "heldBy": [
+    "AMDWX",
+    "AMEM",
+    "MNZL",
+    "SPWO",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -33998,6 +35775,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7591000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -34062,6 +35842,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 19600000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -34113,7 +35896,13 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2752000000,
     "doubtfulOther": 33000000
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "SPTE",
+    "SPWO",
+    "UMMA"
+   ]
   },
   {
    "symbol": "SHW",
@@ -34174,6 +35963,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 40500000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -34228,6 +36021,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 18500000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -34358,6 +36154,11 @@
     "doubtfulSalesAmount": 1987000000,
     "doubtfulOther": 345000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -34420,6 +36221,11 @@
     "doubtfulSalesAmount": 420300000,
     "doubtfulOther": 26432000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -34451,7 +36257,10 @@
    },
    "purification": {
     "why": "The yearly report couldn't be read."
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "SMTC",
@@ -34498,6 +36307,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 636000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -34562,6 +36374,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28597000
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -34624,6 +36442,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 600000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -34676,6 +36498,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 808000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -34738,6 +36566,9 @@
     "doubtfulSalesAmount": 215900000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -34800,6 +36631,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -34852,6 +36688,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 66478000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -34912,6 +36754,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -35037,6 +36882,9 @@
     "doubtfulSalesAmount": 940412000,
     "doubtfulOther": 59000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -35141,7 +36989,11 @@
    },
    "purification": {
     "why": "No yearly report yet."
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ]
   },
   {
    "symbol": "SPG",
@@ -35316,6 +37168,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 8500000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -35381,6 +37237,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1923000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -35443,6 +37303,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -35505,6 +37368,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -35567,6 +37435,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 50228000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -35629,6 +37502,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -35735,6 +37611,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 1000000
    },
+   "heldBy": [
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -35855,6 +37736,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 173300000
    },
+   "heldBy": [
+    "SPRE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -35919,6 +37804,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -35981,6 +37869,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -36033,6 +37925,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -36080,7 +37975,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 38300000
-   }
+   },
+   "heldBy": [
+    "SPUS",
+    "SPTE"
+   ]
   },
   {
    "symbol": "SYF",
@@ -36191,6 +38090,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 109000000
    },
+   "heldBy": [
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -36265,6 +38171,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 7213000000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -36493,6 +38402,10 @@
     "doubtfulSalesAmount": 310114000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -36510,7 +38423,10 @@
    },
    "purification": {
     "why": "no US filings under this symbol"
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "TEL",
@@ -36567,6 +38483,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -36629,6 +38551,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 31447000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -36681,6 +38606,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -36839,7 +38770,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 26404000000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "SPUS"
+   ]
   },
   {
    "symbol": "THO",
@@ -36897,6 +38831,9 @@
     "doubtfulSalesAmount": 976976000,
     "doubtfulOther": 78482000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -36944,7 +38881,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "TJX",
@@ -36991,6 +38931,14 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -37101,6 +39049,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -37153,6 +39104,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -37279,6 +39235,9 @@
     "doubtfulSalesAmount": 402130000,
     "doubtfulOther": 100574000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -37330,7 +39289,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 5968410000,
     "doubtfulOther": 3000000
-   }
+   },
+   "heldBy": [
+    "ADJEX"
+   ]
   },
   {
    "symbol": "TPL",
@@ -37377,6 +39339,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 15000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -37431,6 +39397,12 @@
     "doubtfulSalesAmount": 688900000,
     "doubtfulOther": 1400000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -37485,6 +39457,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -37613,6 +39588,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -37661,6 +39641,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPRE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -37807,6 +39790,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -37869,6 +39858,12 @@
     "doubtfulSalesAmount": 12530000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -37993,6 +39988,15 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "AMAGX",
+    "AMGR",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -38057,6 +40061,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 28600000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -38108,7 +40115,11 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 2896284000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ]
   },
   {
    "symbol": "TTEK",
@@ -38155,6 +40166,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 26782000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -38206,7 +40220,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 6656400000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "HLAL"
+   ]
   },
   {
    "symbol": "TWLO",
@@ -38253,6 +40270,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 8538000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -38307,6 +40330,15 @@
     "doubtfulSalesAmount": 979000000,
     "doubtfulOther": 258000000
    },
+   "heldBy": [
+    "IMANX",
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "A",
@@ -38423,6 +40455,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 37637000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -38485,6 +40523,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 25000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -38536,7 +40578,13 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 46918000000,
     "doubtfulOther": 0
-   }
+   },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ]
   },
   {
    "symbol": "UDR",
@@ -38643,6 +40691,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 134165000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -38695,6 +40746,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -38747,6 +40802,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -38801,6 +40859,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -38921,6 +40985,10 @@
     "doubtfulSalesAmount": 97000000,
     "doubtfulOther": 558000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -38983,6 +41051,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "AMANX",
+    "AMEI",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -39047,6 +41122,12 @@
     "doubtfulSalesAmount": 369000000,
     "doubtfulOther": 81000000
    },
+   "heldBy": [
+    "AMAGX",
+    "ADJEX",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -39153,6 +41234,9 @@
     "doubtfulSalesAmount": 24000000,
     "doubtfulOther": 48900000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -39258,6 +41342,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 934000
    },
+   "heldBy": [
+    "ADJEX"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -39320,6 +41407,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3100000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -39422,6 +41512,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 12922000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -39486,6 +41580,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 296000000
    },
+   "heldBy": [
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -39550,6 +41647,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -39602,6 +41704,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -39664,6 +41772,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3587000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -39772,6 +41883,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -39836,6 +41953,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -39898,6 +42022,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -39950,6 +42080,9 @@
     "doubtfulSalesAmount": 118000000,
     "doubtfulOther": 381000000
    },
+   "heldBy": [
+    "ADJEX"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -40112,7 +42245,12 @@
    },
    "purification": {
     "why": "No yearly report yet."
-   }
+   },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ]
   },
   {
    "symbol": "VZ",
@@ -40221,6 +42359,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -40283,6 +42424,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2000000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -40345,6 +42492,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2666000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -40399,6 +42552,9 @@
     "doubtfulSalesAmount": 558408000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -40473,6 +42629,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30154000
    },
+   "heldBy": [
+    "SPWO",
+    "UMMA"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -40525,6 +42685,13 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 84000000
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL",
+    "SPUS",
+    "SPTE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -40577,6 +42744,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6606000000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -40705,6 +42877,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 170898000
    },
+   "heldBy": [
+    "SPUS",
+    "SPRE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -40823,6 +43000,9 @@
     "doubtfulSalesAmount": 332000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -40876,7 +43056,10 @@
     "haramSales": 0,
     "doubtfulSalesAmount": 696853000,
     "doubtfulOther": 93682000
-   }
+   },
+   "heldBy": [
+    "MNZL"
+   ]
   },
   {
    "symbol": "WLK",
@@ -40923,6 +43106,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 52000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -40987,6 +43173,12 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 30000000
    },
+   "heldBy": [
+    "AMAGX",
+    "AMGR",
+    "MNZL",
+    "SPUS"
+   ],
    "grades": {
     "overall": "C",
     "debt": "C",
@@ -41100,6 +43292,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 8569000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -41266,6 +43461,11 @@
     "doubtfulSalesAmount": 447624000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -41318,6 +43518,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 27765000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -41370,6 +43574,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 14400000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -41422,6 +43631,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -41533,6 +43746,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "SPUS",
+    "SPRE",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -41713,6 +43931,11 @@
     "doubtfulSalesAmount": 3269000000,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "IMANX",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -41777,6 +44000,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 6000000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -41829,6 +44055,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 2000000
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -41938,6 +44169,10 @@
     "doubtfulSalesAmount": 34133000,
     "doubtfulOther": 7167000
    },
+   "heldBy": [
+    "IMANX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "A",
     "debt": "A",
@@ -42098,6 +44333,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 3000000
    },
+   "heldBy": [
+    "MNZL",
+    "HLAL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "F",
@@ -42152,6 +44391,11 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "SPTE"
+   ],
    "grades": {
     "overall": "B",
     "debt": "B",
@@ -42204,6 +44448,9 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 969822000
    },
+   "heldBy": [
+    "MNZL"
+   ],
    "grades": {
     "overall": "F",
     "debt": "A",
@@ -42256,6 +44503,10 @@
     "doubtfulSalesAmount": 0,
     "doubtfulOther": 0
    },
+   "heldBy": [
+    "ADJEX",
+    "MNZL"
+   ],
    "grades": {
     "overall": "C",
     "debt": "A",
@@ -42318,11 +44569,56 @@
  ],
  "funds": [
   {
+   "symbol": "IMANX",
+   "name": "Iman Fund",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Allied Asset Advisors (Iman Fund). Its own Sharia screening decides, and Halal Mal doesn't override it. 18.1% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Google (Alphabet) 9.3%, Microsoft 6.6%, Chevron 1.9%, Booking Holdings 0.3% (holdings of 08/31/2026).",
+   "holdingsDate": "2026-08-31",
+   "boycotted": [
+    {
+     "name": "Google (Alphabet)",
+     "percent": 9.3
+    },
+    {
+     "name": "Microsoft",
+     "percent": 6.6
+    },
+    {
+     "name": "Chevron",
+     "percent": 1.9
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.3
+    }
+   ],
+   "zakah": {
+    "rate": 0.1416,
+    "atProxy": 0.2004,
+    "date": "2026-08-31"
+   },
+   "purification": {
+    "why": "No figure yet."
+   }
+  },
+  {
    "symbol": "AMAGX",
    "name": "Amana Growth Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Google (Alphabet), Microsoft (holdings of 08/31/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it. 12.0% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Google (Alphabet) 6.4%, Microsoft 5.6% (holdings of 08/31/2026).",
+   "holdingsDate": "2026-08-31",
+   "boycotted": [
+    {
+     "name": "Google (Alphabet)",
+     "percent": 6.4
+    },
+    {
+     "name": "Microsoft",
+     "percent": 5.6
+    }
+   ],
    "zakah": {
     "rate": 0.1631,
     "atProxy": 0.2401,
@@ -42338,9 +44634,20 @@
   {
    "symbol": "AMIGX",
    "name": "Amana Growth Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Google (Alphabet), Microsoft (holdings of 08/31/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it. 12.0% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Google (Alphabet) 6.4%, Microsoft 5.6% (holdings of 08/31/2026).",
+   "holdingsDate": "2026-08-31",
+   "boycotted": [
+    {
+     "name": "Google (Alphabet)",
+     "percent": 6.4
+    },
+    {
+     "name": "Microsoft",
+     "percent": 5.6
+    }
+   ],
    "zakah": {
     "rate": 0.1631,
     "atProxy": 0.2401,
@@ -42356,9 +44663,16 @@
   {
    "symbol": "AMANX",
    "name": "Amana Income Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 08/31/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it. 6.9% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 6.9% (holdings of 08/31/2026).",
+   "holdingsDate": "2026-08-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 6.9
+    }
+   ],
    "zakah": {
     "rate": 0.2085,
     "atProxy": 0.2489,
@@ -42374,9 +44688,16 @@
   {
    "symbol": "AMINX",
    "name": "Amana Income Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 08/31/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it. 6.9% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 6.9% (holdings of 08/31/2026).",
+   "holdingsDate": "2026-08-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 6.9
+    }
+   ],
    "zakah": {
     "rate": 0.2085,
     "atProxy": 0.2489,
@@ -42393,8 +44714,9 @@
    "symbol": "AMDWX",
    "name": "Amana Developing World Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it.",
    "note": "No company on the BDS boycott list found in the holdings of 08/31/2026.",
+   "holdingsDate": "2026-08-31",
    "zakah": {
     "rate": 0.3563,
     "atProxy": 0.8157,
@@ -42411,8 +44733,9 @@
    "symbol": "AMIDX",
    "name": "Amana Developing World Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it.",
    "note": "No company on the BDS boycott list found in the holdings of 08/31/2026.",
+   "holdingsDate": "2026-08-31",
    "zakah": {
     "rate": 0.3563,
     "atProxy": 0.8157,
@@ -42429,7 +44752,7 @@
    "symbol": "AMAPX",
    "name": "Amana Participation Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it.",
    "note": "Sukuk fund.",
    "zakah": {
     "rate": 1,
@@ -42446,7 +44769,7 @@
    "symbol": "AMIPX",
    "name": "Amana Participation Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it.",
    "note": "Sukuk fund.",
    "zakah": {
     "rate": 1,
@@ -42462,9 +44785,20 @@
   {
    "symbol": "AMGR",
    "name": "Amana Growth ETF",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Google (Alphabet), Microsoft (holdings of 08/31/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it. 12.5% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Google (Alphabet) 6.4%, Microsoft 6.0% (holdings of 08/31/2026).",
+   "holdingsDate": "2026-08-31",
+   "boycotted": [
+    {
+     "name": "Google (Alphabet)",
+     "percent": 6.4
+    },
+    {
+     "name": "Microsoft",
+     "percent": 6
+    }
+   ],
    "zakah": {
     "rate": 0.1728,
     "atProxy": 0.2695,
@@ -42482,9 +44816,16 @@
   {
    "symbol": "AMEI",
    "name": "Amana Equity Income ETF",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 08/31/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it. 6.8% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 6.8% (holdings of 08/31/2026).",
+   "holdingsDate": "2026-08-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 6.8
+    }
+   ],
    "zakah": {
     "rate": 0.2009,
     "atProxy": 0.279,
@@ -42503,8 +44844,9 @@
    "symbol": "AMEM",
    "name": "Amana Developing World ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Its own Sharia screening decides, and Halal Mal doesn't override it.",
    "note": "No company on the BDS boycott list found in the holdings of 08/31/2026.",
+   "holdingsDate": "2026-08-31",
    "zakah": {
     "rate": 0.3342,
     "atProxy": 0.8475,
@@ -42522,9 +44864,16 @@
   {
    "symbol": "ADJEX",
    "name": "Azzad Ethical Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Azzad Funds. Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Expedia (holdings of 09/30/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Azzad Funds. Its own Sharia screening decides, and Halal Mal doesn't override it. 1.8% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Expedia 1.8% (holdings of 09/30/2026).",
+   "holdingsDate": "2026-09-30",
+   "boycotted": [
+    {
+     "name": "Expedia",
+     "percent": 1.8
+    }
+   ],
    "zakah": {
     "rate": 0.1333,
     "atProxy": 0.0128,
@@ -42539,7 +44888,7 @@
    "symbol": "WISEX",
    "name": "Azzad Wise Capital Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Azzad Funds. Halal Mal relies on the fund's own screening.",
+   "reason": "Sharia-screened fund by Azzad Funds. Its own Sharia screening decides, and Halal Mal doesn't override it.",
    "note": "Sukuk fund.",
    "zakah": {
     "rate": 1,
@@ -42553,9 +44902,20 @@
   {
    "symbol": "MNZL",
    "name": "Manzil Russell Halal USA Broad Market ETF",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Manzil Funds. Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Airbnb, HP Inc. (holdings of 10/30/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Manzil Funds. Its own Sharia screening decides, and Halal Mal doesn't override it. 0.3% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Airbnb 0.2%, HP Inc. 0.1% (holdings of 10/30/2026).",
+   "holdingsDate": "2026-10-30",
+   "boycotted": [
+    {
+     "name": "Airbnb",
+     "percent": 0.2
+    },
+    {
+     "name": "HP Inc.",
+     "percent": 0.1
+    }
+   ],
    "zakah": {
     "rate": 0.1203,
     "atProxy": 0.03,
@@ -42578,9 +44938,28 @@
   {
    "symbol": "SPUS",
    "name": "S&P 500 Sharia Industry Exclusions ETF",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Booking Holdings, Expedia, Google (Alphabet), Microsoft (holdings of 12/23/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 14.6% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 9.5%, Google (Alphabet) 4.7%, Booking Holdings 0.3%, Expedia 0.1% (holdings of 12/29/2026).",
+   "holdingsDate": "2026-12-29",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 9.5
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 4.7
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.3
+    },
+    {
+     "name": "Expedia",
+     "percent": 0.1
+    }
+   ],
    "zakah": {
     "rate": 0.0953,
     "atProxy": 0.0067,
@@ -42603,7 +44982,7 @@
    "symbol": "SPSK",
    "name": "Dow Jones Global Sukuk ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it.",
    "note": "Sukuk fund.",
    "zakah": {
     "rate": 1,
@@ -42620,8 +44999,9 @@
    "symbol": "SPRE",
    "name": "S&P Global REIT Sharia ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "No company on the BDS boycott list found in the holdings of 12/23/2026.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it.",
+   "note": "No company on the BDS boycott list found in the holdings of 12/29/2026.",
+   "holdingsDate": "2026-12-29",
    "zakah": {
     "rate": 0.2569,
     "atProxy": 0.7596,
@@ -42643,9 +45023,16 @@
   {
    "symbol": "SPTE",
    "name": "S&P Global Technology ETF",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 12/23/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 9.7% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 9.7% (holdings of 12/29/2026).",
+   "holdingsDate": "2026-12-29",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 9.7
+    }
+   ],
    "zakah": {
     "rate": 0.1742,
     "atProxy": 0.4452,
@@ -42666,8 +45053,9 @@
    "symbol": "SPWO",
    "name": "S&P World (ex-US) ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "No company on the BDS boycott list found in the holdings of 12/23/2026.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it.",
+   "note": "No company on the BDS boycott list found in the holdings of 12/29/2026.",
+   "holdingsDate": "2026-12-29",
    "zakah": {
     "rate": 0.3052,
     "atProxy": 0.9816,
@@ -42687,9 +45075,28 @@
   {
    "symbol": "SPTAX",
    "name": "SP Funds 2030 Target Date Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 3.8% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 2.7%, Google (Alphabet) 1.0%, Booking Holdings 0.1%, Expedia under 0.1% (holdings of 10/31/2026).",
+   "holdingsDate": "2026-10-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 2.7
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 1
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.1
+    },
+    {
+     "name": "Expedia",
+     "percent": 0
+    }
+   ],
    "zakah": {
     "rate": 0.6206,
     "atProxy": 0.1827,
@@ -42707,9 +45114,28 @@
   {
    "symbol": "SPTMX",
    "name": "SP Funds 2030 Target Date Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 3.8% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 2.7%, Google (Alphabet) 1.0%, Booking Holdings 0.1%, Expedia under 0.1% (holdings of 10/31/2026).",
+   "holdingsDate": "2026-10-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 2.7
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 1
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.1
+    },
+    {
+     "name": "Expedia",
+     "percent": 0
+    }
+   ],
    "zakah": {
     "rate": 0.6206,
     "atProxy": 0.1827,
@@ -42727,9 +45153,28 @@
   {
    "symbol": "SPTBX",
    "name": "SP Funds 2040 Target Date Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 8.2% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 6.4%, Google (Alphabet) 1.7%, Booking Holdings 0.1%, Expedia under 0.1% (holdings of 10/31/2026).",
+   "holdingsDate": "2026-10-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 6.4
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 1.7
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.1
+    },
+    {
+     "name": "Expedia",
+     "percent": 0
+    }
+   ],
    "zakah": {
     "rate": 0.2436,
     "atProxy": 0.3745,
@@ -42747,9 +45192,28 @@
   {
    "symbol": "SPTNX",
    "name": "SP Funds 2040 Target Date Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 8.2% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 6.4%, Google (Alphabet) 1.7%, Booking Holdings 0.1%, Expedia under 0.1% (holdings of 10/31/2026).",
+   "holdingsDate": "2026-10-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 6.4
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 1.7
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.1
+    },
+    {
+     "name": "Expedia",
+     "percent": 0
+    }
+   ],
    "zakah": {
     "rate": 0.2436,
     "atProxy": 0.3745,
@@ -42767,9 +45231,28 @@
   {
    "symbol": "SPTCX",
    "name": "SP Funds 2050 Target Date Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 8.3% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 6.4%, Google (Alphabet) 1.7%, Booking Holdings 0.1%, Expedia under 0.1% (holdings of 10/31/2026).",
+   "holdingsDate": "2026-10-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 6.4
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 1.7
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.1
+    },
+    {
+     "name": "Expedia",
+     "percent": 0
+    }
+   ],
    "zakah": {
     "rate": 0.2404,
     "atProxy": 0.3761,
@@ -42787,9 +45270,28 @@
   {
    "symbol": "SPTOX",
    "name": "SP Funds 2050 Target Date Fund",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
-   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Its own Sharia screening decides, and Halal Mal doesn't override it. 8.3% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 6.4%, Google (Alphabet) 1.7%, Booking Holdings 0.1%, Expedia under 0.1% (holdings of 10/31/2026).",
+   "holdingsDate": "2026-10-31",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 6.4
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 1.7
+    },
+    {
+     "name": "Booking Holdings",
+     "percent": 0.1
+    },
+    {
+     "name": "Expedia",
+     "percent": 0
+    }
+   ],
    "zakah": {
     "rate": 0.2404,
     "atProxy": 0.3761,
@@ -42807,9 +45309,44 @@
   {
    "symbol": "HLAL",
    "name": "Wahed FTSE USA Shariah ETF",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Wahed Funds. Halal Mal relies on the fund's own screening.",
-   "note": "Holds companies on the BDS boycott list: Chevron, Coca-Cola, Dell Technologies, Google (Alphabet), HP Inc., Hewlett Packard Enterprise, Intel, Microsoft (holdings of 12/23/2026).",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Wahed Funds. Its own Sharia screening decides, and Halal Mal doesn't override it. 21.0% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Microsoft 9.3%, Google (Alphabet) 8.3%, Chevron 1.0%, Coca-Cola 1.0%, Intel 0.7%, Dell Technologies 0.3%, Hewlett Packard Enterprise 0.2%, HP Inc. 0.1% (holdings of 12/29/2026).",
+   "holdingsDate": "2026-12-29",
+   "boycotted": [
+    {
+     "name": "Microsoft",
+     "percent": 9.3
+    },
+    {
+     "name": "Google (Alphabet)",
+     "percent": 8.3
+    },
+    {
+     "name": "Chevron",
+     "percent": 1
+    },
+    {
+     "name": "Coca-Cola",
+     "percent": 1
+    },
+    {
+     "name": "Intel",
+     "percent": 0.7
+    },
+    {
+     "name": "Dell Technologies",
+     "percent": 0.3
+    },
+    {
+     "name": "Hewlett Packard Enterprise",
+     "percent": 0.2
+    },
+    {
+     "name": "HP Inc.",
+     "percent": 0.1
+    }
+   ],
    "zakah": {
     "rate": 0.1032,
     "atProxy": 0.0124,
@@ -42825,9 +45362,16 @@
   {
    "symbol": "UMMA",
    "name": "Wahed Dow Jones Islamic World ETF",
-   "verdict": "Halal",
-   "reason": "Sharia-screened fund by Wahed Funds. Halal Mal relies on the fund's own screening.",
-   "note": "No company on the BDS boycott list found in the holdings of 12/23/2026.",
+   "verdict": "Sharia Compliant Only",
+   "reason": "Sharia-screened fund by Wahed Funds. Its own Sharia screening decides, and Halal Mal doesn't override it. 2.0% of it is in companies on the BDS boycott list, so it is Sharia Compliant Only.",
+   "note": "Holds companies on the BDS boycott list: Siemens 2.0% (holdings of 12/29/2026).",
+   "holdingsDate": "2026-12-29",
+   "boycotted": [
+    {
+     "name": "Siemens",
+     "percent": 2
+    }
+   ],
    "zakah": {
     "rate": 0.308,
     "atProxy": 0.9886,
@@ -42838,6 +45382,125 @@
     "period": "every quarter through 09/30/2026",
     "read": "2026-12-24",
     "url": "https://www.wahed.com/umma"
+   }
+  },
+  {
+   "symbol": "VOO",
+   "name": "Vanguard S&P 500 ETF",
+   "verdict": "Not Compliant",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 20.6% of its value and 216 of its 502 companies (43.0%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: banks and lenders 4.6%, insurance 2.2%, weapons and war 0.8%, tobacco 0.6%. Companies that fail on debt, cash or haram income: 12.2%. Not rated yet, and not counted as failing: 4 companies. Holdings of 09/30/2026.",
+   "holdingsDate": "2026-09-30",
+   "ordinary": true,
+   "zakah": {
+    "rate": 0.1367,
+    "atProxy": 0.1175,
+    "date": "2026-09-30"
+   },
+   "purification": {
+    "why": "An ordinary fund publishes no purification figure."
+   }
+  },
+  {
+   "symbol": "VTI",
+   "name": "Vanguard Total Stock Market ETF",
+   "verdict": "Not Compliant",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 19.0% of its value and 256 of its 3460 companies (7.4%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: banks and lenders 4.1%, insurance 2.0%, weapons and war 0.8%, tobacco 0.6%. Companies that fail on debt, cash or haram income: 11.4%. Not rated yet, and not counted as failing: 2737 companies. Holdings of 09/30/2026.",
+   "holdingsDate": "2026-09-30",
+   "ordinary": true,
+   "zakah": {
+    "rate": 0.151,
+    "atProxy": 0.1772,
+    "date": "2026-09-30"
+   },
+   "purification": {
+    "why": "An ordinary fund publishes no purification figure."
+   }
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Invesco QQQ Trust",
+   "verdict": "Not Compliant",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 5.9% of its value and 16 of its 100 companies (16.0%). The limit is 5% for each.",
+   "note": "Companies that fail on debt, cash or haram income: 5.9%. Not rated yet, and not counted as failing: 10 companies. Holdings of 09/30/2026.",
+   "holdingsDate": "2026-09-30",
+   "ordinary": true,
+   "zakah": {
+    "rate": 0.098,
+    "atProxy": 0.0346,
+    "date": "2026-09-30"
+   },
+   "purification": {
+    "why": "An ordinary fund publishes no purification figure."
+   }
+  },
+  {
+   "symbol": "SCHD",
+   "name": "Schwab U.S. Dividend Equity ETF",
+   "verdict": "Not Compliant",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 32.7% of its value and 20 of its 99 companies (20.2%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: insurance 5.1%, tobacco 2.8%, weapons and war 2.8%, banks and lenders 1.8%. Companies that fail on debt, cash or haram income: 20.2%. Not rated yet, and not counted as failing: 48 companies. Holdings of 08/31/2026.",
+   "holdingsDate": "2026-08-31",
+   "ordinary": true,
+   "zakah": {
+    "rate": 0.1819,
+    "atProxy": 0.1456,
+    "date": "2026-08-31"
+   },
+   "purification": {
+    "why": "An ordinary fund publishes no purification figure."
+   }
+  },
+  {
+   "symbol": "VUG",
+   "name": "Vanguard Growth ETF",
+   "verdict": "Not Compliant",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 4.7% of its value and 21 of its 133 companies (15.8%). The limit is 5% for each.",
+   "note": "Companies that fail on debt, cash or haram income: 4.7%. Not rated yet, and not counted as failing: 9 companies. Holdings of 09/30/2026.",
+   "holdingsDate": "2026-09-30",
+   "ordinary": true,
+   "zakah": {
+    "rate": 0.0833,
+    "atProxy": 0.0186,
+    "date": "2026-09-30"
+   },
+   "purification": {
+    "why": "An ordinary fund publishes no purification figure."
+   }
+  },
+  {
+   "symbol": "XLF",
+   "name": "Financial Select Sector SPDR ETF",
+   "verdict": "Not Compliant",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 79.8% of its value and 65 of its 76 companies (85.5%). The limit is 5% for each.",
+   "note": "Banned main businesses, by value: banks and lenders 40.8%, insurance 12.9%. Companies that fail on debt, cash or haram income: 26.1%. Holdings of 09/30/2026.",
+   "holdingsDate": "2026-09-30",
+   "ordinary": true,
+   "zakah": {
+    "rate": 0.2524,
+    "atProxy": 0.73,
+    "date": "2026-09-30"
+   },
+   "purification": {
+    "why": "An ordinary fund publishes no purification figure."
+   }
+  },
+  {
+   "symbol": "VGT",
+   "name": "Vanguard Information Technology ETF",
+   "verdict": "Not Compliant",
+   "reason": "An ordinary fund, not screened for Sharia compliance. Not Compliant companies are 4.3% of its value and 21 of its 317 companies (6.6%). The limit is 5% for each.",
+   "note": "Companies that fail on debt, cash or haram income: 4.3%. Not rated yet, and not counted as failing: 172 companies. Holdings of 08/31/2026.",
+   "holdingsDate": "2026-08-31",
+   "ordinary": true,
+   "zakah": {
+    "rate": 0.1014,
+    "atProxy": 0.0678,
+    "date": "2026-08-31"
+   },
+   "purification": {
+    "why": "An ordinary fund publishes no purification figure."
    }
   },
   {

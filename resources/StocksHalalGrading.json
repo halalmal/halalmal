@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-31",
- "revision": 1,
+ "revision": 2,
  "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure. This list doesn't cover every US company or fund: one that isn't here hasn't been checked.",
  "rules": [
   {
@@ -45,6 +45,10 @@
   },
   {
    "rule": "A company that Islamic funds hold keeps its own result (heldBy names the funds).",
+   "from": "Halal Mal"
+  },
+  {
+   "rule": "A company is judged on its latest report. A big purchase, split or borrowing after it doesn't change the result until the next report; a note says what happened.",
    "from": "Halal Mal"
   }
  ],
@@ -31072,16 +31076,17 @@
   {
    "symbol": "HON",
    "name": "HONEYWELL INTERNATIONAL INC",
-   "verdict": "Unknown",
-   "reason": "Split off its aerospace business in 2026. The yearly report still includes it. Waiting for the next one.",
+   "verdict": "Halal",
+   "reason": "Passes every test. Split off its aerospace business in 2026. The yearly report used for income still includes it. The result may change with the next report.",
    "debtPercent": 22.8,
    "cashPercent": 8.5,
    "haramPercent": 2.28,
    "doubtfulPercent": 21.5,
    "balanceDate": "2026-09-30",
    "incomeYearEnd": "2025-12-31",
+   "note": "Split off its aerospace business in 2026. The yearly report used for income still includes it. The result may change with the next report.",
    "amounts": {
-    "price": 228.95,
+    "price": 229.49,
     "shares": 317358518,
     "debt": 16593000000,
     "cash": 6186000000,
@@ -31128,11 +31133,28 @@
     "doubtfulSalesAmount": 7220000000,
     "doubtfulOther": 1319000000
    },
+   "grades": {
+    "overall": "C",
+    "debt": "C",
+    "cash": "A",
+    "income": "C"
+   },
    "history": [
     {
      "date": "2026-12-30",
      "verdict": "Unknown",
      "reason": "Split off its aerospace business in 2026. The yearly report still includes it. Waiting for the next one."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "Halal",
+     "grades": {
+      "overall": "C",
+      "debt": "C",
+      "cash": "A",
+      "income": "C"
+     },
+     "reason": "Passes every test. Split off its aerospace business in 2026. The yearly report used for income still includes it. The result may change with the next report."
     }
    ]
   },
@@ -36436,14 +36458,15 @@
   {
    "symbol": "KMB",
    "name": "KIMBERLY CLARK CORP",
-   "verdict": "Unknown",
-   "reason": "Bought Kenvue on 11/02/2026, after its last balance sheet. Waiting for the next report.",
+   "verdict": "Halal",
+   "reason": "Passes every test. Bought Kenvue on 11/02/2026, after the latest balance sheet used here. The result may change with the next report.",
    "debtPercent": 18.9,
    "cashPercent": 5.4,
    "haramPercent": 0.14,
    "doubtfulPercent": 1.9,
    "balanceDate": "2026-09-30",
    "incomeYearEnd": "2025-12-31",
+   "note": "Bought Kenvue on 11/02/2026, after the latest balance sheet used here. The result may change with the next report.",
    "amounts": {
     "price": 103.4,
     "shares": 332614474,
@@ -36488,19 +36511,36 @@
     "doubtfulSalesAmount": 124000000,
     "doubtfulOther": 196000000
    },
-   "history": [
-    {
-     "date": "2026-12-30",
-     "verdict": "Unknown",
-     "reason": "Bought Kenvue on 11/02/2026, after its last balance sheet. Waiting for the next report."
-    }
-   ],
    "heldBy": [
     "AMANX",
     "AMEI",
     "MNZL",
     "SPUS",
     "HLAL"
+   ],
+   "grades": {
+    "overall": "B",
+    "debt": "B",
+    "cash": "A",
+    "income": "A"
+   },
+   "history": [
+    {
+     "date": "2026-12-30",
+     "verdict": "Unknown",
+     "reason": "Bought Kenvue on 11/02/2026, after its last balance sheet. Waiting for the next report."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "Halal",
+     "grades": {
+      "overall": "B",
+      "debt": "B",
+      "cash": "A",
+      "income": "A"
+     },
+     "reason": "Passes every test. Bought Kenvue on 11/02/2026, after the latest balance sheet used here. The result may change with the next report."
+    }
    ]
   },
   {
@@ -69163,17 +69203,18 @@
   {
    "symbol": "VYLR",
    "name": "Vylor Inc.",
-   "verdict": "Unknown",
-   "reason": "Split from Corteva on 10/01/2026, after its last balance sheet, and borrowed about 3 billion dollars that day. Waiting for the next report.",
-   "debtPercent": 8.9,
+   "verdict": "Halal",
+   "reason": "Passes every test. Split from Corteva on 10/01/2026, the day after the latest balance sheet used here. The result may change with the next report.",
+   "debtPercent": 9,
    "cashPercent": 4.7,
    "haramPercent": 0.38,
    "doubtfulPercent": 0.2,
    "balanceDate": "2026-09-30",
    "incomeYearEnd": "2026-09-30",
    "incomeMonths": 9,
+   "note": "Split from Corteva on 10/01/2026, the day after the latest balance sheet used here. The result may change with the next report.",
    "amounts": {
-    "price": 70.84,
+    "price": 70.5,
     "shares": 667303030,
     "debt": 4230000000,
     "cash": 2210000000,
@@ -69204,17 +69245,34 @@
    "purification": {
     "why": "No yearly report yet."
    },
+   "heldBy": [
+    "MNZL",
+    "SPUS",
+    "HLAL"
+   ],
+   "grades": {
+    "overall": "A",
+    "debt": "A",
+    "cash": "A",
+    "income": "A"
+   },
    "history": [
     {
      "date": "2026-12-30",
      "verdict": "Unknown",
      "reason": "Split from Corteva on 10/01/2026, after its last balance sheet, and borrowed about 3 billion dollars that day. Waiting for the next report."
+    },
+    {
+     "date": "2026-12-31",
+     "verdict": "Halal",
+     "grades": {
+      "overall": "A",
+      "debt": "A",
+      "cash": "A",
+      "income": "A"
+     },
+     "reason": "Passes every test. Split from Corteva on 10/01/2026, the day after the latest balance sheet used here. The result may change with the next report."
     }
-   ],
-   "heldBy": [
-    "MNZL",
-    "SPUS",
-    "HLAL"
    ]
   },
   {
